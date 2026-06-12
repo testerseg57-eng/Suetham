@@ -1,0 +1,530 @@
+{
+  "server.cpmstar.com/usersync.aspx": {
+    "observacao": "O link pertence à CPMStar, uma rede de publicidade legítima e muito popular em sites de jogos online e aplicativos móveis.",
+    "risco": "Baixo"
+  },
+  "api-content.personare.com.br/wp-json/personare/v1/daily-horoscope/horoscopoetc": {
+    "observacao": "O link refere-se a uma requisição de API (backend) do portal Personare, um site brasileiro legítimo e popular focado em astrologia e bem-estar.",
+    "risco": "Baixo"
+  },
+  "addons.opera.com/*": {
+    "observacao": "O link pertence à Loja Oficial de Extensões do Navegador Opera. É um repositório legítimo mantido pela Opera Software, onde usuários baixam complementos para adicionar funcionalidades ao navegador (bloqueadores de anúncios, carteiras de criptomoedas, VPNs, etc.).",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/fe32ce26-0a4b-41bf-9991-664d9ccab6fe/cover/82f670b2-5a2e-4728-8c42-9316d7d6d5b3/webm-640x360": {
+    "observacao": "O link pertence à plataforma GX.games, um portal legítimo de jogos web desenvolvido e mantido pela equipe do navegador Opera GX.",
+    "risco": "Baixo"
+  },
+  "content.garena.com/shopee/track_config/split_by_market_config.json": {
+    "observacao": "O link aponta para um arquivo de configuração (JSON) hospedado em um subdomínio da Garena, mas relacionado à plataforma de e-commerce Shopee (ambas as empresas pertencem ao grupo Sea Limited).",
+    "risco": "Baixo"
+  },
+  "docs.google.com/document/d/1VTzKl-JgH8Uic9Fe2jP99UwO_xNXNr7jO4yhd08JjXo/model": {
+    "observacao": "O link direciona para um documento hospedado no Google Docs, a plataforma legítima de processamento de texto em nuvem do Google.",
+    "risco": "Baixo"
+  },
+  "config.edge.skype.com/config/v1/Edge/143.0.3650.75": {
+    "observacao": "O link refere-se a um serviço de infraestrutura legítimo da Microsoft. Apesar de conter \"skype\" no domínio, este endereço (config.edge.skype.com) é amplamente utilizado pelo navegador Microsoft Edge e outros aplicativos do ecossistema Microsoft para baixar arquivos de configuração.",
+    "risco": "Baixo"
+  },
+  "www.google.com/complete/search": {
+    "observacao": "O link corresponde à API oficial de Autocompletar (Google Suggest) do Google. É o serviço de backend que recebe os caracteres digitados pelo usuário na barra de pesquisa em tempo real para devolver sugestões de termos e previsões de busca.",
+    "risco": "Baixo"
+  },
+  "www.facebook.com/tr": {
+    "observacao": "O link corresponde ao endpoint do Facebook Pixel, um rastreador invisível (geralmente uma imagem transparente de 1x1 pixel) utilizado por milhões de sites para monitorar conversões de anúncios, coletar métricas de marketing e rastrear o comportamento do usuário fora do Facebook.",
+    "risco": "Baixo"
+  },
+  "server.cpmstar.com/view.aspx": {
+    "observacao": "Este endereço pertence à CPMStar, a rede de publicidade focada no setor de jogos. A função específica do script view.aspx é registrar uma \"impressão\", ou seja, contabilizar estatisticamente que um anúncio foi carregado e exibido na tela do usuário.",
+    "risco": "Baixo"
+  },
+  "config.edge.skype.com/config/v1/Edge/143.0.3650.66": {
+    "observacao": "O link refere-se a um serviço de infraestrutura legítimo da Microsoft. Apesar de conter \"skype\" no domínio, este endereço (config.edge.skype.com) é amplamente utilizado pelo navegador Microsoft Edge e outros aplicativos do ecossistema Microsoft para baixar arquivos de configuração.",
+    "risco": "Baixo"
+  },
+  "images-eds-ssl.xboxlive.com/image": {
+    "observacao": "Conclusão Geral e Resumida: O link pertence à infraestrutura oficial da Xbox Live (Microsoft). Trata-se de um servidor de entrega de conteúdo (CDN) responsável por hospedar e carregar ativos visuais, como capas de jogos, avatares de usuários, ícones de conquistas e banners da loja Xbox.",
+    "risco": "Baixo"
+  },
+  "edge.microsoft.com/identity/api/v3/aad": {
+    "observacao": "O link é um endpoint oficial da Microsoft utilizado pelo navegador Edge para autenticação e gerenciamento de identidades via Azure Active Directory (AAD) (atualmente Microsoft Entra ID). Sua função é permitir o login com contas corporativas ou educacionais para habilitar recursos como Single Sign-On (SSO) e sincronização de perfis.",
+    "risco": "Baixo"
+  },
+  "mahjong.ooo/sol/s.solrepres3.php": {
+    "observacao": "O link pertence ao site mahjong.ooo, uma plataforma de jogos online focada em quebra-cabeças do tipo Mahjong. O arquivo s.solrepres3.php é um script de backend responsável por processar a lógica do jogo, como carregar o tabuleiro, salvar o progresso ou computar a pontuação.",
+    "risco": "Baixo"
+  },
+  "server.cpmstar.com/cached/js/siteskin_v100.pack.js": {
+    "observacao": "Este link pertence novamente à CPMStar (rede de publicidade focada em jogos). O arquivo específico siteskin_v100.pack.js é um script JavaScript responsável por carregar e gerenciar anúncios do tipo \"Site Skin\".",
+    "risco": "Baixo"
+  },
+  "tm.ads.sportradar.com/dist/tag-manager.js": {
+    "observacao": "O link pertence à Sportradar, uma empresa líder global no fornecimento de dados e estatísticas esportivas para mídia e casas de apostas. O arquivo tag-manager.js é um script de gerenciamento de publicidade (similar ao Google Tag Manager) usado para carregar anúncios e rastreadores de comportamento em sites parceiros.",
+    "risco": "Baixo"
+  },
+  "login.microsoftonline.com/7e9e2c51-9fcf-4f2e-a79b-097e52a424cd/.well-known/openid-configuration": {
+    "observacao": "O link é um endpoint de configuração técnica do Microsoft Entra ID (antigo Azure Active Directory). Ele fornece um arquivo JSON com metadados do protocolo OpenID Connect, necessários para que aplicativos saibam como autenticar usuários de uma organização específica.",
+    "risco": "Baixo"
+  },
+  "pubads.g.doubleclick.net/gampad/ads": {
+    "observacao": "Este URL pertence ao serviço DoubleClick for Publishers (DFP/Google Ad Manager) e funciona como um endpoint de solicitação para carregar e exibir anúncios dinâmicos em sites e aplicativos parceiros do Google.",
+    "risco": "Baixo"
+  },
+  "creative-management-assets.ads.sportradar.com/transcode/1766047287647-8wewnofdgsl/transcoded/ACQ_SPORT_Sportradar_15sec_1_640x360.mp4": {
+    "observacao": "Este URL pertence ao domínio sportradar.com, uma empresa de dados e marketing esportivo, e aponta para um arquivo de vídeo transcodificado (.mp4) utilizado como peça publicitária em campanhas de marketing.",
+    "risco": "Baixo"
+  },
+  "creative-management-assets.ads.sportradar.com/transcode/1766047135165-60qmfmwev8k/transcoded/ACQ_SPORT_Sportradar_30sec_1_640x360.mp4": {
+    "observacao": "Este URL pertence ao domínio sportradar.com e aponta para um arquivo de vídeo no formato MP4, utilizado como material publicitário de 30 segundos transcodificado para entrega em campanhas de marketing esportivo.",
+    "risco": "Baixo"
+  },
+  "assine.uol.com.br/images/porteiras/assine-google/cta.png": {
+    "observacao": "Este URL pertence ao portal UOL (Universo Online) e aponta para um arquivo de imagem (.png) utilizado como botão de chamada para ação (CTA) em suas páginas de assinatura integradas ao Google.",
+    "risco": "Baixo"
+  },
+  "s.seedtag.com/c/hb/bid": {
+    "observacao": "Este URL pertence ao domínio seedtag.com, uma plataforma de publicidade contextual. Ele funciona como um endpoint para o processo de leilão de anúncios em tempo real (Header Bidding), conectando inventários de sites a compradores de publicidade.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/86313c59-ff1e-470e-8bff-09e08fe93d2a/cover/8ffc8b1c-490d-4a6e-b97c-4e41d688e266/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de vídeo no formato WebM, servindo como capa ou vídeo de demonstração de um jogo na plataforma.",
+    "risco": "Baixo"
+  },
+  "stape.hospitalsantamonica.com.br/_/service_worker/5c20/sw.js": {
+    "observacao": "Este URL aponta para um arquivo de script Service Worker (sw.js) hospedado em um subdomínio do Hospital Santa Monica. Esse tipo de arquivo é utilizado tecnicamente para gerenciar o cache do navegador e o recebimento de notificações push para o site da instituição.",
+    "risco": "Baixo"
+  },
+  "platform.vine.co/static/scripts/embed.js": {
+    "observacao": "Este URL pertence ao domínio vine.co, o antigo serviço de vídeos curtos do Twitter (agora X). O arquivo aponta para um script de incorporação (embed.js), que permite que vídeos do Vine sejam exibidos em sites de terceiros através de players integrados.",
+    "risco": "Baixo"
+  },
+  "www.pokemon.com": {
+    "observacao": "Este URL pertence ao portal oficial da franquia Pokémon, gerenciado pela The Pokémon Company. O site é utilizado para divulgação de notícias, jogos, cartas colecionáveis (TCG) e episódios de desenhos animados.",
+    "risco": "Baixo"
+  },
+  "rtb.linkedin.com/lax/view": {
+    "observacao": "Este URL pertence ao LinkedIn (Microsoft) e é utilizado para o rastreamento de impressões de anúncios em tempo real (RTB - Real-Time Bidding). Ele serve para registrar quando um anúncio foi visualizado por um usuário, garantindo a métrica de \"viewability\" para os anunciantes.",
+    "risco": "Baixo"
+  },
+  "s.seedtag.com/se/hb/timeout": {
+    "observacao": "Este URL pertence ao domínio seedtag.com, uma plataforma de publicidade contextual. Este endpoint específico é utilizado para registrar e monitorar eventos de timeout (tempo de resposta esgotado) durante o processo de leilão de anúncios (Header Bidding), ajudando a plataforma a medir a latência e a performance técnica da entrega publicitária.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/528dc3ab-32a1-42f4-814f-e307ea8e05ad/cover/702802e0-ce33-44a0-8cca-2190070ef423/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de mídia no formato WebM, utilizado como capa ou prévia visual de um jogo na plataforma.",
+    "risco": "Baixo"
+  },
+  "server.cpmstar.com/cached/zonefiles/1202_54499_hb.js": {
+    "observacao": "Este URL pertence ao domínio cpmstar.com, uma rede de publicidade voltada para o público de jogos e entretenimento. O arquivo é um script JavaScript (.js) de zona, utilizado para implementar o sistema de Header Bidding (hb), que gerencia o leilão de anúncios no navegador antes da página carregar.",
+    "risco": "Baixo"
+  },
+  "api.pixai.art/graphql": {
+    "observacao": "Este URL pertence ao domínio pixai.art, uma plataforma baseada em inteligência artificial para geração de arte. O endpoint aponta para a sua interface de API GraphQL, utilizada para que o site ou aplicativos se comuniquem com o servidor para realizar buscas, enviar comandos de geração de imagens e gerenciar contas de usuários.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/85478f40-ac59-4562-854b-6ab4caf66fc1/cover/85e7efe8-bd0b-4f82-8e9f-6eb4039c77f5/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de mídia no formato WebM, servindo como capa ou vídeo de demonstração de um jogo na plataforma de jogos da Opera.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/5d8dd781-258a-4cd0-8b1e-36a1893973ca/cover/4b7e10e4-fdf0-4706-ac59-d32af8706145/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de mídia no formato WebM, servindo como capa ou vídeo de prévia visual de um jogo na plataforma de jogos da Opera.",
+    "risco": "Baixo"
+  },
+  "tplinkwifi.net": {
+    "observacao": "Este URL é um endereço de domínio local utilizado pela TP-Link para facilitar o acesso à interface de configuração de seus roteadores e repetidores. Em vez de decorar o endereço IP padrão (geralmente 192.168.0.1), o usuário pode digitar este nome no navegador enquanto estiver conectado à rede do aparelho.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/308249bb-e2c5-441d-87b1-4ce7ac81acc8/cover/85900e98-459c-4ec0-b138-384516cb6938/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de mídia no formato WebM, utilizado como capa ou vídeo promocional de um jogo na plataforma de jogos da Opera.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/e9df1f32-806d-4711-bcea-a55aec86d3e1/cover/1fa27996-3472-417d-af10-4db5615327fa/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de mídia no formato WebM, servindo como capa ou vídeo de demonstração de um jogo na plataforma de jogos da Opera.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/87d30f06-ea11-4e7c-a65a-8328093cb183/cover/23cba88d-a031-4bff-9bb9-d7808eee345c/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de mídia no formato WebM, utilizado como capa ou vídeo de demonstração de um jogo na plataforma de jogos da Opera.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/887a2893-f806-4c75-82a8-c1c37a6f12ce/cover/5dd5fba5-0851-4ea5-ace5-88ba30b4555d/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de vídeo no formato WebM, servindo como capa ou vídeo promocional de um jogo na plataforma de jogos da Opera.",
+    "risco": "Baixo"
+  },
+  "www.facebook.com/plugins/like.php": {
+    "observacao": "Este URL pertence ao Facebook (Meta) e é o endpoint utilizado para carregar o Plugin de Curtir (\"Like Button\") em sites de terceiros. Ele permite que desenvolvedores integrem funcionalidades sociais da plataforma diretamente em suas páginas.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/894732f6-6e9d-4d29-8bd1-396961b577c4/cover/131d725b-680f-49c4-82d9-1613ef09e183/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de vídeo no formato WebM, servindo como capa ou prévia visual de um jogo específico na plataforma de jogos da Opera.",
+    "risco": "Baixo"
+  },
+  "usermatch.targeting.unrulymedia.com/pbsync": {
+    "observacao": "Este URL pertence ao domínio unrulymedia.com, uma plataforma global de publicidade em vídeo (SSP - Supply-Side Platform) de propriedade da Tremor International. O endpoint /pbsync é utilizado para o processo de Cookie Syncing (sincronização de cookies).",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/c89009a6-32c9-4555-a18e-2fbd8570c1f3/cover/f12b23b5-5536-4c01-b397-84ba2963b83c/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de mídia no formato WebM, servindo como capa ou vídeo de demonstração de um jogo na plataforma.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/03467969-b5bd-41e6-8351-76348cf265eb/cover/b2b3ab2c-07ec-4c5c-8f99-71ca2501dfb3/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de vídeo no formato WebM, servindo como a capa animada ou prévia de um jogo na plataforma.",
+    "risco": "Baixo"
+  },
+  "req.adx.ws/prebid": {
+    "observacao": "Este URL pertence ao domínio adx.ws, que é um serviço de infraestrutura para publicidade digital. O endpoint /prebid é utilizado para uma tecnologia chamada Header Bidding (ou Pre-bidding).",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/f382dac5-c760-413a-a11e-56c7ac0e3a5e/cover/53491f80-5f9e-4078-9516-8500b51bded8/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de vídeo no formato WebM, utilizado como capa animada ou prévia visual de um jogo na plataforma de jogos da Opera.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/bf3588b2-49b2-45d2-9c73-72a655a10e14/cover/a50952be-0ef0-44be-bc5a-b82b9d998473/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de mídia no formato WebM, servindo como capa ou vídeo de demonstração de um jogo na plataforma da Opera.",
+    "risco": "Baixo"
+  },
+  "update.googleapis.com/service/update2/json": {
+    "observacao": "Este URL pertence ao domínio https://www.google.com/search?q=googleapis.com (Google) e é o endpoint oficial utilizado pelo serviço Google Update. Ele é usado para verificar se há novas versões de softwares do Google instalados no seu dispositivo, como o navegador Chrome, Google Drive ou extensões.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/d6976a85-c505-4db5-a806-bc248070968d/cover/423a29e1-d36e-4ceb-89a9-ab5fdab0a762/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de vídeo no formato WebM, servindo como a capa animada ou prévia visual de um jogo na plataforma.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/4249ab54-10b0-41d7-a001-16330e61755e/cover/a5511a62-fca0-4d2d-9fba-f239157d772e/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de mídia no formato WebM, servindo como capa ou vídeo de prévia de um jogo na plataforma de jogos da Opera.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/b6eaad2f-da75-43bb-972c-04a53b4004c7/cover/46e92cf8-088e-42cf-8e2a-e53efb5c5ac6/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de mídia no formato WebM, servindo como capa ou vídeo de demonstração de um jogo na plataforma.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/ef2ab743-c9bb-4358-ae9f-89e658077ed7/cover/9abb5d1b-2213-449b-8e2f-0ce9ac21ac5a/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de mídia no formato WebM, servindo como capa ou vídeo de demonstração de um jogo na plataforma.",
+    "risco": "Baixo"
+  },
+  "store.steampowered.com": {
+    "observacao": "Este URL pertence ao domínio oficial da Steam, a maior plataforma de distribuição digital de jogos, softwares e hardware para PC, operada pela Valve Corporation.",
+    "risco": "Baixo"
+  },
+  "l2.io/ip.js": {
+    "observacao": "O arquivo ip.js é um script pequeno que, quando executado no navegador, obtém o seu endereço IP e o exibe ou o armazena em uma variável para ser usado pelo site que chamou o script. É uma forma rápida de sites detectarem sua localização geográfica aproximada ou aplicarem restrições de acesso baseadas em região.",
+    "risco": "Moderado"
+  },
+  "augloop.office.com/": {
+    "observacao": "Este URL pertence ao domínio oficial da Microsoft Office e refere-se ao serviço Augmented Loop (AugLoop), que faz parte da infraestrutura inteligente do ecossistema Microsoft 365.",
+    "risco": "Baixo"
+  },
+  "www.merriam-webster.com": {
+    "observacao": "Este URL pertence ao site oficial da Merriam-Webster, uma das editoras de dicionários e referências linguísticas mais respeitadas e antigas dos Estados Unidos, atualmente uma subsidiária da Encyclopædia Britannica.",
+    "risco": "Baixo"
+  },
+  "analytics.kaggle.io/record-events": {
+    "observacao": "Este URL pertence ao domínio kaggle.io, que faz parte da infraestrutura oficial do Kaggle, uma das plataformas mais conhecidas mundialmente para ciência de dados, competições de aprendizado de máquina e compartilhamento de datasets (propriedade do Google).",
+    "risco": "Baixo"
+  },
+  "http://localhost:23456/config": {
+    "observacao": "O endpoint /config sugere que este endereço é usado para acessar ou alterar as configurações de uma aplicação que está em execução.\n\nNo contexto dos seus projetos, a porta 23456 é frequentemente associada a ferramentas de desenvolvimento ou middlewares.",
+    "risco": "Moderado"
+  },
+  "static.sportingtech.com/game_provider_hubs/desktop/vendor-banner-default.jpg": {
+    "observacao": "Este URL pertence ao domínio sportingtech.com, que é uma plataforma de infraestrutura tecnológica (B2B) para sites de apostas esportivas e cassinos online. O link aponta para uma imagem estática (um banner padrão de fornecedor).",
+    "risco": "Baixo"
+  },
+  "detectportal.firefox.com/canonical.html": {
+    "observacao": "Este URL pertence ao domínio firefox.com e é um recurso oficial da Mozilla utilizado pelo navegador Firefox para detectar a presença de redes Wi-Fi públicas ou corporativas que exigem login (conhecidas como Portais Cativos).",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/b7bee2ff-7d82-4207-b516-6149f08d07a4/cover/d02788af-e172-4ccc-bb36-f0a1d9e8a53a/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games (Opera GX Gaming) e aponta para um arquivo de vídeo no formato WebM, servindo como a capa animada ou prévia de um jogo na plataforma.",
+    "risco": "Baixo"
+  },
+  "compiler-api.programiz.com/api/v1/code": {
+    "observacao": "Este URL pertence ao domínio programiz.com, um portal educacional amplamente utilizado por estudantes de programação. O endpoint /api/v1/code é a interface de programação (API) que processa e executa códigos diretamente pelo navegador.",
+    "risco": "Baixo"
+  },
+  "cdn.intergi.com/prebid-experiments/feat/optable-sdk/prebid.64c2a073de9e5f92ba90.js": {
+    "observacao": "Este URL pertence ao domínio https://www.google.com/search?q=intergi.com, que faz parte da rede da Playwire, uma empresa especializada em monetização e publicidade para sites de jogos e entretenimento. O arquivo é um script JavaScript (.js) relacionado à tecnologia Prebid.",
+    "risco": "Baixo"
+  },
+  "http://..konea../cmds": {
+    "observacao": "Este URL apresenta características extremamente suspeitas e é frequentemente associado a infraestruturas de Malware ou sistemas de C&C (Comando e Controle).",
+    "risco": "Alto"
+  },
+  "http://127.0.0.1:49213/service/kbservice.php": {
+    "observacao": "Este URL aponta para um serviço rodando localmente no seu computador (127.0.0.1 é o mesmo que localhost), utilizando a porta 49213 e acessando um script PHP chamado kbservice.php",
+    "risco": "Moderado"
+  },
+  "http://127.0.0.1:49213/service/tunnel_verify.php": {
+    "observacao": "Este URL refere-se a um serviço rodando localmente no seu dispositivo (127.0.0.1), na porta 49213, acessando um script de verificação de \"túnel\" (tunnel_verify.php).",
+    "risco": "Moderado"
+  },
+  "www.bing.com/web/xlsc.aspx": {
+    "observacao": "Este URL pertence ao Bing, o mecanismo de busca oficial da Microsoft. O arquivo xlsc.aspx é um componente técnico utilizado para o processamento de cliques e análise de tráfego de saída.",
+    "risco": "Baixo"
+  },
+  "media.corporate-ir.net/media_files/IROL/SolarEdge/ir_v2.mp4": {
+    "observacao": "Este URL pertence à rede de entrega de conteúdo (CDN) da Corporate-IR.net, um serviço de infraestrutura amplamente utilizado por empresas de capital aberto para hospedar materiais de Relações com Investidores (IR). O arquivo específico é um vídeo institucional da SolarEdge, uma empresa líder global em tecnologias de energia inteligente (inversores solares).",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/d82e8435-6c98-4e33-95df-4f94e61e53e1/cover/f991e31a-c545-42e2-814b-5512907199b8/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games, a plataforma oficial de jogos do navegador Opera GX. O arquivo é uma prévia de vídeo (formato WebM) usada para ilustrar a capa de um jogo específico na vitrine da loja.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/9a6d6e35-2bd7-4e13-b34f-61644f69453b/cover/f6e51707-f069-4ae1-9d94-c2aa033bafb2/webm-640x360": {
+    "observacao": "Este URL pertence à plataforma GX.games, especificamente à infraestrutura de entrega de conteúdo (CDN) do navegador Opera GX. O arquivo é uma prévia em vídeo (formato WebM) usada para exibir a capa animada de um jogo na interface do navegador.",
+    "risco": "Baixo"
+  },
+  "img.rtbsystem.org/video/272/279/257/704bd5e3-0cef-4861-918d-57efba6f3a8b.mp4/3x2/492": {
+    "observacao": "Este URL pertence ao domínio rtbsystem.org, uma infraestrutura de tecnologia de publicidade (AdTech) operada pela AdSpirit. O link aponta para um fragmento de vídeo hospedado em um servidor de mídia (CDN) para exibição em anúncios.",
+    "risco": "Moderado"
+  },
+  "dns.google/dns-query": {
+    "observacao": "Este URL pertence ao serviço de DNS sobre HTTPS (DoH) do Google. É uma infraestrutura de rede que traduz nomes de domínios (como google.com) em endereços IP (como 8.8.8.8), mas de forma criptografada.",
+    "risco": "Baixo"
+  },
+  "chrome.cloudflare-dns.com/dns-query": {
+    "observacao": "Este URL pertence ao serviço de DNS sobre HTTPS (DoH) da Cloudflare, operado em parceria estratégica com o Google para usuários do navegador Chrome e sistemas baseados em Chromium (como o seu Opera GX).",
+    "risco": "Baixo"
+  },
+  "http://127.0.0.1:55947/service/kbservice.php": {
+    "observacao": "Este URL refere-se a um serviço rodando localmente no seu computador (127.0.0.1), na porta 55947, acessando o script kbservice.php.",
+    "risco": "Moderado"
+  },
+  "play.gx.games/game/a89e9044-6f64-4af2-81e7-2dee838fb851/cover/b1b07969-b234-4cc0-b721-768bf2f4e850": {
+    "observacao": "Este URL pertence à infraestrutura da plataforma GX.games, vinculada ao navegador Opera GX. O link aponta para a imagem de capa (cover) de um jogo específico hospedado na plataforma.",
+    "risco": "Baixo"
+  },
+  "http://127.0.0.1:55947/service/tunnel_verify.php": {
+    "observacao": "Este URL refere-se a um serviço rodando localmente no seu dispositivo (127.0.0.1), na porta 55947, acessando um script de verificação de \"túnel\" (tunnel_verify.php).",
+    "risco": "Moderado"
+  },
+  "www.google.com/async/imgv": {
+    "observacao": "Este URL pertence ao Google, especificamente à sua infraestrutura de busca de imagens. O endpoint /async/imgv é um serviço técnico utilizado para o carregamento assíncrono (dinâmico) de recursos visuais.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/6c40b98b-69e8-4ee9-9fe6-2ade31e0fbdc/cover/40b8121c-55bf-4614-89d9-84a7e766cda2/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games, que é a plataforma oficial de jogos do navegador Opera GX. O arquivo é uma prévia em vídeo (formato WebM) utilizada como capa animada para um jogo específico.",
+    "risco": "Baixo"
+  },
+  "w3-reporting-nel.reddit.com/reports": {
+    "observacao": "Este URL pertence ao sistema de monitoramento de performance do Reddit. O endpoint /reports é utilizado para coletar métricas técnicas sobre a conectividade e estabilidade da rede entre o seu navegador e os servidores do site.",
+    "risco": "Baixo"
+  },
+  "www.bing.com/qbox": {
+    "observacao": "Este URL pertence ao Bing, o mecanismo de busca da Microsoft. O endpoint /qbox (Query Box) é o serviço responsável pelas sugestões de pesquisa em tempo real (Auto-complete).",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/64f23fc7-c0ee-4f59-9be8-6ec9595391e4/cover/0174ffca-41fa-4681-8e1b-f961fd4f9350/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games, que é a infraestrutura oficial de jogos do navegador Opera GX. O arquivo é uma prévia em vídeo (formato WebM) utilizada como capa animada para um título específico na plataforma.",
+    "risco": "Baixo"
+  },
+  "playhop.com/clck/click": {
+    "observacao": "Este URL pertence ao Playhop, uma plataforma de jogos online casuais (frequentemente acessada via navegadores como o seu Opera GX). O endpoint /clck/click é um serviço técnico de rastreamento de cliques e redirecionamento.",
+    "risco": "Baixo"
+  },
+  "img.rtbsystem.org/video/272/279/257/704bd5e3-0cef-4861-918d-57efba6f3a8b.mp4/16x9/492": {
+    "observacao": "Este URL pertence ao domínio rtbsystem.org, uma infraestrutura de tecnologia de publicidade (AdTech) operada pela AdSpirit. O link aponta para um fragmento de vídeo hospedado em um servidor de mídia (CDN) para exibição em anúncios.",
+    "risco": "Moderado"
+  },
+  "play.gx.games/game/0a4c5892-5d6e-4bf4-9515-b0ce0f6fed64/cover/abdfafb4-6705-46d0-8257-a5e15aee1f25/webm-640x360": {
+    "observacao": "Este URL pertence ao domínio play.gx.games, que é a infraestrutura oficial de jogos do navegador Opera GX. O arquivo é uma prévia em vídeo (formato WebM) utilizada como capa animada para um título específico na plataforma.",
+    "risco": "Baixo"
+  },
+  "HTTP://ead.nativosdofuturo.com.br/login/token.php?username=67F5&password=4C94&service=webservice": {
+    "observacao": "Este URL pertence ao ambiente de ensino à distância (EAD) da plataforma Nativos do Futuro, uma instituição focada em educação e tecnologia. O endpoint token.php é utilizado para realizar a autenticação via API (Web Service), gerando um código de acesso (token) para que o sistema reconheça o usuário sem precisar pedir a senha novamente em cada ação.",
+    "risco": "Alto"
+  },
+  "http://ead.nativosdofuturo.com.br/login/token.php?username=67F5&password=4C94&service=webservice": {
+    "observacao": "Esta URL pertence ao portal de educação à distância (EAD) da Nativos do Futuro. O arquivo token.php é um serviço técnico (Web Service) utilizado para autenticar um usuário e gerar uma \"chave de acesso\" (token) que permite que aplicativos ou sistemas externos se conectem à plataforma de ensino.",
+    "risco": "Alto"
+  },
+  "https://datasphere.us.com/api/bot/heartbeat": {
+    "observacao": "Este URL pertence à infraestrutura da Datasphere, uma plataforma que fornece soluções de big data, análise de rede e serviços de nuvem. O endpoint /api/bot/heartbeat é uma ferramenta técnica de monitoramento de status (telemetria).",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/fe11798b-0cc2-456a-ae9b-fc1aaff15eab/cover/9bd6fd92-23e9-4aa2-af7b-64b278ad030a/webm-640x360": {
+    "observacao": "Este URL pertence à infraestrutura de mídia da plataforma GX.games, integrada ao navegador Opera GX. O arquivo é uma prévia em vídeo (formato WebM) utilizada para animar a capa de um jogo na vitrine da plataforma.",
+    "risco": "Baixo"
+  },
+  "th.bing.com/th": {
+    "observacao": "Este URL pertence ao Bing, o mecanismo de busca da Microsoft. O endpoint /th (Thumbnail) é o serviço de entrega de miniaturas e imagens em cache utilizado em toda a rede da Microsoft (Bing, Windows Spotlight, Edge e Windows Widgets).",
+    "risco": "Baixo"
+  },
+  "content-signature-2.cdn.mozilla.net/chains/normandy.content-signature.mozilla.org-2023-08-29-21-08-41.chain": {
+    "observacao": "O arquivo que você mencionou parece ser um certificado de cadeia (certificate chain) usado pelo navegador Firefox, especificamente relacionado ao serviço Normandy.",
+    "risco": "Baixo"
+  },
+  "https://suggestqueries-clients6.youtube.com/complete/search": {
+    "observacao": "Essa URL pertence a um serviço oficial do YouTube (propriedade da Google) e é responsável por uma funcionalidade que quase todos os utilizadores usam diariamente.",
+    "risco": "Moderado"
+  },
+  "www.rnengage.com/api/e/ca171105/e.js": {
+    "observacao": "O link www.rnengage.com/api/e/ca171105/e.js não é uma página da web convencional (um site para ser lido), mas sim um script de rastreamento e automação de marketing. O domínio rnengage.com está associado à plataforma corporativa Real Magnet (atualmente parte da Higher Logic), que é uma ferramenta amplamente utilizada no mundo todo para e-mail marketing e análise de engajamento de usuários.",
+    "risco": "Baixo"
+  },
+  "config.edge.skype.com/config/v1/Edge/141.0.3537.71": {
+    "observacao": "Esta URL pertence ao serviço de configuração da Microsoft para o ecossistema do Skype/Edge. Embora o nome contenha \"Skype\", ela é amplamente utilizada por vários componentes de comunicação da Microsoft, incluindo o Microsoft Teams e o próprio navegador Edge.",
+    "risco": "Baixo"
+  },
+  "merino.services.mozilla.com/api/v1/suggest": {
+    "observacao": "A URL merino.services.mozilla.com/api/v1/suggest pertence ao serviço oficial da Mozilla e faz parte da infraestrutura do navegador Firefox.",
+    "risco": "Baixo"
+  },
+  "www.rnengage.com/api/1/javascript/acs.js": {
+    "observacao": "Este é outro componente da plataforma RN Engage (também conhecida como Retention.com), a mesma que analisamos anteriormente. O arquivo acs.js é um módulo específico deste serviço de rastreamento.",
+    "risco": "Baixo"
+  },
+  "firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/changeset": {
+    "observacao": "Esta URL faz parte do sistema Remote Settings (Configurações Remotas) da Mozilla. É um mecanismo essencial que o Firefox utiliza para se manter atualizado sem precisar baixar uma nova versão do navegador inteiro.",
+    "risco": "Baixo"
+  },
+  "execution.metamask.io/iframe/10.2.1/index.html": {
+    "observacao": "Esta URL pertence à MetaMask, uma das carteiras de criptomoedas (wallet) mais utilizadas no mundo.",
+    "risco": "Baixo"
+  },
+  "www.proxifier.com": {
+    "observacao": "O Proxifier.com é o site oficial de uma ferramenta de rede legítima e muito conhecida chamada Proxifier. Ela permite que qualquer aplicativo de computador que não tenha suporte nativo a servidores proxy passe a operar através deles.",
+    "risco": "Baixo"
+  },
+  "cdn.intergi.com/prebid-experiments/feat/optable-sdk/prebid.05eaa3284c60ad6e334d.js": {
+    "observacao": "A URL cdn.intergi.com/prebid-experiments/feat/optable-sdk/prebid.05eaa3284c60ad6e334d.js refere-se a um script de publicidade programática.",
+    "risco": "Baixo"
+  },
+  "identity.bitwarden.com/connect/token": {
+    "observacao": "Esta URL é um endpoint de autenticação oficial do Bitwarden, um dos gerenciadores de senhas mais seguros e recomendados atualmente.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/c24b5491-8da2-4b65-8bf1-f0e069e71c21/cover/330cc5c1-472b-4d1b-8423-bffb450728fb/webm-640x360": {
+    "observacao": "Esta URL pertence ao ecossistema GX.games, uma plataforma da Opera integrada ao navegador Opera GX para jogos independentes (indie).",
+    "risco": "Baixo"
+  },
+  "api.bitwarden.com/config": {
+    "observacao": "Enquanto o link de identity servia para autenticar você, o api.bitwarden.com/config serve para o aplicativo obter as diretrizes de operação do sistema.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/eb77e638-5d6c-44f3-8ba6-4a9ca6c85998/cover/0bed5ff8-9f83-4885-ba22-661afcfc05fb/webm-640x360": {
+    "observacao": "Esta URL é praticamente idêntica à anterior da GX.games que analisamos, mudando apenas os identificadores únicos do jogo e da imagem.",
+    "risco": "Baixo"
+  },
+  "HTTP://192.168.0.106:5357/tasktracker.jsp": {
+    "observacao": "Esta URL é muito diferente das anteriores que analisamos. Enquanto as outras eram serviços de grandes empresas na nuvem, esta aponta para um dispositivo dentro da sua própria rede local (IP 192.168.0.106).",
+    "risco": "Moderado"
+  },
+  "googleads.g.doubleclick.net/pagead/ads": {
+    "observacao": "Esta é uma das URLs de publicidade mais comuns e onipresentes de toda a internet. Ela pertence ao Google Ads, especificamente à infraestrutura do Doubleclick, que é a tecnologia que o Google usa para gerenciar e servir anúncios em milhões de sites e aplicativos de terceiros.",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/062a369d-5498-457f-85ac-2d681807abbe/cover/3a37619d-755f-4ab1-bf50-d2f3fa8935dc/webm-640x360": {
+    "observacao": "Esta URL segue exatamente o mesmo padrão das anteriores da plataforma GX.games (Opera).",
+    "risco": "Baixo"
+  },
+  "apis.roblox.com/age-verification-service/v1/age-verification/verified-age": {
+    "observacao": "Esta URL pertence à infraestrutura oficial do Roblox e é utilizada para gerenciar um dos recursos de segurança e conformidade da plataforma.",
+    "risco": "Baixo"
+  },
+  "apis.roblox.com/user-settings-api/v1/account-insights/age-group": {
+    "observacao": "Esta URL é outro componente oficial da infraestrutura do Roblox, trabalhando em conjunto com a que analisamos anteriormente.",
+    "risco": "Baixo"
+  },
+  "g.oncehuman.game/imgp/k0he9o": {
+    "observacao": "A URL g.oncehuman.game/imgp/k0he9o pertence ao jogo Once Human, um popular RPG de sobrevivência em mundo aberto desenvolvido pela Starry Studio (NetEase).",
+    "risco": "Baixo"
+  },
+  "skims.com/__manifest": {
+    "observacao": "A URL skims.com/__manifest refere-se ao arquivo de manifesto do site oficial da marca SKIMS (marca de vestuário da Kim Kardashian).",
+    "risco": "Baixo"
+  },
+  "play.gx.games/game/70f246a1-110b-40f5-984a-4b27018c9ce1/cover/b6ec26b0-b90f-4b83-96a1-6f675b035ff2/webm-640x360": {
+    "observacao": "Esta URL segue exatamente o mesmo padrão das anteriores da plataforma GX.games (Opera) que você enviou.",
+    "risco": "Baixo"
+  },
+  "config.edge.skype.com/config/v1/Edge/147.0.3912.72": {
+    "observacao": "Endpoint oficial da Microsoft utilizado para fornecer arquivos de configuração, políticas de recursos e atualizações de conectividade para o navegador Microsoft Edge e componentes do ecossistema de comunicação (Skype/Teams).",
+    "risco": "Baixo"
+  },
+  "api.rabby.io/v1/currency/exchange_list": {
+    "observacao": "Este endereço pertence à Rabby Wallet, uma carteira de criptomoedas focada em redes EVM. O endpoint específico é utilizado pelo aplicativo para obter uma lista atualizada de taxas de câmbio e moedas suportadas para conversão de valores dentro da interface da carteira.",
+    "risco": "Moderado"
+  },
+  "https://www.procurarencontrar.com": {
+    "observacao": "Trata-se de um portal brasileiro focado em buscas de endereços, CEPs e localizações geográficas. O site funciona como um agregador de informações públicas de utilidade, permitindo a consulta de mapas e dados logísticos básicos.",
+    "risco": "Baixo"
+  },
+  "assine.uol.com.br/images/porteiras/assine-google/icon_APP_SEM_Anuncios.svg": {
+    "observacao": "Link direto para um recurso visual (ícone em formato SVG) hospedado nos servidores do UOL. O arquivo faz parte da interface de vendas de assinaturas, especificamente para destacar o benefício de navegação \"sem anúncios\" em aplicativos do grupo.",
+    "risco": "Baixo"
+  },
+  "cdn.intergi.com/pf": {
+    "observacao": "Endpoint de uma infraestrutura CDN usada para distribuição de conteúdo e possíveis scripts de rastreamento/publicidade.",
+    "risco": "Moderado"
+  },
+  "photos.fife.usercontent.google.com/pw/AP1GczPxI_ni31_NsPpiukEExFyVZYOqVXSlo6SuF9ynl853R9g4KEJw9YaocqU3TMuPu00V8LwqpxObnZICs_uPOkER6Cg2a6Q=w54-h72-k-rw-no": {
+    "observacao": "Essa URL pertence à infraestrutura do Google e serve para entrega de imagens hospedadas em serviços Google.",
+    "risco": "Baixo"
+  },
+  "i.pravatar.cc/100": {
+    "observacao": "Serviço usado para gerar avatares fictícios em aplicações e testes de desenvolvimento.",
+    "risco": "Baixo"
+  },
+  "config.edge.skype.com/config/v1/Edge/136.0.3240.50": {
+    "observacao": "O endpoint config.edge.skype.com/config/v1/Edge/136.0.3240.50 é compatível com tráfego legítimo do Microsoft Edge. Não há indícios, pelo domínio e documentação pública da Microsoft, de phishing, malware ou distribuição maliciosa.",
+    "risco": "Baixo"
+  },
+  "tr6.snapchat.com/p": {
+    "observacao": "tr6.snapchat.com/p aparenta ser um endpoint legítimo relacionado a tracking, ads measurement ou retargeting do Snapchat, não um domínio falso. Fontes como Cloudflare Radar e Netify registram o domínio como associado ao Snapchat, e análises públicas indicam uso para rastreamento publicitário.",
+    "risco": "Moderado"
+  },
+  "wtfismyip.com/json": {
+    "observacao": "Não há indicação comum de malware ou phishing, porém o domínio possui nomenclatura informal (“wtf”), o que pode gerar alertas em ambientes corporativos mais rígidos.",
+    "risco": "Baixo"
+  },
+  "kumo.network-n.com/dist/css/playlimitlesstcg.css": {
+    "observacao": "O link aparenta ser um recurso estático de publicidade da Network N usado no site LimitlessTCG, uma plataforma de torneios/decks de Pokémon TCG e outros card games. A configuração pública do kumo.network-n.com referencia LimitlessTCG, módulos de anúncios, analytics, consentimento e parceiros de adtech.",
+    "risco": "Moderado"
+  },
+  "www.paciencia.co": {
+    "observacao": "paciencia.co aparenta ser um site de jogos online gratuitos, com Paciência, Spider e Freecell. A Gridinsoft classifica o domínio como legítimo, com confiança alta.",
+    "risco": "Moderado"
+  },
+  "kumo.network-n.com/dist/app.js": {
+    "observacao": "app.js é um arquivo JavaScript principal hospedado em kumo.network-n.com, infraestrutura associada à Network N, empresa de mídia digital e publicidade. O script provavelmente controla:",
+    "risco": "Moderado"
+  },
+  "facebookcapi.filmsupply.com/events/9dff28568eeab1d33ee27d635757eaa551896bf51cd4914eb432cb2d61717814": {
+    "observacao": "O domínio facebookcapi.filmsupply.com aparenta ser uma implementação da Meta Conversion API (CAPI) utilizada pela plataforma Film Supply para medir eventos como:",
+    "risco": "Baixo"
+  },
+  "media1.giphy.com/media/v1.Y2lkPWZjZGU1NDk1NjljeGdic3d3N29wb21zYWEwaGVtcmY5bXR6MzNzdm9icmJ6MDVlZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/aGOgOKmyBxCk8/giphy.mp4": {
+    "observacao": "Exibição de GIFs animados e vídeos curtos incorporados em sites, chats e redes sociais.",
+    "risco": "Baixo"
+  },
+  "media3.giphy.com/media/v1.Y2lkPWZjZGU1NDk1MWVyYWpkejk1dm1qaHd3Z2xtZnZqNGFscHpnZHdyamt4ZXFic3dkeSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3NtY188QaxDdC/giphy.mp4": {
+    "observacao": "Exibir GIF/vídeo curto incorporado em sites, chats ou redes sociais.",
+    "risco": "Baixo"
+  },
+  "media1.giphy.com/media/v1.Y2lkPWFkZWE2ZTUydWUzYnRoaHp1dHBtMmE1cHBqbHJ1anM5dzF6YnBjbmlyaDZxbmRueCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/VNTMx3LkpG2anXpwbr/giphy-preview.mp4": {
+    "observacao": "Exibir uma prévia de GIF/vídeo curto em sites, chats ou redes sociais.",
+    "risco": "Baixo"
+  },
+  "cf-timedtext.aux.pv-cdn.net/4ba8/86bf/edfb/4eab-bc4f-7ff00af24385/46d567ab-2d32-4c03-9b85-eca1000c7b74.ttml2": {
+    "observacao": "Entrega de legendas temporizadas para vídeo/streaming.",
+    "risco": "Baixo"
+  },
+  "prebid.sv.rkdms.com/identity": {
+    "observacao": "Endpoint de identidade usado em publicidade programática.",
+    "risco": "Moderado"
+  },
+  "media3.giphy.com/media/v1.Y2lkPTM5MTQ0NmM0Zzl2YWt5N2J1NDZ0MnkydWFjczB0cTMwcXRzYTAxMmdxc2M4bG0xdSZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/hkE6wynetELGa7xOjq/giphy.mp4": {
+    "observacao": "Exibição de GIF/vídeo curto em sites, chats e redes sociais.",
+    "risco": "Baixo"
+  },
+  "media4.giphy.com/media/v1.Y2lkPWZjZGU1NDk1cHhyOXdhdnQ1b2Z1YzdocmNnY2E3Z2J6YnZ1b3JyeGxjOWowZnQycSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/gLWTWCg96RA0btDUm0/giphy.mp4": {
+    "observacao": "Exibição de GIF/vídeo curto em sites, chats e redes sociais.",
+    "risco": "Baixo"
+  },
+  "*torrent*": {
+    "observacao": "Protocolo de compartilhamento de arquivos P2P (peer-to-peer)",
+    "risco": "Moderado"
+  }
+}

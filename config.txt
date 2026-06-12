@@ -1,0 +1,10 @@
+# Configurações do BitDefender Report Analyzer
+# Modifique os valores conforme necessário
+
+largura=1100
+altura=800
+pasta_scripts=scripts
+pasta_relatorios=relatorios_gerados
+max_arquivos=12
+tema=claro
+min_tentativas_urls=30

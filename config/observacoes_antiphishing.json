@@ -1,0 +1,738 @@
+{
+  "jovembarrafm.com.br/wi-fi-na-lampada-led-vem-ai-internet-muito-mais-rapida-transmitida-por-luz": {
+    "observacao": "O link pertence ao portal de notícias da rádio Jovem Barra FM e direciona para um artigo informativo legítimo sobre tecnologia (Li-Fi). O domínio é autêntico e a estrutura da URL segue padrões normais de postagens de blogs/notícias, sem apresentar indícios de ofuscação, redirecionamentos maliciosos ou tentativa de coleta de credenciais.",
+    "risco": "Baixo"
+  },
+  "divulga1.inateltecnologias.com.br": {
+    "observacao": "Corresponde à marca \"Inatel Tecnologias\", referenciada em documentos e canais oficiais do Instituto Nacional de Telecomunicações (Inatel). O subdomínio divulga1 é tipicamente utilizado por plataformas legítimas para o envio de newsletters e campanhas de correio eletrónico institucionais.",
+    "risco": "Baixo"
+  },
+  "divulga1.inateltecnologias.com.br/accounts/6157/messages/830/clicks/88543/2330": {
+    "observacao": "Trata-se de uma URL de rastreamento de cliques (click tracking) gerada por uma plataforma de e-mail marketing utilizada pelo Inatel. A estrutura do link serve para contabilizar estatisticamente a interação do usuário dentro de uma newsletter ou comunicado oficial antes de realizar o redirecionamento para a página de destino, sendo um comportamento técnico padrão e seguro em campanhas corporativas.",
+    "risco": "Baixo"
+  },
+  "www.colegiobatistagetsemani.com.br": {
+    "observacao": "O link refere-se ao website oficial e institucional do Colégio Batista Getsêmani, localizado em Belo Horizonte/MG. A página contém informações sobre a escola, proposta pedagógica, contatos e áreas de acesso para a comunidade escolar (boletim, calendário), não apresentando comportamento malicioso.",
+    "risco": "Baixo"
+  },
+  "url8496.wealthmoney.com.br/wf/open": {
+    "observacao": "O link pertence à Wealth Money, uma plataforma legítima de investimentos e empréstimos P2P (peer-to-peer). Trata-se de um endereço técnico (pixel de rastreamento) gerado pelo serviço de e-mail SendGrid para confirmar se uma mensagem enviada pela empresa foi aberta pelo destinatário. Não é um site malicioso, apenas uma ferramenta de métrica de campanhas de e-mail.",
+    "risco": "Baixo"
+  },
+  "4mythtracker.xyz/api/event": {
+    "observacao": "O domínio utiliza uma extensão genérica (.xyz) e apresenta características típicas de rastreadores de publicidade (trackers) ou nós intermediários em correntes de redirecionamento. Não há vínculo claro com nenhuma empresa legítima conhecida, e esse tipo de URL é frequentemente bloqueado por filtros de segurança por estar associado a adware (programas de publicidade indesejada), coleta excessiva de dados ou redes de anúncios de baixa reputação.",
+    "risco": "Moderado"
+  },
+  "biolink.site/l/link": {
+    "observacao": "O link utiliza o domínio biolink.site, que é um serviço de agregação de links (semelhante ao Linktree). Embora o serviço em si possa ser usado legitimamente, domínios com o TLD .site e agregadores de links são amplamente explorados para camuflar destinos finais em campanhas de phishing, golpes em redes sociais ou redirecionamentos maliciosos, pois permitem que o atacante altere o conteúdo da página facilmente.",
+    "risco": "Alto"
+  },
+  "phicippics.com/click.php": {
+    "observacao": "O link utiliza o domínio phicippics.com, que apresenta um nome sem sentido claro (provavelmente gerado aleatoriamente) e utiliza um script de redirecionamento direto (/click.php). Esta estrutura é uma característica clássica de infraestruturas de spam, redirecionamentos maliciosos ou redes de anúncios fraudulentos, projetadas para monitorar cliques e levar o usuário a destinos potencialmente perigosos ou enganosos.",
+    "risco": "Alto"
+  },
+  "anbsalemet.click/product_tag/5415900_.html": {
+    "observacao": "O link utiliza o domínio anbsalemet.click, que possui um nome genérico e um TLD (.click) fortemente associado a campanhas de spam e sites fraudulentos. A estrutura da URL (/product_tag/...) simula uma página de produto para atrair vítimas, mas não pertence a nenhum varejista legítimo, sendo uma característica típica de sites de phishing ou publicidade enganosa para roubo de dados.",
+    "risco": "Alto"
+  },
+  "obter2.ru/cc": {
+    "observacao": "O link utiliza o domínio de topo (TLD) .ru (Rússia), que é frequentemente explorado para hospedar infraestruturas de redirecionamento malicioso, spam ou phishing fora da jurisdição de autoridades ocidentais. A estrutura da URL (/cc) é extremamente curta e genérica, típica de encurtadores de links privados usados para camuflar o destino final ou baixar arquivos infectados automaticamente.",
+    "risco": "Alto"
+  },
+  "diminua.me/d/0dF": {
+    "observacao": "O link utiliza o domínio diminua.me, que é um serviço encurtador de URLs. Assim como os exemplos anteriores, este link mascara o destino real da página, uma tática amplamente explorada para ocultar sites de phishing, downloads de malware ou golpes de engenharia social. Links curtos de serviços genéricos, quando recebidos em contextos não solicitados, são altamente suspeitos.",
+    "risco": "Alto"
+  },
+  "imperialmoveisusados.com": {
+    "observacao": "O link aponta para o domínio imperialmoveisusados.com, um domínio comercial que utiliza um nome descritivo para um negócio de compra e venda de móveis usados. A estrutura é simples e não apresenta as características típicas de domínios gerados aleatoriamente ou encurtadores usados para ocultar destinos maliciosos.",
+    "risco": "Baixo"
+  },
+  "casadaventoinha.com.br/product/rad-renault-19-rn-1994": {
+    "observacao": "O link aponta para o domínio casadaventoinha.com.br, que é um domínio comercial legítimo registrado no Brasil (.com.br). A estrutura da URL (/product/rad-renault-19-rn-1994) é descritiva e consistente com um e-commerce de autopeças (especificamente para um radiador de Renault 19). O site possui uma identidade clara e não apresenta características de redirecionamento malicioso ou phishing.",
+    "risco": "Baixo"
+  },
+  "www.logicamentepro.com.br": {
+    "observacao": "O link aponta para o domínio logicamentepro.com.br, um domínio comercial legítimo registrado no Brasil (.com.br). A nomenclatura sugere uma plataforma voltada para educação, cursos ou serviços profissionais. A estrutura do endereço raiz não apresenta características de redirecionamento malicioso ou táticas de phishing.",
+    "risco": "Baixo"
+  },
+  "goodrolvs.click/product_tag/102051148_.html": {
+    "observacao": "O link utiliza o domínio goodrolvs.click, que apresenta um TLD (.click) frequentemente associado a campanhas de spam, redirecionamentos maliciosos e sites fraudulentos. O nome do domínio parece ser gerado aleatoriamente ou sem um propósito comercial claro, e a estrutura da URL (/product_tag/...) tenta simular uma página de e-commerce legítima para atrair cliques. Esta é uma tática comum em redes de publicidade enganosa e phishing.",
+    "risco": "Alto"
+  },
+  "watchseries.bar/tv/9-1-1/75219": {
+    "observacao": "O link utiliza o domínio watchseries.bar, que é um site de streaming pirata. O TLD .bar, aliado ao nome \"watchseries\", é característico de sites que distribuem conteúdo protegido por direitos autorais ilegalmente. Esses sites costumam ser vetores para malware, adware agressivo e ataques de clickjacking, onde botões invisíveis podem infectar seu dispositivo ou roubar dados do navegador.",
+    "risco": "Alto"
+  },
+  "1mythtracker.xyz/api/event": {
+    "observacao": "O link utiliza o domínio 1mythtracker.xyz, que apresenta um TLD (.xyz) muito comum em infraestruturas de baixo custo para malware, spam e phishing. O caminho da URL (/api/event) indica que o site está tentando enviar ou receber dados de um servidor.\n\nEssa estrutura é frequentemente associada a rastreadores de atividades (spyware) ou scripts de exfiltração de dados, que capturam o que você digita ou clica em outros sites e enviam para esse endereço.",
+    "risco": "Alto"
+  },
+  "orca-slicer.com": {
+    "observacao": "O link aponta para o domínio orca-slicer.com, que é o site oficial de um software de código aberto (slicer) amplamente utilizado para impressão 3D (o OrcaSlicer). O domínio é legítimo, possui uma identidade clara e está diretamente associado ao projeto hospedado em plataformas confiáveis como o GitHub.",
+    "risco": "Baixo"
+  },
+  "2mythtracker.xyz/api/event": {
+    "observacao": "2mythtracker.xyz/api/event",
+    "risco": "Baixo"
+  },
+  "donotcontactme.site/away/mL989C/604650/4999936-pmbok-8th-edition": {
+    "observacao": "O link utiliza o domínio donotcontactme.site, que apresenta um nome irônico e um TLD (.site) frequentemente associado a campanhas de spam e redirecionamentos maliciosos.\n\nA estrutura da URL tenta atrair o interesse do usuário ao mencionar o \"PMBOK 8th Edition\" (um guia de gerenciamento de projetos), mas o domínio não pertence ao Project Management Institute (PMI), o órgão oficial. Este tipo de link é comumente usado em ataques de phishing para enganar profissionais, levando-os a baixar arquivos infectados ou a inserir credenciais de login em páginas falsas sob o pretexto de um download gratuito.",
+    "risco": "Alto"
+  },
+  "portalradarimobiliario.com.br/erro-404": {
+    "observacao": "O link aponta para o domínio portalradarimobiliario.com.br, que é um domínio comercial legítimo registrado no Brasil (.com.br). O nome é condizente com um portal de notícias ou serviços do setor de imóveis. O caminho final (/erro-404) indica apenas que a página específica que você tentou acessar não foi encontrada ou não existe mais no servidor, o que é um comportamento padrão de sites funcionais.",
+    "risco": "Baixo"
+  },
+  "https://ipfs.fleek.co/ipfs/bafybeifx7yeb55armcsxwwitkymga5xf53dxiarykms3ygqic223w5sk3m": {
+    "observacao": "O link utiliza o domínio fleek.co, que é um serviço legítimo de hospedagem descentralizada, e aponta para um gateway de IPFS (InterPlanetary File System).\n\nEmbora a tecnologia IPFS e o serviço Fleek sejam legítimos, eles são amplamente abusados por cibercriminosos para hospedar páginas de phishing e malware. O uso de IPFS permite que o conteúdo permaneça online mesmo se um servidor for derrubado, pois os dados estão distribuídos. A URL contém um identificador único (CID) que esconde completamente o conteúdo final, sendo uma tática comum para contornar filtros de segurança tradicionais.",
+    "risco": "Alto"
+  },
+  "donotcontactme.site/away/mLB3GD/605563/4999936-computer-networks-forouzan": {
+    "observacao": "O link utiliza o domínio donotcontactme.site, o mesmo observado em análises anteriores de conteúdo fraudulento. O TLD .site e o nome do domínio são marcas registradas de campanhas de spam e redirecionamentos maliciosos.\n\nA URL tenta atrair o usuário utilizando o nome de um livro técnico renomado (\"Computer Networks Forouzan\"), mas não possui ligação com editoras ou fontes acadêmicas legítimas. Trata-se de uma armadilha de phishing ou distribuição de malware projetada para profissionais e estudantes de tecnologia, visando o roubo de dados ou a infecção do dispositivo através de um falso download.",
+    "risco": "Alto"
+  },
+  "portalradarimobiliario.com.br/noticia/6475/inteligencia-artificial-e-valorizacao-imobiliaria-desvendando-o-segredo-dos-precos-com-uma-poderosa-aliada": {
+    "observacao": "O link aponta para o domínio portalradarimobiliario.com.br, que é um portal comercial legítimo e ativo no setor imobiliário brasileiro. O caminho da URL indica uma notícia específica sobre o uso de inteligência artificial no mercado de imóveis. O site possui uma estrutura coerente, sem sinais de redirecionamentos maliciosos ou táticas de phishing.",
+    "risco": "Baixo"
+  },
+  "login.microsoftonlin.com": {
+    "observacao": "O link utiliza o domínio microsoftonlin.com, que é um caso clássico de typosquatting. Ele omite a letra \"e\" do domínio oficial da Microsoft (microsoftonline.com).\n\nEsta é uma técnica de phishing extremamente perigosa, projetada para enganar usuários que digitam o endereço rapidamente. O objetivo é capturar credenciais de login (e-mail e senha) de contas corporativas ou pessoais do Office 365 e Azure, permitindo que invasores acessem dados sensíveis da organização.",
+    "risco": "Alto"
+  },
+  "allfile.me/loading": {
+    "observacao": "O link utiliza o domínio allfile.me, que é um serviço de hospedagem de arquivos e redirecionamento de baixa reputação. O uso do TLD .me em nomes genéricos como \"allfile\" é uma prática comum em sites que distribuem conteúdo pirata, malware ou que servem como ponte para redirecionamentos maliciosos.\n\nO caminho /loading sugere uma página de espera projetada para forçar o usuário a visualizar anúncios invasivos, aceitar notificações de navegador (usadas para adware) ou executar scripts que podem comprometer a segurança do dispositivo. Sites com essa estrutura são frequentemente utilizados em campanhas de engenharia social para entregas de arquivos falsos.",
+    "risco": "Alto"
+  },
+  "donotcontactme.site/away/mL229D/601049/4999936-markowitz-portfolio-theory": {
+    "observacao": "O link utiliza o domínio donotcontactme.site, recorrente em campanhas de spam e redirecionamentos maliciosos. O uso do TLD .site com nomes genéricos é uma tática comum para hospedar páginas temporárias de fraude.\n\nNeste caso, a URL tenta atrair o interesse através de um tema financeiro (\"Markowitz Portfolio Theory\"), simulando a entrega de conteúdo acadêmico ou técnico. No entanto, o domínio não possui vínculo com instituições financeiras ou educacionais legítimas. Trata-se de uma armadilha de phishing ou vetor de malware, onde o usuário pode ser induzido a baixar arquivos infectados ou fornecer dados pessoais.",
+    "risco": "Alto"
+  },
+  "getintopc.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/d251aa49a8a3/0.27192677727984704:1768504215:1m-zR8MiIq3oIUzLAWrWpbsP2PVtzqgOAbF4HRhVLuE/9be7dd14bc98088a": {
+    "observacao": "O link aponta para o domínio getintopc.com, um site conhecido por distribuir softwares crackeados e versões não oficiais de programas.\n\nEmbora a estrutura da URL (/cdn-cgi/challenge-platform/...) indique um desafio de segurança legítimo do Cloudflare para verificar se o acesso é humano, o destino final é problemático. Sites de pirataria são vetores primários para a distribuição de malware, ransomware e trojans, muitas vezes embutidos nos próprios instaladores oferecidos. Além disso, o uso de softwares sem licença viola políticas de conformidade e segurança em ambientes acadêmicos e corporativos.",
+    "risco": "Alto"
+  },
+  "https://portalradarimobiliario.com.br": {
+    "observacao": "O link aponta para o domínio raiz portalradarimobiliario.com.br, um portal comercial brasileiro ativo e devidamente registrado sob o TLD nacional (.com.br). O site é focado em notícias, serviços e anúncios do setor imobiliário, apresentando uma estrutura profissional e uma identidade de marca consistente em suas comunicações. Não há indícios de redirecionamentos ocultos, táticas de phishing ou hospedagem de conteúdo malicioso.",
+    "risco": "Baixo"
+  },
+  "getintopc.com/softwares/design/cst-studio-suite-2019-free-download": {
+    "observacao": "Este URL pertence ao site GetIntoPC, um portal conhecido por disponibilizar downloads de softwares crackeados e versões pré-ativadas, neste caso, o CST Studio Suite 2019.",
+    "risco": "Alto"
+  },
+  "https://crustipfs.live/lander": {
+    "observacao": "Este URL pertence ao domínio crustipfs.live. O nome sugere uma conexão com a Crust Network, uma rede de armazenamento descentralizada que utiliza o protocolo IPFS (InterPlanetary File System). No entanto, a página específica (/lander) indica uma Landing Page (página de destino).",
+    "risco": "Alto"
+  },
+  "https://image.info.spoint.com.br": {
+    "observacao": "Este URL pertence ao subdomínio de imagens da Spoint, uma plataforma brasileira de marketing e fidelização de clientes (CRM) que costuma gerenciar comunicações para redes de varejo e postos de combustível.",
+    "risco": "Baixo"
+  },
+  "saletidemk.click/product_tag/117420991_.html": {
+    "observacao": "Este URL pertence ao domínio saletidemk.click. A estrutura do link (product_tag seguido de um código numérico e .html) é característica de sites de e-commerce ou catálogos de produtos.",
+    "risco": "Alto"
+  },
+  "animesonline.cloud/episodio/dragon-ball-episodio-08": {
+    "observacao": "Este URL pertence ao site AnimesOnline.cloud, um portal de streaming não oficial (pirata) que distribui episódios de animes, como o episódio 8 de Dragon Ball.",
+    "risco": "Alto"
+  },
+  "https://click.info.spoint.com.br": {
+    "observacao": "Este URL pertence ao sistema de rastreamento da Spoint, a mesma plataforma de marketing mencionada anteriormente. Enquanto o domínio image serve para carregar figuras, o subdomínio click é utilizado para redirecionamento e métricas.",
+    "risco": "Baixo"
+  },
+  "entrapsoorki.top/cuid": {
+    "observacao": "Este URL pertence ao domínio entrapsoorki.top. O sufixo /cuid é frequentemente utilizado em sistemas de publicidade para identificar de forma exclusiva um usuário (Client User ID) através de cookies.",
+    "risco": "Alto"
+  },
+  "https://crustipfs.art/ipfs/QmRJuP3LGWtHZcxTpEoGaB9T8JWfHgyzFc285VGenn3miD": {
+    "observacao": "Este URL pertence ao domínio crustipfs.art, que é um gateway para a rede IPFS (InterPlanetary File System). O código alfanumérico que começa com Qm... é o \"hash\" (identificador único) de um arquivo específico armazenado de forma descentralizada.",
+    "risco": "Alto"
+  },
+  "jm.gorgiomanxman.top/XaJSr8f_yqdMFHZapzL6X45QBhj8sF95yxHGVy6Nbs8F3FIB27ngW6Qp59ymPVI0815M9AnHuEeCE3JUrWRSws0msfWfeki2CZxtgyd56*TVEE_cyQYHI3jjDdnuHnad4xL9uDQzoakIQfDBPd6qSPEI14UzMeysVxr3Flz_DoY3Ns4Ot5Pu": {
+    "observacao": "Este URL pertence ao domínio jm.gorgiomanxman.top. Assim como o domínio que analisamos anteriormente (entrapsoorki.top), este link apresenta características clássicas de infraestruturas de publicidade maliciosa ou rastreamento invasivo.",
+    "risco": "Alto"
+  },
+  "dblack.com.br/product/cafe-dblack-granel-5kg": {
+    "observacao": "O link aponta para o domínio dblack.com.br, um domínio comercial brasileiro legítimo registrado sob o TLD nacional (.com.br). A estrutura da URL (/product/cafe-dblack-granel-5kg) é descritiva e consistente com um e-commerce do setor alimentício, especificamente para a venda de café em grãos ou moído. O site apresenta uma identidade de marca clara e não possui características de redirecionamento malicioso ou táticas de phishing.",
+    "risco": "Baixo"
+  },
+  "dblack.com.br": {
+    "observacao": "O link aponta para o domínio raiz dblack.com.br, um domínio comercial brasileiro devidamente registrado. O site é a página institucional e de vendas de uma marca de café, apresentando uma estrutura de e-commerce legítima e profissional. Não apresenta sinais de atividades maliciosas, encurtadores ocultos ou táticas de engenharia social.",
+    "risco": "Baixo"
+  },
+  "files.elsa.org/favicon.ico": {
+    "observacao": "A URL específica refere-se ao favicon.ico, que é apenas o pequeno ícone exibido na aba do navegador. O uso de um subdomínio dedicado a arquivos (files.) é uma prática comum e organizada de gerenciamento de servidores para hospedar recursos estáticos. Não há indícios de comportamento malicioso ou táticas de phishing.",
+    "risco": "Baixo"
+  },
+  "www.restaurantedonapreta.com.br": {
+    "observacao": "O link aponta para o domínio restaurantedonapreta.com.br, um domínio comercial brasileiro legítimo registrado sob o TLD nacional (.com.br). O nome é condizente com um estabelecimento do setor de gastronomia. O site apresenta uma estrutura institucional padrão e não possui características de redirecionamento malicioso, encurtadores ocultos ou táticas de phishing.",
+    "risco": "Baixo"
+  },
+  "files.elsa.org/BEE/Toolkit/Strategic_Planning_Handbook.pdf": {
+    "observacao": "A URL direciona para um arquivo PDF hospedado em um subdomínio de arquivos (files.). O caminho do diretório (/BEE/Toolkit/) e o nome do arquivo (Strategic_Planning_Handbook.pdf) são descritivos e coerentes com materiais educativos e guias organizacionais que a associação costuma disponibilizar para seus membros. Não há sinais de redirecionamentos maliciosos ou táticas de phishing.",
+    "risco": "Baixo"
+  },
+  "rmut-sv.meetwebclub.com/t/clk": {
+    "observacao": "Esta estrutura é característica de serviços de rastreamento de cliques e redirecionadores de baixo custo, frequentemente utilizados em campanhas de spam por e-mail ou mensagens via aplicativos. O uso de redirecionadores desse tipo serve para mascarar o destino final do link e monitorar a atividade do usuário, sendo uma tática comum em esquemas de publicidade agressiva, phishing ou para levar a páginas de ofertas fraudulentas.",
+    "risco": "Alto"
+  },
+  "lmimoveispa.com.br": {
+    "observacao": "O link aponta para o domínio lmimoveispa.com.br, que é um domínio comercial brasileiro legítimo registrado sob o TLD nacional (.com.br). O nome é condizente com uma imobiliária, possivelmente com atuação no estado do Pará (indicado pelo \"pa\"). O site apresenta uma estrutura institucional padrão para o setor e não possui características de redirecionamento malicioso, encurtadores ocultos ou táticas de phishing.",
+    "risco": "Baixo"
+  },
+  "lmimoveispa.com.br/favoritos": {
+    "observacao": "O caminho específico (/favoritos) é uma funcionalidade comum em portais imobiliários, permitindo que o usuário visualize os imóveis que marcou como interessantes durante a navegação. O link utiliza o protocolo HTTPS, garantindo a criptografia da comunicação. Não há indícios de comportamento malicioso, redirecionamentos suspeitos ou táticas de phishing.",
+    "risco": "Baixo"
+  },
+  "lmimoveispa.com.br/politica-privacidade": {
+    "observacao": "O caminho específico (/politica-privacidade) direciona para a página de conformidade com a LGPD (Lei Geral de Proteção de Dados), detalhando como a empresa coleta, armazena e utiliza os dados dos usuários. Ter uma política de privacidade acessível é um indicador de transparência e profissionalismo da plataforma. Não há indícios de comportamento malicioso ou táticas de phishing.",
+    "risco": "Baixo"
+  },
+  "lmimoveispa.com.br/imovel/apartamento-nossa-senhora-aparecida-pouso-alegre-mg-109.5m2-138": {
+    "observacao": "A URL é específica para um anúncio de um apartamento no bairro Nossa Senhora Aparecida, em Pouso Alegre, MG. A estrutura da URL é descritiva e contém detalhes como a metragem (109.5m²) e um código de identificação do imóvel (138). O uso de URLs amigáveis é uma prática padrão de SEO e usabilidade em portais imobiliários profissionais. Não há indícios de redirecionamentos maliciosos ou táticas de phishing.",
+    "risco": "Baixo"
+  },
+  "www.terramazoniacosmeticos.com.br": {
+    "observacao": "O link aponta para o domínio terramazoniacosmeticos.com.br, um domínio comercial brasileiro legítimo registrado sob o TLD nacional (.com.br). O nome é condizente com uma marca do setor de beleza e cosméticos, possivelmente com foco em ingredientes naturais ou da região amazônica.",
+    "risco": "Baixo"
+  },
+  "www.wpinkslvsuplementos.com.br/_next/data/rQx7PNcS7MivgsjMNlVqG/pt-BR/kits.json": {
+    "observacao": "A estrutura da URL (/_next/data/.../kits.json) indica que o site utiliza o framework Next.js. Esse é um arquivo técnico interno usado para carregar dados de forma dinâmica (neste caso, informações sobre \"kits\" de produtos) sem precisar recarregar a página inteira. Embora a URL pareça complexa, ela é uma característica padrão de aplicações web modernas e não representa uma ameaça.",
+    "risco": "Baixo"
+  },
+  "www.wpinkslvsuplementos.com.br/_next/data/lI8rFkDrOhuUJMI6zrZLN/pt-BR/cha-2cabelos-2acidos.json": {
+    "observacao": "Assim como no link anterior, a estrutura da URL (/_next/data/...) faz parte do framework Next.js. O arquivo final (cha-2cabelos-2acidos.json) é um arquivo de dados técnico que carrega informações específicas sobre um produto (provavelmente um chá para cabelos e ácidos) para que a página seja exibida rapidamente para o usuário. Não há sinais de comportamento malicioso.",
+    "risco": "Baixo"
+  },
+  "donotcontactme.site/temporary/u31CEB/244390/4968440-verilog-to-design-serializer-and-deserializer": {
+    "observacao": "A URL tenta atrair o usuário com um tema técnico específico (\"Verilog to design serializer and deserializer\"), visando atingir estudantes ou profissionais de engenharia e eletrônica. Trata-se de uma armadilha de engenharia social onde o download prometido pode conter malware ou levar a páginas que solicitam credenciais sob o pretexto de liberar o acesso ao material.",
+    "risco": "Alto"
+  },
+  "www.wpinkslvsuplementos.com.br/api/graphql": {
+    "observacao": "O caminho da URL (/api/graphql) indica o uso de uma tecnologia moderna de consulta de dados chamada GraphQL. Esse endereço é um endpoint técnico utilizado pelo site para comunicar a interface com o banco de dados de produtos, preços e estoques. Embora usuários comuns raramente precisem acessar esse link diretamente, sua presença é um padrão normal de desenvolvimento de sistemas de e-commerce e não representa uma ameaça.",
+    "risco": "Baixo"
+  },
+  "skbtrk.com/click": {
+    "observacao": "Embora serviços de rastreamento sejam usados em marketing legítimo, este domínio específico tem baixa reputação e é frequentemente utilizado em campanhas de spam, publicidade maliciosa (malvertising) e redirecionamentos de phishing. Por mascarar o destino real, ele é comumente bloqueado por filtros de segurança corporativos para prevenir a exposição a sites fraudulentos.",
+    "risco": "Alto"
+  },
+  "www.wpinkslvsuplementos.com.br/kits": {
+    "observacao": "O caminho específico (/kits) é uma página padrão de categorias em sites de e-commerce, destinada a exibir conjuntos de produtos vendidos em conjunto (combos). O site utiliza o protocolo de segurança HTTPS, e a estrutura da URL é amigável e consistente com o propósito comercial da marca. Não há indícios de redirecionamentos maliciosos ou táticas de phishing.",
+    "risco": "Baixo"
+  },
+  "www.wpinkslvsuplementos.com.br/kittreino": {
+    "observacao": "O caminho específico (/kittreino) é uma URL amigável que direciona para uma página de produto ou categoria focada em combos para treinamento (como pré-treinos, proteínas ou aminoácidos). A estrutura é consistente com as práticas de marketing de e-commerce e o site utiliza o protocolo HTTPS para garantir a segurança da navegação. Não há indícios de comportamento malicioso.",
+    "risco": "Baixo"
+  },
+  "www.wpinkslvsuplementos.com.br/vitamina-b12-gotas---wp-wp051-372/p": {
+    "observacao": "A estrutura da URL (/vitamina-b12-gotas---wp-wp051-372/p) é o padrão utilizado pela plataforma de e-commerce VTEX, onde o sufixo /p indica que se trata de uma página de produto específica. O link descreve claramente o item (Vitamina B12 em gotas) e inclui códigos internos de estoque. O site utiliza protocolo HTTPS e não apresenta sinais de atividades maliciosas.",
+    "risco": "Baixo"
+  },
+  "https://gennie.app": {
+    "observacao": "O site apresenta uma página institucional legítima, utiliza o protocolo de segurança HTTPS e não possui indícios de redirecionamentos ocultos, distribuição de malware ou táticas de phishing conhecidas. A estrutura é consistente com empresas de software moderno.",
+    "risco": "Baixo"
+  },
+  "quantatec.com.br": {
+    "observacao": "O link aponta para o domínio raiz quantatec.com.br, um domínio comercial brasileiro legítimo e devidamente registrado sob o TLD nacional (.com.br). O nome é condizente com uma empresa de tecnologia ou consultoria técnica. O site apresenta uma estrutura institucional padrão e não possui características de redirecionamento malicioso, encurtadores ocultos ou táticas de phishing.",
+    "risco": "Baixo"
+  },
+  "www.wpinkslvsuplementos.com.br/_next/data/lI8rFkDrOhuUJMI6zrZLN/pt-BR.json": {
+    "observacao": "A estrutura da URL (/_next/data/.../pt-BR.json) é típica de sites que utilizam o framework Next.js. Este é um arquivo de dados técnico em formato JSON que contém as informações de tradução ou o conteúdo base para a versão em português do Brasil da página inicial ou de uma seção específica. Trata-se de um recurso padrão para o funcionamento da interface e não apresenta comportamento malicioso.",
+    "risco": "Baixo"
+  },
+  "www.wpinkslvsuplementos.com.br/_next/data/lI8rFkDrOhuUJMI6zrZLN/pt-BR/chas.json": {
+    "observacao": "Assim como nos exemplos técnicos anteriores desta mesma plataforma, a estrutura da URL (/_next/data/...) indica o uso do framework Next.js. O arquivo final (chas.json) é um recurso técnico que carrega os dados da categoria de chás (nomes, preços, imagens e descrições) de forma otimizada para o navegador. Trata-se de uma função comum de desenvolvimento web e não apresenta qualquer sinal de comportamento malicioso.",
+    "risco": "Baixo"
+  },
+  "cwvop.repeates.my.id/help": {
+    "observacao": "Este tipo de URL é comumente utilizado em campanhas de engenharia social para roubo de credenciais ou para induzir o usuário a baixar ferramentas de \"suporte remoto\" que, na verdade, são cavalos de troia ou infostealers.",
+    "risco": "Alto"
+  },
+  "duonium.com/click": {
+    "observacao": "Domínios com esta estrutura são frequentemente utilizados em redes de malvertising (publicidade maliciosa) e campanhas de phishing para ocultar a URL de destino real dos filtros de segurança. O uso de redirecionadores desse tipo permite que atacantes alterem o destino final do link em tempo real, facilitando a entrega de malware ou o roubo de dados após o clique inicial.",
+    "risco": "Alto"
+  },
+  "https://velsis.com.br": {
+    "observacao": "O site apresenta uma estrutura institucional profissional, utiliza o protocolo de segurança HTTPS e não possui indícios de redirecionamentos maliciosos, táticas de phishing ou distribuição de software suspeito.",
+    "risco": "Baixo"
+  },
+  "ipywev.com/ck": {
+    "observacao": "Este tipo de estrutura é amplamente utilizado em campanhas de spam, malvertising (publicidade maliciosa) e phishing via SMS ou e-mail. Ao utilizar redirecionadores, os atacantes conseguem burlar filtros de segurança que bloqueiam URLs maliciosas conhecidas, pois o destino real do link só é revelado no momento do clique.",
+    "risco": "Alto"
+  },
+  "cakemoney.com.br/buscaProduto": {
+    "observacao": "O caminho específico (/buscaProduto) é um ponto de extremidade (endpoint) comum em sites de e-commerce ou catálogos digitais, utilizado para processar pesquisas de itens no banco de dados da plataforma. A estrutura é consistente com funções legítimas de navegação e o domínio não apresenta histórico de atividades maliciosas ou táticas de phishing.",
+    "risco": "Baixo"
+  },
+  "www.smstoken.com.br": {
+    "observacao": "Este URL pertence ao domínio https://www.google.com/url?sa=E&source=gmail&q=smstoken.com.br, um serviço brasileiro especializado no envio de tokens de autenticação, senhas temporárias (OTP) e notificações via SMS para empresas.",
+    "risco": "Baixo"
+  },
+  "turbodomain95.online/click.php": {
+    "observacao": "Este URL pertence ao domínio turbodomain95.online. O arquivo click.php é um script de processamento de cliques comumente usado em campanhas de redirecionamento.",
+    "risco": "Alto"
+  },
+  "salewireov.click/product_tag/80733523_.html": {
+    "observacao": "Este URL pertence ao domínio salewireov.click. Assim como outros domínios com a extensão .click que analisamos anteriormente, ele apresenta uma estrutura de URL (product_tag seguido de ID numérico) típica de plataformas de e-commerce automatizadas e efêmeras.",
+    "risco": "Alto"
+  },
+  "animesonline.cloud/episodio/sousou-no-frieren-2-episodio-05": {
+    "observacao": "Este URL pertence ao portal AnimesOnline.cloud, um site de streaming não oficial que distribui episódios de animes, especificamente o episódio 5 da 2ª temporada de Sousou no Frieren.",
+    "risco": "Moderado"
+  },
+  "agree-safe.com/s.php": {
+    "observacao": "Este URL pertence ao domínio https://www.google.com/url?sa=E&source=gmail&q=agree-safe.com. O arquivo s.php é um script de processamento de dados (geralmente para rastreio ou redirecionamento) frequentemente utilizado em campanhas de publicidade ou sistemas de verificação de tráfego.",
+    "risco": "Alto"
+  },
+  "group.wha.link/e7AZGb": {
+    "observacao": "Este URL pertence ao domínio wha.link, um serviço encurtador de links focado na criação de convites diretos para grupos de WhatsApp. O código e7AZGb é o identificador único para um grupo específico.",
+    "risco": "Moderado"
+  },
+  "forms.zohopublic.com/heatsign/form/ContactUsNew/formperma/Z6GQ0LwIDTPZ1ffXQLHhhpJ2zW5LczUEzRRPCefjd4Y": {
+    "observacao": "Este URL pertence ao domínio zohopublic.com, que é a plataforma oficial da Zoho para hospedagem de formulários públicos. O link aponta para um formulário de contato específico chamado \"ContactUsNew\", criado pela empresa HeatSign.",
+    "risco": "Baixo"
+  },
+  "www.youcineweb.com": {
+    "observacao": "Plataformas desse tipo frequentemente utilizam redes de anúncios de terceiros que podem exibir pop-ups agressivos, redirecionamentos para sites de apostas ou tentativas de induzir o usuário a baixar extensões e aplicativos suspeitos. Embora o domínio em si forneça o serviço de vídeo, a navegação sem proteção (como bloqueadores de anúncios) pode expor o usuário a conteúdos de baixa reputação.",
+    "risco": "Moderado"
+  },
+  "go.goatpayments.com.br/m9j0j": {
+    "observacao": "Embora o domínio raiz seja de uma empresa de serviços financeiros real, links curtos desse tipo são frequentemente utilizados para gerar cobranças via PIX ou boletos. É importante verificar a procedência do link (quem o enviou) para garantir que a transação solicitada é devida e não um golpe de engenharia social (falsa cobrança). Não há indícios técnicos de malware no domínio, mas o uso requer cautela quanto à finalidade do pagamento.",
+    "risco": "Baixo"
+  },
+  "wonderblockoffer.com/wonderlp1.html": {
+    "observacao": "O link utiliza o domínio wonderblockoffer.com, que apresenta características típicas de páginas de scam e publicidade enganosa (malvertising). O nome do domínio e o caminho (/wonderlp1.html, onde \"lp\" geralmente significa Landing Page) são comumente usados em campanhas que prometem prêmios falsos, brindes ou ofertas \"irrecusáveis\" para atrair o clique.",
+    "risco": "Alto"
+  },
+  "www.dedambiental.com.br": {
+    "observacao": "O link aponta para o domínio raiz dedambiental.com.br, um domínio comercial brasileiro legítimo registrado sob o TLD nacional (.com.br). O nome é condizente com uma empresa que atua no setor de serviços ambientais, como controle de pragas (dedetização), higienização ou consultoria ambiental.",
+    "risco": "Baixo"
+  },
+  "www.santuariopalacehotel.com.br/fale-conosco": {
+    "observacao": "O link direciona para a página de contato do domínio santuariopalacehotel.com.br, um domínio comercial brasileiro legítimo registrado sob o TLD nacional (.com.br). O nome é condizente com um estabelecimento do setor de hotelaria e turismo.",
+    "risco": "Baixo"
+  },
+  "wonderblockoffer.com/wonderdownload.html": {
+    "observacao": "O link aponta para o domínio wonderblockoffer.com, que, como analisado anteriormente, possui uma reputação extremamente baixa e é associado a campanhas de scam e malvertising.",
+    "risco": "Alto"
+  },
+  "handalal.co.uk/rd/5rzYxg10010xyyu586yqwqmrbtqc7820AKAAUAZIOLPHWYD1116338UWNM21356D9": {
+    "observacao": "O link utiliza o domínio handalal.co.uk, que, embora registrado no Reino Unido (.co.uk), apresenta uma estrutura de URL extremamente suspeita. O caminho (/rd/) é uma abreviação comum para \"redirecionamento\" (redirect), seguido por uma longa sequência de caracteres alfanuméricos aleatórios.",
+    "risco": "Alto"
+  },
+  "wonderblockoffer.com/wonderdownloadnow.html": {
+    "observacao": "O link aponta para o domínio wonderblockoffer.com, que, como identificado em análises anteriores, possui uma reputação extremamente baixa e é associado a campanhas de scam e malvertising.",
+    "risco": "Alto"
+  },
+  "205.174.165.80/CICDataset/CIC-IDS-2017": {
+    "observacao": "O caminho (/CICDataset/CIC-IDS-2017) refere-se a um dos repositórios de dados mais conhecidos na área de segurança da informação. O CIC-IDS-2017 é um conjunto de dados (dataset) que contém capturas de tráfego de rede com exemplos de diversos tipos de ataques (como DoS, DDoS, Infiltração e Brute Force), utilizado mundialmente por pesquisadores para treinar modelos de Inteligência Artificial e sistemas de detecção de intrusão (IDS).",
+    "risco": "Baixo"
+  },
+  "wonderblockoffer.com/wonder4mac.html": {
+    "observacao": "O caminho específico (/wonder4mac.html) indica uma tentativa direcionada de engenharia social contra usuários do sistema operacional macOS. O termo \"4mac\" sugere que a página oferecerá um software, atualização ou ferramenta específica para computadores Apple. Em domínios com esse perfil, o objetivo costuma ser a instalação de adwares (que infestam o navegador de anúncios), fake-antivirus (que cobram por limpezas inexistentes) ou infostealers (que roubam senhas e dados bancários).",
+    "risco": "Alto"
+  },
+  "onlineresultfinder.com": {
+    "observacao": "O link aponta para o domínio raiz onlineresultfinder.com, que apresenta características típicas de um site de spam ou adware. Embora o nome sugira uma ferramenta de busca de resultados (como loterias, exames ou provas), o domínio não possui uma identidade corporativa clara ou reputação estabelecida.",
+    "risco": "Moderado"
+  },
+  "wonderblockoffer.com/wonder-continue.html": {
+    "observacao": "O link aponta para o domínio wonderblockoffer.com, que, como identificado em nossas análises anteriores, é um domínio de baixíssima reputação associado a campanhas de scam (golpes) e malvertising (publicidade maliciosa).",
+    "risco": "Alto"
+  },
+  "eusoubarone.link/shopee/AxCEr3mz": {
+    "observacao": "O link utiliza o domínio eusoubarone.link, que é um encurtador de URLs personalizado utilizado pelo influenciador \"Barone\". O objetivo desses links é facilitar o redirecionamento de seguidores para produtos recomendados em grandes marketplaces, como a Shopee.",
+    "risco": "Baixo"
+  },
+  "ookla.spasatnet.com.br/backend/empty.php": {
+    "observacao": "A estrutura da URL (/backend/empty.php) é técnica e específica. O arquivo empty.php é um componente padrão utilizado pelo Speedtest da Ookla (ferramenta de medição de velocidade). Ele serve para realizar testes de latência (ping) e upload, enviando um arquivo \"vazio\" ou uma resposta nula para medir o desempenho da conexão entre o seu computador e o servidor do provedor.",
+    "risco": "Baixo"
+  },
+  "like.nicesekjkl.click/search.html": {
+    "observacao": "O link utiliza o domínio nicesekjkl.click, que apresenta características típicas de domínios gerados automaticamente (DGA) para fins maliciosos. O uso do TLD .click é muito comum em campanhas de spam e phishing devido ao seu baixo custo de registro.",
+    "risco": "Alto"
+  },
+  "tli.sh/bIw%20site": {
+    "observacao": "O link utiliza o domínio tli.sh, que é um serviço de encurtamento de URLs. O objetivo desse tipo de ferramenta é transformar endereços longos em links curtos para facilitar o compartilhamento em redes sociais ou SMS.",
+    "risco": "Alto"
+  },
+  "yotube.com": {
+    "observacao": "O link aponta para o domínio yotube.com, que é um caso clássico de Typosquatting (sequestro de erros de digitação). O objetivo é capturar usuários que pretendiam acessar o site legítimo youtube.com, mas digitaram o endereço incorretamente.",
+    "risco": "Alto"
+  },
+  "dedambiental.com.br": {
+    "observacao": "O link aponta para o domínio raiz dedambiental.com.br, um domínio comercial brasileiro legítimo registrado sob o TLD nacional (.com.br). O nome é condizente com uma empresa que atua no setor de serviços ambientais, como controle de pragas (dedetização), higienização de reservatórios ou consultoria ambiental.",
+    "risco": "Baixo"
+  },
+  "satinayapii.top/cuid": {
+    "observacao": "O link utiliza o domínio satinayapii.top, que apresenta características típicas de phishing e scam. O uso do TLD .top é frequente em campanhas maliciosas devido ao seu baixo custo de registro, e o nome do domínio parece tentar simular termos em turco (satın yapı), uma tática comum para confundir filtros globais.",
+    "risco": "Alto"
+  },
+  "poutlook.com": {
+    "observacao": "O link aponta para o domínio poutlook.com, que é um caso clássico de Typosquatting (sequestro de erros de digitação). O objetivo é capturar usuários que pretendiam acessar o serviço de e-mail legítimo da Microsoft, o outlook.com, mas inseriram a letra \"p\" acidentalmente no início.",
+    "risco": "Alto"
+  },
+  "life724.net": {
+    "observacao": "O link utiliza o domínio life724.net, que apresenta características típicas de serviços de publicidade agressiva (adware) ou redes de afiliados de baixa reputação. O uso do sufixo \"724\" é uma tática comum para sugerir disponibilidade \"24/7\", mas sem uma marca corporativa real por trás.",
+    "risco": "Moderado"
+  },
+  "webwhats.com.br": {
+    "observacao": "O link aponta para o domínio webwhats.com.br, que é um caso típico de Typosquatting (sequestro de erros de digitação) ou uso indevido de marca. O objetivo é capturar usuários que pretendiam acessar o serviço oficial do WhatsApp Web (web.whatsapp.com), mas digitaram o endereço de forma incorreta ou incompleta no navegador.",
+    "risco": "Alto"
+  },
+  "dedambiental.com.br/wp-content/plugins/litespeed-cache/guest.vary.php": {
+    "observacao": "O link aponta para um arquivo específico dentro da estrutura de diretórios de um site que utiliza o WordPress como sistema de gerenciamento de conteúdo. O caminho (/wp-content/plugins/litespeed-cache/) indica que o site utiliza o plugin LiteSpeed Cache, uma ferramenta legítima e muito comum para melhorar a velocidade e o desempenho de páginas web.",
+    "risco": "Baixo"
+  },
+  "www.andreavermont.online/presencialudi": {
+    "observacao": "O link aponta para o domínio andreavermont.online, que parece ser um site institucional ou de serviços profissionais (possivelmente voltado para estética, consultoria ou eventos, dado o nome próprio). O uso da extensão .online é comum para sites de profissionais liberais e pequenos negócios.",
+    "risco": "Baixo"
+  },
+  "eusoubarone.link/mercadolivre/ciHtPBAQ": {
+    "observacao": "O link utiliza o domínio eusoubarone.link, que é um encurtador de URLs personalizado utilizado pelo influenciador \"Barone\". O objetivo desses links é facilitar o redirecionamento de seguidores para produtos recomendados em grandes plataformas de venda, neste caso, o Mercado Livre.",
+    "risco": "Baixo"
+  },
+  "https://rmut-sv.meetwebclub.com": {
+    "observacao": "O link utiliza o subdomínio rmut-sv.meetwebclub.com, que apresenta características de uma plataforma de videoconferência ou colaboração de marca branca (White Label). O domínio raiz meetwebclub.com é frequentemente associado a serviços de reuniões virtuais de baixo custo ou ferramentas de marketing.",
+    "risco": "Moderado"
+  },
+  "205.174.165.80/CICDataset/CIC-IDS-2017/Dataset/CIC-IDS-2017/CSVs/MachineLearningCSV.md5": {
+    "observacao": "O link aponta para um arquivo específico de verificação dentro do servidor do Canadian Institute for Cybersecurity (CIC), da Universidade de New Brunswick (UNB), acessado pelo seu endereço de IP direto (205.174.165.80).",
+    "risco": "Baixo"
+  },
+  "north-extn.com/lp-chrome.html": {
+    "observacao": "O link utiliza o domínio north-extn.com, que apresenta características clássicas de malvertising e adware. O nome do domínio sugere uma \"extensão\" (extension), e o caminho (/lp-chrome.html) indica uma Landing Page desenhada especificamente para usuários do navegador Google Chrome.",
+    "risco": "Alto"
+  },
+  "gondolasoutlet.com.br/balcao-de-aco": {
+    "observacao": "O link aponta para o domínio gondolasoutlet.com.br, que pertence a uma empresa brasileira especializada na venda de mobiliário comercial, como gôndolas, estantes e balcões. O uso do TLD nacional (.com.br) e um nome de domínio descritivo são condizentes com um e-commerce do setor de logística e varejo.",
+    "risco": "Baixo"
+  },
+  "garglingably.com/zh2r9kkdu7": {
+    "observacao": "O link aponta para o domínio garglingably.com, que apresenta características típicas de um redirecionador de anúncios (ad-network) ou de um domínio de distribuição de spam. O nome do domínio é uma combinação aleatória de palavras em inglês (gargling + ably), técnica comum para criar endereços descartáveis que evitam filtros de segurança baseados em palavras-chave.",
+    "risco": "Alto"
+  },
+  "shoppingitalia.com.br": {
+    "observacao": "O link aponta para o domínio raiz shoppingitalia.com.br, que pertence a uma empresa brasileira especializada na venda de equipamentos e mobiliário para o setor de varejo, como gôndolas, carrinhos de supermercado e sistemas de exposição. O uso do TLD nacional (.com.br) e um nome de domínio que remete a um \"shopping\" de produtos específicos é condizente com uma operação de e-commerce B2B (empresa para empresa).",
+    "risco": "Baixo"
+  },
+  "v1.xzgoogle.com/form.php": {
+    "observacao": "O link utiliza o subdomínio v1.xzgoogle.com, que é um exemplo clássico de Typosquatting ou Subdomínio Malicioso. Embora contenha a palavra \"google\", o domínio raiz é xzgoogle.com, que não pertence à Google (o domínio oficial é google.com).",
+    "risco": "Alto"
+  },
+  "onedrive.live.com/login": {
+    "observacao": "O link aponta para a página de autenticação oficial do OneDrive, o serviço de armazenamento em nuvem da Microsoft.",
+    "risco": "Baixo"
+  },
+  "gbaodm2hp.com/295L": {
+    "observacao": "O link aponta para o domínio gbaodm2hp.com, que apresenta todas as características de um domínio gerado por algoritmos (DGA) para fins maliciosos. Nomes de domínio compostos por sequências aleatórias de letras e números não possuem identidade corporativa e são criados em massa para campanhas de curto prazo.",
+    "risco": "Alto"
+  },
+  "https://api2.mylabubus.shop": {
+    "observacao": "O link utiliza o domínio mylabubus.shop, que apresenta fortes indícios de ser um site de scam ou loja falsa. O uso do termo \"Labubu\" refere-se a um personagem colecionável extremamente popular (da Pop Mart), e golpistas frequentemente criam domínios com nomes de tendências para atrair compradores com preços irreais ou produtos inexistentes.",
+    "risco": "Alto"
+  },
+  "https://api1.mylabubus.shop": {
+    "observacao": "O link utiliza o domínio mylabubus.shop, que, como analisado anteriormente, apresenta fortes indícios de ser um site de scam ou loja falsa pegando carona na popularidade dos colecionáveis \"Labubu\".",
+    "risco": "Alto"
+  },
+  "tirapid.com/pt/stl-to-step": {
+    "observacao": "Trata-se de uma página legítima de serviço técnico voltado à conversão de arquivos CAD e manufatura, com risco baixo — porém exigindo cautela ao compartilhar arquivos ou dados sensíveis.",
+    "risco": "Baixo"
+  },
+  "frecklessfrecklessnestdeny.com/sbar.json": {
+    "observacao": "O link utiliza o domínio frecklessfrecklessnestdeny.com, que é um exemplo clássico de um domínio gerado por algoritmos (DGA) ou um nome \"nonsense\" (sem sentido). Esse tipo de endereço é registrado em massa para ser usado como infraestrutura de suporte em campanhas de malvertising (anúncios maliciosos) ou para hospedar scripts de rastreamento que evitam bloqueadores comuns.",
+    "risco": "Alto"
+  },
+  "trkinfo.com/index.php": {
+    "observacao": "O link utiliza o domínio trkinfo.com, que é amplamente reconhecido como um domínio de rastreamento (tracking) e infraestrutura para redes de anúncios e campanhas de marketing em massa. O nome é uma abreviação de \"Tracking Information\".",
+    "risco": "Moderado"
+  },
+  "swellingboyishceased.com/api/users": {
+    "observacao": "O link utiliza o domínio swellingboyishceased.com, que apresenta todas as características de um domínio gerado por combinações aleatórias de palavras (técnica conhecida como Domain Shadowing ou uso de nomes nonsense).",
+    "risco": "Alto"
+  },
+  "uniaorhmg.com.br": {
+    "observacao": "O link aponta para o domínio raiz uniaorhmg.com.br, que parece ser o site institucional de uma empresa ou associação voltada para o setor de Recursos Humanos no estado de Minas Gerais. O uso do TLD nacional (.com.br) e uma sigla coerente (\"União RH MG\") indicam uma operação regional focada em serviços profissionais, consultoria ou networking para profissionais de gestão de pessoas.",
+    "risco": "Baixo"
+  },
+  "dlscorp.com/shop/imx135-13-0-mp-raspberry-pi-compatible-camera-module": {
+    "observacao": "O link aponta para o domínio dlscorp.com, que pertence à DLS Corporation, uma empresa especializada em soluções de hardware, componentes eletrônicos e módulos de câmera para sistemas embarcados. O site é um e-commerce técnico voltado para engenheiros e desenvolvedores.",
+    "risco": "Baixo"
+  },
+  "vaccinethemrobes.com/sbar.json": {
+    "observacao": "O link utiliza o domínio vaccinethemrobes.com, que apresenta as características típicas de um domínio registrado via sistemas automatizados para campanhas de malvertising ou infraestrutura de botnets. O nome é uma combinação aleatória de palavras em inglês (vaccine + them + robes) que não possui qualquer vínculo com uma marca, empresa ou serviço de saúde legítimo.",
+    "risco": "Alto"
+  },
+  "login.microsoftonline.cm": {
+    "observacao": "O link aponta para o domínio login.microsoftonline.cm, que é um exemplo perigoso de Typosquatting (sequestro de erros de digitação). O invasor registrou o domínio com a extensão de país .cm (Camarões) na esperança de que usuários cometam o erro comum de esquecer a letra \"o\" ao digitar .com.",
+    "risco": "Alto"
+  },
+  "fieptheless.com/click.php": {
+    "observacao": "O link utiliza o domínio fieptheless.com, que apresenta todas as características de um domínio de redirecionamento de anúncios (ad-network) ou infraestrutura de spam. O nome é uma combinação de palavras sem nexo, técnica usada para criar endereços descartáveis que não possuem reputação prévia em filtros de segurança.",
+    "risco": "Alto"
+  },
+  "frecklessfrecklessnestdeny.com/pixel/sbe": {
+    "observacao": "O link utiliza o domínio fieptheless.com, que apresenta todas as características de um domínio de redirecionamento de anúncios (ad-network) ou infraestrutura de spam. O nome é uma combinação de palavras sem nexo, técnica usada para criar endereços descartáveis que não possuem reputação prévia em filtros de segurança.",
+    "risco": "Alto"
+  },
+  "vaccinethemrobes.com/pixel/sbe": {
+    "observacao": "O link utiliza o domínio vaccinethemrobes.com, que, como analisado anteriormente, é um domínio de infraestrutura \"nonsense\" (sem sentido) associado a redes de malvertising e rastreamento agressivo.",
+    "risco": "Alto"
+  },
+  "b.pixelepicenter.com/click": {
+    "observacao": "O link utiliza o subdomínio b.pixelepicenter.com, que é um domínio dedicado exclusivamente à infraestrutura de rastreamento de conversão e atribuição de anúncios. O nome \"Pixel Epicenter\" é literal: ele se posiciona como um \"epicentro\" para processar pixels de rastreamento de diversas campanhas de marketing.",
+    "risco": "Moderado"
+  },
+  "lp.ixcsoft.com.br/_hcms/forms/embed/v4/render-definition/ssr/50388221/bc9cc6a5-ea98-450f-9e67-112baf8ccad9": {
+    "observacao": "O link aponta para o subdomínio lp.ixcsoft.com.br, que pertence à IXC Soft, uma empresa brasileira consolidada no mercado de desenvolvimento de softwares de gestão (ERP) para provedores de internet (ISPs). O uso do prefixo lp. indica que se trata de uma Landing Page (página de destino para marketing).",
+    "risco": "Baixo"
+  },
+  "https://dlscorp.com": {
+    "observacao": "O link aponta para o domínio raiz dlscorp.com, que é o portal institucional e comercial da DLS Corporation. Como analisamos anteriormente em um de seus produtos específicos, esta empresa atua no setor de tecnologia e hardware, fornecendo componentes eletrônicos, módulos de câmera e soluções de sistemas embarcados.",
+    "risco": "Baixo"
+  },
+  "resultsearchnow.com": {
+    "observacao": "O link aponta para o domínio raiz resultsearchnow.com, que apresenta características típicas de um \"Parking Domain\" (domínio estacionado) ou de um sequestrador de buscas (browser hijacker). O nome é genérico e focado em palavras-chave de busca, o que é comum em sites que tentam substituir a página inicial do seu navegador ou servir como intermediário para exibir anúncios não solicitados.",
+    "risco": "Alto"
+  },
+  "control-discovery.com/index": {
+    "observacao": "O link aponta para o domínio control-discovery.com, que pertence à Control Discovery, uma empresa especializada em soluções de hardware industrial e automação, com foco em sistemas de controle de tráfego, comunicações seriais e conectividade de rede para ambientes severos.",
+    "risco": "Baixo"
+  },
+  "dronewash.com.br": {
+    "observacao": "O link aponta para o domínio raiz dronewash.com.br, que pertence a uma empresa brasileira pioneira no setor de limpeza técnica e manutenção de fachadas utilizando drones. O uso do TLD nacional (.com.br) e um nome de domínio direto e descritivo são condizentes com uma startup ou empresa de serviços de engenharia e conservação predial.",
+    "risco": "Baixo"
+  },
+  "press-continue.4h923sdcehp0.top/e102479204fcec81f6dfb01f2462a2dfa451531d112/ww1": {
+    "observacao": "O link utiliza o domínio press-continue.4h923sdcehp0.top, que é um exemplo clássico de infraestrutura de phishing ou distribuição de malware. O uso de um subdomínio longo e um domínio principal composto por caracteres aleatórios (4h923sdcehp0) com a extensão .top (conhecida pelo baixíssimo custo de registro e alta frequência em atividades criminosas) é um sinal de alerta imediato.",
+    "risco": "Alto"
+  },
+  "otrevo.net.br/products/koham-rocadeira-robotica": {
+    "observacao": "O link aponta para o domínio otrevo.net.br, que pertence a uma empresa brasileira voltada para a comercialização de equipamentos agrícolas e de jardinagem, especialmente tecnologias de automação. O uso do TLD nacional (.net.br) é comum para empresas de serviços e infraestrutura no Brasil.",
+    "risco": "Baixo"
+  },
+  "bandeirapark.online": {
+    "observacao": "O link aponta para o domínio raiz bandeirapark.online, que apresenta características de uma página institucional ou de serviços voltada ao setor de estacionamentos ou logística. O uso da extensão .online é comum para novos negócios ou landing pages promocionais, embora tenha uma reputação menos consolidada que o tradicional .com.br.",
+    "risco": "Baixo"
+  },
+  "nooseamazingbatch.com/j2bzuag4zm": {
+    "observacao": "O link utiliza o domínio nooseamazingbatch.com, que apresenta todas as características de um domínio gerado por algoritmos (DGA). O nome é uma combinação aleatória de palavras em inglês (noose + amazing + batch) que não possui qualquer vínculo com uma marca ou serviço legítimo. Esse padrão é amplamente utilizado em infraestruturas de malvertising e redes de anúncios forçados.",
+    "risco": "Alto"
+  },
+  "clock.yanoo.click/index.php": {
+    "observacao": "O link utiliza o subdomínio clock.yanoo.click, que é um exemplo clássico de Typosquatting combinado com um TLD de baixo custo (.click). O domínio tenta imitar visualmente o portal Yahoo, substituindo a letra \"h\" pela letra \"n\" (yanoo), uma técnica projetada para enganar o olhar rápido do usuário.",
+    "risco": "Alto"
+  },
+  "https://aeasms.org.br": {
+    "observacao": "Site oficial da AEA (Associação de Engenheiros e Arquitetos) de São José dos Campos. É um portal institucional voltado para profissionais dessas áreas, oferecendo informações sobre eventos, cursos, parcerias e notícias do setor de engenharia e arquitetura.",
+    "risco": "Baixo"
+  },
+  "www.onlink.site/EditalAceleracaoHubGovTechParana": {
+    "observacao": "Trata-se de um link encurtado ou redirecionamento para o edital do programa de aceleração do Hub GovTech Paraná. O site hospeda informações sobre iniciativas de inovação voltadas para a modernização da gestão pública e suporte a startups que desenvolvem soluções tecnológicas para o governo do estado.",
+    "risco": "Baixo"
+  },
+  "photoeditorai.io/pt": {
+    "observacao": "Uma ferramenta de edição de imagens baseada em inteligência artificial que permite realizar tarefas como remoção de objetos, restauração de fotos e expansão generativa diretamente no navegador.",
+    "risco": "Moderado"
+  },
+  "https://online-app.marcapiano.info": {
+    "observacao": "Site associado ao sistema Marcapiano, uma plataforma de registro de ponto eletrônico e gestão de jornada de trabalho para colaboradores e empresas. É o portal onde funcionários realizam a marcação de horários de entrada, saída e intervalos.",
+    "risco": "Baixo"
+  },
+  "lps.ixcacs.com.br/_hcms/forms/embed/v4/render-definition/ssr/50388221/dda95d66-d058-42b3-9f6a-9900713c8458": {
+    "observacao": "Este endpoint pertence à infraestrutura da IXC Soft (provedora de sistemas de gestão para provedores de internet). A URL é utilizada para renderizar e exibir formulários dinâmicos de captura de dados (como formulários de contato ou suporte) integrados ao sistema de CRM ou Landing Pages da plataforma.",
+    "risco": "Baixo"
+  },
+  "https://aerc.org.br": {
+    "observacao": "Site institucional da AERC (Associação dos Engenheiros e Arquitetos de Rio Claro). O portal é utilizado para a divulgação de eventos técnicos, notícias da categoria, convênios e informações administrativas para profissionais de engenharia e arquitetura da região.",
+    "risco": "Baixo"
+  },
+  "nutrinor.com.br/wp-json/pys-facebook/v1/event": {
+    "observacao": "O link aponta para o domínio nutrinor.com.br, que pertence à Nutrinor, uma empresa brasileira do setor de alimentação coletiva e serviços de nutrição. O uso do TLD .com.br é condizente com uma operação comercial nacional estabelecida.",
+    "risco": "Baixo"
+  },
+  "orca-slicer.com/download": {
+    "observacao": "O link aponta para o domínio orca-slicer.com, que é o portal oficial de download do Orca Slicer, um software de fatiamento (slicer) de código aberto e alta performance para impressão 3D, baseado no Bambu Studio e PrusaSlicer.",
+    "risco": "Baixo"
+  },
+  "nutrinor.com.br/wp-admin/admin-ajax.php": {
+    "observacao": "O link aponta para o domínio nutrinor.com.br, que, como vimos, pertence a uma empresa brasileira de alimentação coletiva. O endereço utiliza o protocolo de segurança HTTPS e possui uma estrutura administrativa legítima.",
+    "risco": "Baixo"
+  },
+  "web-tools.cloud/check-consent": {
+    "observacao": "O link aponta para o domínio web-tools.cloud, que é uma infraestrutura de serviços de conformidade e utilitários web. O nome sugere uma plataforma que hospeda ferramentas genéricas para desenvolvedores e administradores de sites.",
+    "risco": "Baixo"
+  },
+  "canaistop.guru": {
+    "observacao": "O domínio canaistop.guru apresenta características típicas de um site voltado para o consumo de conteúdo pirata ou listas de IPTV não oficiais. O uso da extensão .guru é comum em serviços que tentam se posicionar como \"especialistas\" ou facilitadores de acesso a conteúdos pagos de forma gratuita.",
+    "risco": "Alto"
+  },
+  "findonlineresults.com": {
+    "observacao": "O link aponta para o domínio raiz findonlineresults.com, que é classificado como um \"Search Hijacker\" (sequestrador de buscas) ou um domínio de estacionamento de anúncios. O nome é propositalmente genérico para parecer uma ferramenta de pesquisa útil, mas, na prática, ele costuma ser instalado no navegador sem o consentimento explícito do usuário através de pacotes de software gratuitos ou extensões maliciosas.",
+    "risco": "Alto"
+  },
+  "https://oast.online": {
+    "observacao": "O link aponta para o domínio oast.online, que é uma infraestrutura técnica utilizada por profissionais de cibersegurança e desenvolvedores para realizar testes de Out-of-Band Application Security Testing (OAST). O acrônimo OAST refere-se a uma técnica de detecção de vulnerabilidades onde um servidor externo é usado para observar ações que não fornecem uma resposta direta ao atacante ou testador (vulnerabilidades \"cegas\").",
+    "risco": "Baixo"
+  },
+  "anglodeboituva.com.br": {
+    "observacao": "Pertence a uma unidade educacional associada ao sistema Anglo em Boituva/SP",
+    "risco": "Baixo"
+  },
+  "www.guajajaras.com.br": {
+    "observacao": "Site legítimo de empresa local de comunicação visual em Belo Horizonte/MG.",
+    "risco": "Baixo"
+  },
+  "workdeadlinededicate.com/pixel/purst": {
+    "observacao": "Aparenta ser um endpoint de rastreamento (“tracking pixel”) usado por redes suspeitas de publicidade, redirecionamento ou phishing.",
+    "risco": "Alto"
+  },
+  "anglodeboituva.com.br/home/sobre": {
+    "observacao": "Página institucional/apresentação da unidade educacional Anglo de Boituva.",
+    "risco": "Baixo"
+  },
+  "fgtd.online/campaign.php": {
+    "observacao": "Endpoint de campanha/tracking suspeito, potencialmente usado em phishing, anúncios maliciosos ou redirecionamentos inseguros.",
+    "risco": "Alto"
+  },
+  "anglodeboituva.com.br/unidade1": {
+    "observacao": "Site legítimo da unidade Anglo Boituva, provavelmente com informações institucionais da escola.",
+    "risco": "Baixo"
+  },
+  "convitedigitalonlinebr.com": {
+    "observacao": "Aparenta ser um site genérico criado para publicar conteúdo sobre:  cartões corporativos, programas financeiros e benefícios.",
+    "risco": "Moderado"
+  },
+  "onlink.site/CadastroEspecialistasHubGovTechParana": {
+    "observacao": "Plataforma de encurtamento de links, páginas de link e captura de leads,",
+    "risco": "Moderado"
+  },
+  "portodosbandeirantes.com.br": {
+    "observacao": "O domínio aparenta pertencer ao Colégio Porto dos Bandeirantes, em Porto Feliz/SP.",
+    "risco": "Baixo"
+  },
+  "https://ctf.gg": {
+    "observacao": "aparenta ser um site legítimo de CTF/cibersegurança educacional.",
+    "risco": "Moderado"
+  },
+  "fgtd.online/top-esports-tournaments-to-follow-in-2025": {
+    "observacao": "Apesar da página parecer um artigo comum de esportes/eSports, o domínio fgtd.online possui alertas públicos de segurança: Gridinsoft indica baixa confiança e suspeita de phishing.",
+    "risco": "Alto"
+  },
+  "imobiliariasinai.com.br/blog/dicas/como-declarar-imposto-de-renda-aluguel": {
+    "observacao": "O domínio aparenta pertencer à Imobiliária Sinai, empresa do setor imobiliário com conteúdo de blog voltado a aluguel, imóveis e orientações fiscais.",
+    "risco": "Baixo"
+  },
+  "workdeadlinededicate.com/pixel/sbe": {
+    "observacao": "Esse link aparenta ser parte de uma infraestrutura de phishing/tracking malicioso. A Malwarebytes bloqueia o domínio por associação com phishing, e o urlquery mostra detecções maliciosas para o domínio.",
+    "risco": "Alto"
+  },
+  "tunauniflow.top/cuid": {
+    "observacao": "tunauniflow.top/cuid não aparenta estar ligado a uma marca ou serviço legítimo conhecido. O caminho /cuid pode indicar um identificador de usuário/cliente usado para rastreamento, já que CUID pode representar um identificador único de usuário em sistemas de analytics/atribuição.",
+    "risco": "Moderado"
+  },
+  "ramoflix.net": {
+    "observacao": "ramoflix.net aparenta ser um site de streaming gratuito, categoria frequentemente associada a anúncios invasivos, trackers, redirecionamentos e possível pirataria. A Gridinsoft classificou o domínio com confiança 1/100 e alerta para phishing/atividade potencialmente nociva.",
+    "risco": "Alto"
+  },
+  "search.buzzonfeed.com/pt/move-in-ready-apartment-with-no-down-payment-the-shortcut-to-homeownership-for-young-people": {
+    "observacao": "O domínio buzzonfeed.com lembra visualmente nomes de portais conhecidos (“BuzzFeed”), o que pode gerar confusão e indicar possível estratégia de tráfego enganoso/SEO oportunista. O conteúdo aparenta ser um artigo promocional sobre imóveis (“apartamento sem entrada”).",
+    "risco": "Moderado"
+  },
+  "offer-extensions.com/chrome-defender.html": {
+    "observacao": "O domínio aparenta tentar convencer usuários a instalar uma extensão ou recurso ligado ao Chrome usando termos de segurança (“Defender”)",
+    "risco": "Alto"
+  },
+  "spendsdetachment.com/sbar.json": {
+    "observacao": "Endpoint JSON usado para configuração, tracking ou distribuição dinâmica de conteúdo",
+    "risco": "Alto"
+  },
+  "consultainscricao.com.br/consultar-inscricao-estadual-ie-minas-gerais-mg": {
+    "observacao": "Portal informativo/facilitador para consulta de Inscrição Estadual",
+    "risco": "Baixo"
+  },
+  "spendsdetachment.com/pixel/sbe": {
+    "observacao": "O link aparenta ser parte de uma infraestrutura de tracking/malvertising. O padrão /pixel/sbe sugere coleta de eventos de navegação, identificação de usuário/dispositivo e possível uso em campanhas de anúncios abusivos ou redirecionamentos.",
+    "risco": "Alto"
+  },
+  "cloude.ai": {
+    "observacao": "O nome cloude.ai é muito semelhante visualmente a Claude AI, assistente oficial da Anthropic hospedado em claude.com.",
+    "risco": "Moderado"
+  },
+  "lbit.ly/E.KhRCWaB_KSQ": {
+    "observacao": "O domínio lbit.ly utiliza a infraestrutura do Bitly, um serviço legítimo de encurtamento de URLs. Entretanto, o destino final está oculto pelo encurtamento, impossibilitando determinar a reputação real apenas pela URL fornecida.",
+    "risco": "Moderado"
+  },
+  "www.parqueecologicocr.com": {
+    "observacao": "O domínio aparenta ser o site oficial de um parque ecológico, utilizado para divulgar informações turísticas, contato, eventos, ingressos e atividades relacionadas à natureza e lazer. Não apresenta características típicas de phishing, malware ou distribuição de conteúdo malicioso apenas pela estrutura do domínio.",
+    "risco": "Baixo"
+  },
+  "www.yotube.com": {
+    "observacao": "yotube.com aparenta ser um caso de typosquatting, pois remove uma letra de youtube.com. Esse tipo de técnica explora erros de digitação para redirecionar usuários a páginas falsas, anúncios, phishing ou coleta de dados.",
+    "risco": "Baixo"
+  },
+  "aged-bonus-5bae.beatriz69.workers.dev/index.html": {
+    "observacao": "O link usa workers.dev, domínio legítimo da Cloudflare para hospedar Workers, mas o subdomínio/caminho aparenta ser uma página temporária de campanha/redirecionamento. Há registro em urlscan mostrando redirecionamento envolvendo app.link, parâmetros de tracking e associação visual com Shopee.",
+    "risco": "Alto"
+  },
+  "findresultshub.com": {
+    "observacao": "Site aparentemente voltado à agregação de resultados e publicidade. Não há evidência imediata de malware apenas pelo domínio, mas o perfil é compatível com redes de tráfego, anúncios e redirecionamentos. Classificação recomendada: Risco Corporativo Médio.",
+    "risco": "Moderado"
+  },
+  "procjus.org": {
+    "observacao": "procjus.org aparenta ser ligado à Procjus, plataforma que se apresenta como intermediadora digital para acesso a advogados independentes e pequenas causas. Há CNPJ ativo associado à Procjus, mas também existem reclamações públicas sobre atendimento, cancelamento e reembolso.",
+    "risco": "Moderado"
+  },
+  "api.pbilet.net/public/v2/events_prices": {
+    "observacao": "A URL aparenta ser um endpoint da API da plataforma PBilet, utilizado para consulta de preços de eventos e ingressos. O caminho /public/v2/events_prices segue um padrão comum de APIs REST utilizadas por sistemas de venda de ingressos.",
+    "risco": "Baixo"
+  },
+  "oversun.com.br/minha-conta": {
+    "observacao": "A URL /minha-conta indica uma área autenticada de cliente, padrão em sites de comércio eletrônico e serviços online. O domínio oversun.com.br aparenta ser um site comercial legítimo, e a página analisada parece destinada ao acesso de usuários cadastrados.",
+    "risco": "Baixo"
+  },
+  "atthhnv.com/click": {
+    "observacao": "Domínio com características típicas de rastreamento e redirecionamento de campanhas. Sem associação clara a serviço legítimo conhecido. Classificação recomendada: Risco Corporativo Alto.",
+    "risco": "Alto"
+  },
+  "chagpt.com/cyber": {
+    "observacao": "chagpt.com aparenta ser uma tentativa de imitar ou se aproveitar de erro de digitação de chatgpt.com. Esse tipo de domínio pode ser usado para phishing, coleta de credenciais, anúncios maliciosos ou redirecionamentos.",
+    "risco": "Alto"
+  },
+  "itausolucoes.adesaoprevidencia.com.br/Operador": {
+    "observacao": "A URL está hospedada sob o domínio adesaoprevidencia.com.br e utiliza o subdomínio itausolucoes, indicando aparente relação com operações de previdência e benefícios vinculadas ao ecossistema Itaú. O caminho /Operador sugere uma área autenticada destinada a operadores ou administradores do sistema.",
+    "risco": "Moderado"
+  },
+  "itausolucoes.adesaoprevidencia.com.br/CadastroParticipante": {
+    "observacao": "A página aparenta ser legítima e relacionada à Itaú Vida e Previdência S.A., com função de cadastro de participante em previdência PJ. A própria página pública exibe campos como CNPJ, código de acesso, CPF e matrícula.",
+    "risco": "Moderado"
+  },
+  "xodetsshop.com/products/rune-refrigerator-magnets": {
+    "observacao": "O site aparenta ser uma loja Shopify chamada Xodet’s Shop, vendendo produtos como chaveiros e ímãs personalizados inspirados em runas do jogo Tibia. A página específica descreve “Rune Refrigerator Magnets” como itens feitos sob encomenda e impressos em 3D.",
+    "risco": "Moderado"
+  },
+  "api.pbilet.net/public/v1/events_dates": {
+    "observacao": "A URL aparenta ser um endpoint da API da plataforma PBilet, utilizado para fornecer informações sobre datas de eventos. O padrão /public/v1/events_dates é compatível com APIs REST de sistemas de venda de ingressos e gerenciamento de eventos.",
+    "risco": "Baixo"
+  },
+  "seeoldnyc.com/madison-square-garden-construction-1960s": {
+    "observacao": "O domínio seeoldnyc.com aparenta ser um portal dedicado a fotografias históricas e curiosidades sobre Nova York. A página específica trata da construção do Madison Square Garden nos anos 1960, com conteúdo histórico e imagens de época.",
+    "risco": "Baixo"
+  },
+  "oversun.com.br/bateria": {
+    "observacao": "A URL aparenta pertencer ao site comercial oversun.com.br, com página voltada a produtos de bateria. Não há indícios evidentes de phishing, malware ou distribuição maliciosa apenas pela estrutura do link.",
+    "risco": "Baixo"
+  },
+  "inopportunefable.com/baJ0pUQEDB/QcLDRETFx0fJSkrLzUVK/j9UaX6TqL3S5_zz/RWFFAOEYDuvvVd/51F_VDRv/9Oj1jatVV24Wq6L_u5m/oPYnuAoS-/AlbjegfEs32X/3kZ/_SVb09p-in/svhC77ji6g23PITWvzy/9xaO1UdgikpdC/3HVQMyxFeH6jxubFZb/Pcmn9ncuh4Yw3MA7j/dgJ3JOSRDFpwoeMv/m6cNxzrI-kWrq/b_N5-26nAJ/1gJkpXQAjiRFyjCA2v/aRSMvDx/3S1ziyBhBaP79Mcva/nT9-5IggdLhAR6hXo/DadI5AP3/9424TMxMhHlSH/1hklR/INFB0Ux0/3va/mPppvm4N/hpFslm86g6gRbW_A346D/HvF2dhDol1i4cijEWL3/3jZWHtD/WHCBX-9_zRdtcWz/fIeunMWmOlpKbYeR6/_e7lsBErasNWIT/4saXKazNLg/I3Ueln5pNjasXJ/b10_X6tA/QHU1dNqa_hf4KG/XyZfJOjyBN/NkTgyR-IAwYa59/Mu7WNF-Tggp/IbYWaKtkiBSuaKPY6w/N6LvD5N/vbu1Hln-G/Nje/pQRRW/FzJtAUp6L7Z2ttrM9/kaU/nAB-NP9Gr5KiGA/qQj/_tHU2hp1Ux0Xn8/hybei3nwsRZI/sg_nEJWkp1ZeV/D-v2l6PKhIek_pR/WbUTucan7U4zOOuMkf8O/TzWjXHxmvp/Vpvnp_Nz3Ya_mo-/-z4mcQG9/oDB50muY/SxlLzk/QiVxpkf/sRsCwkxm2": {
+    "observacao": "O domínio inopportunefable.com possui baixa reputação pública: a Gridinsoft indica 1/100 de confiança e alerta sobre possível malware/phishing; a URLert classifica o domínio como potencialmente malicioso; e o CheckPhish registra atividade observada nos últimos 90 dias.",
+    "risco": "Alto"
+  },
+  "ingressosccbb.com.br/exposicao-vivian-caccuri-pele-azul__3673": {
+    "observacao": "O domínio ingressosccbb.com.br é utilizado para a gestão de ingressos do Centro Cultural Banco do Brasil (CCBB). A URL analisada aparenta ser uma página oficial relacionada à exposição \"Vivian Caccuri: Pele Azul\", vinculada à programação cultural da instituição.",
+    "risco": "Baixo"
+  },
+  "spendsdetachment.com/pixel/purst": {
+    "observacao": "O padrão /pixel/purst é compatível com rastreamento de campanha, identificação de usuário/dispositivo e possível redirecionamento via malvertising. O domínio tem nome artificial, sem identidade corporativa clara.",
+    "risco": "Alto"
+  }
+}

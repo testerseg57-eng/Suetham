@@ -1,0 +1,878 @@
+{
+  "tera-term-5.4-installer_dpbwc-1.exe|C:\\Users\\mayara.paula\\Downloads\\tera-term-5.4-installer_dpbwc-1.exe": {
+    "observacao": "Este é o instalador do Tera Term, um emulador de terminal legítimo usado para conexões SSH e serial. O arquivo está na pasta de downloads, e o sufixo no nome sugere que foi baixado de um portal de terceiros, o que é comum para ferramentas de rede, mas exige atenção à integridade do instalador.",
+    "risco": "Baixo"
+  },
+  "frpc.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\8487c2be-b3a6-405a-b5df-d68b3907610e_QuickSite_CLI_V0.3.0_DEV.zip.10e\\bin\\frpc.exe": {
+    "observacao": "Este arquivo é o cliente do Fast Reverse Proxy (frp), uma ferramenta de alto desempenho usada para expor servidores locais atrás de NATs ou firewalls para a internet. Por estar localizado em uma pasta temporária e associado a uma ferramenta de linha de comando em desenvolvimento (QuickSite_CLI_DEV), ele representa um risco significativo, pois proxies reversos são frequentemente utilizados por invasores para estabelecer túneis de comando e controle (C2) ou exfiltrar dados, contornando proteções de rede.",
+    "risco": "Alto"
+  },
+  "FFSetup4.9.5.0.exe|F:\\Backup\\Downloads\\FormatFactory2019_12_13\\FFSetup4.9.5.0.exe": {
+    "observacao": "Este é o instalador do FormatFactory, um software popular para conversão de arquivos de vídeo, áudio e imagem. O arquivo está localizado em uma unidade de backup, o que sugere um instalador arquivado de 2019. O risco principal reside no fato de que versões antigas e instaladores de terceiros desta ferramenta são conhecidos por incluir adware (softwares de publicidade) e outros programas potencialmente indesejados (PUPs) embutidos no assistente de instalação.",
+    "risco": "Moderado"
+  },
+  "TeamViewer_Setup.exe|C:\\Users\\vinicius.bottini\\Downloads\\Programas\\TeamViewer_Setup.exe": {
+    "observacao": "C:\\Users\\vinicius.bottini\\Downloads\\Programas\\TeamViewer_Setup.exe",
+    "risco": "Moderado"
+  },
+  "IZArc.exe|C:\\Program Files (x86)\\IZArc\\IZArc.exe": {
+    "observacao": "C:\\Program Files (x86)\\IZArc\\IZArc.exe",
+    "risco": "Moderado"
+  },
+  "regsvr32.exe|C:\\Windows\\SysWOW64\\regsvr32.exe": {
+    "observacao": "C:\\Windows\\SysWOW64\\regsvr32.exe",
+    "risco": "Moderado"
+  },
+  "AggregatorHost.exe|C:\\Windows\\System32\\AggregatorHost.exe": {
+    "observacao": "Este é um executável legítimo do sistema operacional Windows, associado ao Windows Update e à telemetria de componentes de hardware. Ele atua como um \"agregador\" de dados para o Microsoft Defender e outras funções de análise do sistema. Por estar localizado na pasta System32, é considerado um componente confiável e essencial para a manutenção e segurança do Windows.",
+    "risco": "Baixo"
+  },
+  "WmiPrvSE.exe|C:\\Windows\\System32\\wbem\\WmiPrvSE.exe": {
+    "observacao": "Este é o executável do WMI Provider Host (Windows Management Instrumentation). É um componente essencial do sistema operacional que permite que aplicativos e scripts solicitem informações sobre o estado do computador e do hardware. Por ser um processo de sistema legítimo localizado na pasta System32, ele é fundamental para o gerenciamento do Windows, embora o uso excessivo de CPU por este processo possa, às vezes, indicar que outro software malicioso está fazendo consultas suspeitas via WMI.",
+    "risco": "Baixo"
+  },
+  "MRT.exe|C:\\Windows\\System32\\MRT.exe": {
+    "observacao": "Esta é a Ferramenta de Remoção de Software Mal-intencionado (MSRT) da Microsoft. Trata-se de um utilitário de segurança nativo que o Windows executa periodicamente para verificar e remover ameaças específicas e predominantes. Como reside no diretório de sistema e possui assinatura digital da Microsoft, é um componente confiável destinado a manter a integridade do sistema operacional contra malwares conhecidos.",
+    "risco": "Baixo"
+  },
+  "LogForwarder.exe|C:\\Program Files (x86)\\SolarWinds\\SolarWinds Event Log Forwarder for Windows\\LogForwarder.exe": {
+    "observacao": "Este executável faz parte do SolarWinds Event Log Forwarder, uma ferramenta legítima utilizada por administradores de redes para encaminhar logs de eventos do Windows (Syslog) para servidores de monitoramento centralizados. Por estar localizado no diretório padrão de arquivos de programas e pertencer a um fabricante de software corporativo reconhecido, sua presença é comum em ambientes que necessitam de auditoria e conformidade de segurança.",
+    "risco": "Baixo"
+  },
+  "CS.exe|C:\\Program Files (x86)\\Benner\\Benner Installer\\18.1.1\\CS.exe": {
+    "observacao": "Este é um componente do Benner Installer, um utilitário de gerenciamento de pacotes e instalação do sistema de ERP Benner, muito utilizado no Brasil para gestão empresarial, jurídica e de saúde. O executável reside dentro do diretório de Arquivos de Programas em uma pasta específica de versão, indicando ser uma ferramenta legítima para a implantação ou atualização de módulos do software Benner em ambiente corporativo.",
+    "risco": "Baixo"
+  },
+  "$RSSEJ5Y.exe|C:\\$Recycle.Bin\\S-1-5-21-277030055-1287021518-1237804090-75958\\$RSSEJ5Y.exe": {
+    "observacao": "Este arquivo é um executável localizado na Lixeira do Windows ($Recycle.Bin). O nome do arquivo foi alterado pelo sistema operacional (iniciando com $R), o que ocorre automaticamente quando um item é deletado. Embora possa ser apenas um programa legítimo que o usuário descartou, a lixeira é um local frequentemente utilizado por malwares para ocultar arquivos maliciosos ou persistir no sistema após uma tentativa de limpeza, especialmente quando o nome original é mascarado.",
+    "risco": "Moderado"
+  },
+  "ieee754_converter.exe|C:\\Users\\pedro.vilela\\Downloads\\ieee754_converter\\ieee754_converter.exe": {
+    "observacao": "Este é o executável de um utilitário projetado para converter números decimais para o padrão IEEE 754, que define o formato de representação de ponto flutuante em computadores. Localizado na pasta de downloads, ele parece ser uma ferramenta técnica voltada para estudantes ou profissionais de engenharia e computação. Por ser um utilitário de nicho, muitas vezes desenvolvido de forma independente, pode não possuir uma assinatura digital reconhecida, o que requer cautela ao executá-lo.",
+    "risco": "Baixo"
+  },
+  "Docker Desktop Installer.exe|C:\\Users\\teste\\AppData\\Local\\Temp\\DockerDesktopInstallers\\1767017548529901000\\Docker Desktop Installer.exe": {
+    "observacao": "Este é o instalador do Docker Desktop, uma plataforma legítima voltada para a criação e gerenciamento de ambientes em contêineres. O arquivo está localizado em um subdiretório específico dentro da pasta temporária (Temp), o que é o comportamento esperado quando o assistente de instalação descompacta seus arquivos de execução antes de iniciar o processo principal. Por ser uma ferramenta que exige privilégios elevados para gerenciar virtualização e redes, é fundamental que o instalador tenha sido obtido diretamente da fonte oficial.",
+    "risco": "Baixo"
+  },
+  "CompatTelRunner.exe|C:\\Windows\\System32\\CompatTelRunner.exe": {
+    "observacao": "Este é o executável do Microsoft Compatibility Telemetry (Avaliador de Compatibilidade do Windows). Trata-se de um componente legítimo do sistema operacional que coleta e envia dados de uso e desempenho para a Microsoft. Sua função principal é verificar se o sistema e os aplicativos instalados são compatíveis com as atualizações mais recentes do Windows. Por estar localizado no diretório System32 e ser assinado pela Microsoft, é um arquivo seguro, embora seja conhecido por causar picos de uso de disco ou CPU durante as varreduras de telemetria.",
+    "risco": "Baixo"
+  },
+  "FileOperator.exe|C:\\Program Files\\ASUS\\ROG Live Service\\FileOperator.exe": {
+    "observacao": "Este executável faz parte do ROG Live Service, um serviço de suporte e utilitário da ASUS voltado para a linha de produtos Republic of Gamers (ROG). Ele é responsável por gerenciar operações de arquivos e atualizações de componentes relacionados a periféricos e iluminação (como o Aura Sync). Por estar localizado no diretório padrão da ASUS e ser um componente de driver/serviço legítimo, ele é seguro, embora programas de controle de hardware possam ser monitorados por apresentarem vulnerabilidades eventuais em suas permissões.",
+    "risco": "Baixo"
+  },
+  "install_all.bat|C:\\Users\\aluno\\Downloads\\install_all.bat": {
+    "observacao": "Este arquivo é um script de lote (batch file) que contém uma sequência de comandos para serem executados pelo Prompt de Comando do Windows. Arquivos com a extensão .bat na pasta de downloads são inerentemente perigosos, pois podem ser usados para baixar malwares, alterar registros do sistema, apagar arquivos ou desativar softwares de segurança de forma automatizada. Sem uma inspeção manual do código interno, não há garantia do que ele realmente instala ou quais comandos ele executa.",
+    "risco": "Alto"
+  },
+  "xmrig.exe|C:\\Users\\wlackson.souza\\downloads\\xmrig-6.25.0-windows-x64\\xmrig-6.25.0\\xmrig.exe": {
+    "observacao": "Este executável é um minerador de criptomoedas de alto desempenho, focado principalmente no algoritmo RandomX (utilizado para minerar Monero). Embora seja uma ferramenta legítima para mineração voluntária, o fato de estar na pasta de downloads dentro de um pacote zipado indica que foi baixado recentemente. Por ser frequentemente utilizado em ataques de cryptojacking, onde o hardware da vítima é usado sem consentimento para minerar moedas, ele é quase universalmente detectado por antivírus como uma ameaça ou ferramenta de hacking.",
+    "risco": "Alto"
+  },
+  "frpc.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\91f59d9f-155d-4341-bbe5-fd6f70b3b2f6_QuickSite_CLI_V0.3.0_DEV.zip.2f6\\bin\\frpc.exe": {
+    "observacao": "Este arquivo é o cliente do Fast Reverse Proxy (frp), uma ferramenta utilizada para expor servidores locais à internet, permitindo o acesso externo através de firewalls e NATs. Por estar em uma pasta temporária e vinculado a uma versão de desenvolvimento (QuickSite_CLI_DEV), ele é considerado perigoso em ambientes corporativos, pois ferramentas de proxy reverso são comumente exploradas por invasores para criar túneis de comando e controle ou realizar a exfiltração de dados.",
+    "risco": "Alto"
+  },
+  "frpc.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\accf0017-fcc0-4962-a3ce-100dacde6dce_QuickSite_CLI_V0.3.0_DEV.zip.dce\\bin\\frpc.exe": {
+    "observacao": "Este arquivo é o componente cliente do Fast Reverse Proxy (frp), uma ferramenta que permite expor servidores internos (atrás de NAT ou firewall) para a internet. Por estar localizado em uma pasta temporária e associado a um pacote de desenvolvimento de terceiros (QuickSite_CLI_DEV), sua execução representa uma ameaça crítica à segurança da rede, uma vez que proxies reversos são frequentemente utilizados por agentes maliciosos para estabelecer túneis de comunicação externa persistente e contornar perímetros de segurança.",
+    "risco": "Alto"
+  },
+  "xmrig.exe|C:\\Users\\wlackson.souza\\Downloads\\xmrig-6.25.0-windows-x64\\xmrig-6.25.0\\xmrig.exe": {
+    "observacao": "Este executável é o binário principal do XMRig, um software de mineração de criptomoedas de código aberto projetado para minerar moedas baseadas em Prova de Trabalho (PoW), como o Monero. Localizado na pasta de downloads, ele é frequentemente identificado por softwares de segurança como um \"CoinMiner\" ou \"PUP\" (Programa Potencialmente Indesejado). O maior risco reside no seu uso em ataques de cryptojacking, onde o software consome 100% da capacidade do processador para gerar lucro para terceiros, causando lentidão extrema, superaquecimento e desgaste do hardware.",
+    "risco": "Alto"
+  },
+  "Dropbox.exe|C:\\Program Files (x86)\\Dropbox\\Client\\Dropbox.exe": {
+    "observacao": "Este executável é o cliente oficial do Dropbox, um serviço de armazenamento e sincronização de arquivos em nuvem amplamente utilizado. Localizado no diretório padrão de arquivos de programas, ele é responsável por manter seus arquivos atualizados entre diferentes dispositivos e a nuvem, além de gerenciar a integração com o Explorador de Arquivos. Por ser um software de uma empresa reconhecida e possuir assinatura digital válida, é considerado um processo legítimo e seguro.",
+    "risco": "Baixo"
+  },
+  "driveridentifier_setup.exe|C:\\Users\\Administrador\\Downloads\\driveridentifier_setup.exe": {
+    "observacao": "Este é o instalador do DriverIdentifier, uma ferramenta utilizada para escanear o computador em busca de drivers ausentes ou desatualizados, fornecendo links para download. Embora o software em si tenha uma finalidade legítima, ele é frequentemente classificado como um PUP (Programa Potencialmente Indesejado), pois seu modelo de funcionamento pode incluir a exibição de anúncios, instalação de softwares adicionais indesejados ou a exigência de assinaturas para baixar os drivers encontrados.",
+    "risco": "Moderado"
+  },
+  "OInstall.exe|D:\\Backup\\C\\Suporte\\KMSTools RATON\\Programs\\Office 2013-2019 C2R Install v6.4.4\\OInstall.exe": {
+    "observacao": "Este executável faz parte do KMS Tools, um pacote de ferramentas utilizado para a ativação não oficial (pirataria) de produtos Microsoft, como o Office e o Windows. Por ser uma ferramenta de \"crack\", ele funciona através da manipulação de arquivos do sistema e do serviço de gerenciamento de chaves (KMS). Este tipo de software é extremamente perigoso, pois quase sempre contém backdoors, trojans ou outros tipos de malware camuflados, permitindo que invasores tomem controle total da máquina ou roubem credenciais.",
+    "risco": "Alto"
+  },
+  "VisualBoyAdvance.exe|E:\\Jogos\\Game Boy\\Emulador\\VisualBoyAdvance.exe": {
+    "observacao": "Este é o executável do VisualBoyAdvance (VBA), um dos emuladores de código aberto mais conhecidos para os consoles Game Boy, Game Boy Color e Game Boy Advance. Localizado em uma unidade externa voltada para jogos, ele é uma ferramenta legítima e amplamente utilizada para preservação e execução de jogos antigos. Por ser um projeto antigo e muitas vezes distribuído por sites de terceiros, é importante garantir que o binário não tenha sido modificado, embora o software original seja seguro.",
+    "risco": "Baixo"
+  },
+  "Diablo 2 CD Key Generator.exe|E:\\Jogos\\Diablo 2\\Diablo 2 full game with expansion\\Diablo 2 CD Key Generator.exe": {
+    "observacao": "Este executável é um gerador de chaves (keygens), uma ferramenta utilizada para criar números de série de forma ilegal para ativar o jogo Diablo 2 e sua expansão. Arquivos desse tipo são extremamente perigosos, pois quase sempre são vetores de distribuição de Malwares, Cavalos de Troia (Trojans) ou Ransomwares. Como não possuem um desenvolvedor oficial e o objetivo é burlar sistemas de proteção, eles frequentemente contêm código malicioso oculto que infecta o computador no momento em que o usuário clica para gerar a chave.",
+    "risco": "Alto"
+  },
+  "TeamViewer_Setup_x64.exe|C:\\Users\\carlos.benicio\\Downloads\\TeamViewer_Setup_x64.exe": {
+    "observacao": "Este é o instalador do TeamViewer, um software legítimo e amplamente utilizado para suporte remoto, acesso a desktop e colaboração online. O executável está localizado na pasta de downloads, indicando uma intenção de instalação ou atualização recente.",
+    "risco": "Baixo"
+  },
+  "TeamViewer_Setup_x64.exe|C:\\Users\\joao.gd\\Downloads\\TeamViewer_Setup_x64.exe": {
+    "observacao": "Este é o instalador do TeamViewer, uma ferramenta legítima e amplamente reconhecida para acesso remoto, suporte técnico e reuniões online. O arquivo está localizado na pasta de downloads, o que sugere uma instalação ou atualização pendente.",
+    "risco": "Baixo"
+  },
+  "steam.exe|C:\\Program Files (x86)\\Steam\\steam.exe": {
+    "observacao": "Este executável é o binário principal da Steam, a plataforma de distribuição digital de jogos, software e mídias da Valve Corporation. Ele é responsável por gerenciar a sua biblioteca de jogos, realizar o login na conta, processar pagamentos e coordenar as atualizações automáticas dos títulos instalados.",
+    "risco": "Baixo"
+  },
+  "powershell.exe|C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe": {
+    "observacao": "Este executável é o binário principal do Windows PowerShell, um framework de automação de tarefas e gerenciamento de configuração da Microsoft. Ele é composto por um shell de linha de comando e uma linguagem de script associada, construída sobre o .NET Framework.",
+    "risco": "Baixo"
+  },
+  "VSCodeUserSetup-x64-1.108.0.tmp|C:\\Users\\gabriel.aguiar\\AppData\\Local\\Temp\\is-47GOI.tmp\\VSCodeUserSetup-x64-1.108.0.tmp": {
+    "observacao": "Este arquivo é o executável temporário do instalador do Visual Studio Code (VS Code). Quando você inicia a instalação da versão \"User Setup\" (instalação por usuário), o Windows descompacta o conteúdo do instalador original para uma pasta temporária dentro do seu perfil de usuário (AppData\\Local\\Temp) para poder executar os scripts de configuração e cópia de arquivos.",
+    "risco": "Moderado"
+  },
+  "Inspiron_3650_3250_Vostro_3650_3653_3250_3.12.1.exe|C:\\ProgramData\\Dell\\UpdateService\\Downloads\\FOLDER06911774M\\1\\Inspiron_3650_3250_Vostro_3650_3653_3250_3.12.1.exe": {
+    "observacao": "Este executável é uma atualização de BIOS/Firmware oficial da Dell, destinada especificamente aos modelos de desktop Inspiron e Vostro (3650, 3250 e 3653). O arquivo está localizado em uma pasta de sistema (C:\\ProgramData), que é o diretório onde o serviço Dell Update armazena temporariamente os pacotes baixados antes de solicitar ao usuário a autorização para a instalação.",
+    "risco": "Baixo"
+  },
+  "SetupHost.exe|C:\\$WINDOWS.~BT\\Sources\\SetupHost.exe": {
+    "observacao": "Este arquivo é o executável principal do Modern Setup Host, um componente oficial da Microsoft responsável por gerenciar o processo de instalação e atualização do sistema operacional. Ele é executado em segundo plano quando o Windows está preparando uma nova atualização ou migrando para uma versão superior (como do Windows 10 para o 11).",
+    "risco": "Baixo"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\6762b856-ffb1-4afc-8fc3-ea079985b8a5_FileZilla_3.29.0_win64-setup_bundled.zip.8a5\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Instalador do cliente FTP FileZilla localizado em uma pasta temporária, indicando que foi extraído de um arquivo compactado (ZIP). A versão \"bundled\" é conhecida por incluir programas potencialmente indesejados (PUPs) durante o processo de instalação.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\887f103c-2475-4971-b83e-80e64410c3da_FileZilla_3.29.0_win64-setup_bundled.zip.3da\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Instalador do cliente FTP FileZilla localizado em uma subpasta temporária (Temp), sugerindo que foi extraído de um arquivo ZIP para execução imediata. Esta versão específica é distribuída com instaladores adicionais (ofertas patrocinadas).",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\43fd7fd8-ae8d-48c6-98ee-ea88d56b57a5_FileZilla_3.29.0_win64-setup_bundled.zip.7a5\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Instalador do FileZilla localizado em uma pasta temporária, extraído de um arquivo ZIP. Esta versão específica é conhecida por incluir programas potencialmente indesejados (PUPs) junto com a ferramenta principal.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|D:\\Ericsson RIC\\INSTALADORES\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Instalador do FileZilla localizado em um diretório de instaladores em uma unidade de armazenamento de dados (D:). Esta versão específica, distribuída pelo site oficial através de um instalador \"empacotado\", oferece programas adicionais durante o processo de configuração.",
+    "risco": "Moderado"
+  },
+  "AnyDesk.exe|C:\\Users\\matheus.esteves\\Downloads\\AnyDesk.exe": {
+    "observacao": "Ferramenta legítima para administração remota e colaboração. É um arquivo único (portátil) que não exige instalação obrigatória para funcionar, facilitando o acesso rápido ao sistema.",
+    "risco": "Baixo"
+  },
+  "PontoReminderx.exe|C:\\Users\\fabio.sene\\temp\\PontoReminderx.exe": {
+    "observacao": "Trata-se de um utilitário de produtividade ou lembrete de tarefas, localizado em uma pasta temporária do usuário. O sufixo \"x\" no nome e a localização em \\temp\\ sugerem que pode ser uma versão de teste, uma compilação personalizada ou um arquivo extraído para execução rápida.",
+    "risco": "Moderado"
+  },
+  "PontoRemindery.exe|C:\\Users\\fabio.sene\\temp\\PontoRemindery.exe": {
+    "observacao": "Utilitário de produtividade destinado a notificar usuários sobre o registro de ponto. Localizado em uma pasta temporária do usuário, o sufixo \"y\" (em sequência ao \"x\" anterior) sugere uma nova versão, um arquivo de backup ou uma cópia extraída durante uma atualização manual.",
+    "risco": "Moderado"
+  },
+  "setupdownloader_[aHR0cHM6Ly9jbG91ZC1lY3MuZ3Jhdml0eXpvbmUuYml0ZGVmZW5kZXIuY29tL1BhY2thZ2VzL0JTVFdJTi8wL19meWdoRC9pbnN0YWxsZXIueG1sP2xhbmc9cHQtQlI=].exe|C:\\Users\\Administrador\\AppData\\Local\\Temp\\setupdownloader_[aHR0cHM6Ly9jbG91ZC1lY3MuZ3Jhdml0eXpvbmUuYml0ZGVmZW5kZXIuY29tL1BhY2thZ2VzL0JTVFdJTi8wL19meWdoRC9pbnN0YWxsZXIueG1sP2xhbmc9cHQtQlI=].exe": {
+    "observacao": "Instalador inicial do agente de segurança Bitdefender. Ele é responsável por conectar-se à nuvem da GravityZone, baixar os módulos de proteção e instalar o antivírus no endpoint. A localização na pasta Temp é padrão para executáveis que realizam o download de pacotes maiores.",
+    "risco": "Baixo"
+  },
+  "PontoReminder.exe|C:\\Users\\fabio.sene\\temp\\PontoReminder.exe": {
+    "observacao": "Trata-se do binário padrão do utilitário de lembretes, localizado em uma pasta temporária do usuário. Diferente das versões anteriores (\"x\" e \"y\"), este parece ser o nome de arquivo consolidado ou a versão final do software utilizado pelo usuário no diretório \\temp\\.",
+    "risco": "Moderado"
+  },
+  "bd_setup.exe|C:\\Users\\Administrador\\AppData\\Local\\Temp\\bd_setup.exe": {
+    "observacao": "Trata-se do executável que inicia o processo de instalação ou reparo da proteção de endpoint. Ele está localizado na pasta temporária (Temp) porque geralmente é extraído de um pacote maior ou baixado via web para execução única.",
+    "risco": "Baixo"
+  },
+  "ntoskrnl.exe|C:\\Windows\\System32\\ntoskrnl.exe": {
+    "observacao": "É o binário fundamental do sistema operacional. Localizado no diretório crítico System32, ele é carregado logo no início do boot e serve como a ponte entre o hardware e todo o software que roda no computador.",
+    "risco": "Alto"
+  },
+  "Suspicious modules: nvidia|Suspicious modules: nvidia": {
+    "observacao": "Módulos de kernel ou bibliotecas de modo usuário (.sys, .dll) responsáveis pela aceleração gráfica, processamento de vídeo e cálculos de GPGPU. Estão localizados geralmente em C:\\Windows\\System32\\drivers ou na pasta de programas da NVIDIA.",
+    "risco": "Moderado"
+  },
+  "Suspicious modules: ahci,dca,hid,hid_generic,i2c_i801,libahci,mdio,nvidia,usbhid,xfrm_algo|Suspicious modules: ahci,dca,hid,hid_generic,i2c_i801,libahci,mdio,nvidia,usbhid,xfrm_algo": {
+    "observacao": "Esta lista descreve módulos (drivers) do núcleo do sistema, responsáveis pela comunicação entre o software e o hardware. A maioria é de natureza genérica e essencial para o funcionamento de discos, periféricos e rede.",
+    "risco": "Baixo"
+  },
+  "Suspicious modules: i2c_smbus,processor_thermal_rapl|Suspicious modules: i2c_smbus,processor_thermal_rapl": {
+    "observacao": "Esta lista descreve módulos do Kernel (provavelmente de um sistema Linux) responsáveis pelo monitoramento de energia e comunicação de baixo nível com o hardware.",
+    "risco": "Baixo"
+  },
+  "1-KMSAuto RATON.exe|D:\\ATIVADORES\\1-KMSAuto RATON.exe": {
+    "observacao": "O KMSAuto é um programa que emula um servidor de gerenciamento de chaves (KMS) local para validar ilegalmente cópias de software. O nome sugere que foi baixado de um site de terceiros (\"RATON\").",
+    "risco": "Alto"
+  },
+  "2-Re-Loader RATON.exe|D:\\ATIVADORES\\2-Re-Loader RATON.exe": {
+    "observacao": "O Re-Loader é uma ferramenta de licenciamento não oficial que utiliza diversos métodos de ativação (KMS, OEM, Anti-WPA). Por ser uma ferramenta de \"crack\", ele está localizado em uma pasta de utilitários de terceiros.",
+    "risco": "Alto"
+  },
+  "hashcalc-2.02-installer_L-x0gY1.exe|C:\\Users\\Teste SSI\\Downloads\\hashcalc-2.02-installer_L-x0gY1.exe": {
+    "observacao": "Instalador de uma ferramenta de segurança/criptografia que permite verificar se um arquivo foi alterado ou corrompido. O sufixo aleatório no nome (_L-x0gY1) sugere que foi baixado de um portal de downloads que renomeia arquivos para controle de tráfego ou via gerenciador de pacotes.",
+    "risco": "Baixo"
+  },
+  "teste_logon.bat|C:\\Users\\cassiano\\Desktop\\teste_logon.bat": {
+    "observacao": "Trata-se de um script de automação, provavelmente desenhado para testar rotinas que ocorrem durante o login do usuário (logon), como o mapeamento de unidades de rede, verificação de conectividade ou execução de programas específicos.",
+    "risco": "Moderado"
+  },
+  "AnyDesk.exe|C:\\Users\\vanessa_nunes\\Downloads\\AnyDesk.exe": {
+    "observacao": "Software legítimo utilizado para suporte técnico, administração de sistemas e trabalho remoto. É um arquivo portátil que pode ser executado sem instalação prévia, o que facilita o uso rápido.",
+    "risco": "Baixo"
+  },
+  "PontoReminderx.exe|C:\\Users\\fabio.sene\\OneDrive - Instituto Nacional de Telecomunicações\\BSS\\PowerShell\\PontoReminder2\\PontoReminderx.exe": {
+    "observacao": "Trata-se de um utilitário de lembrete para registro de ponto, aparentemente em uma fase de desenvolvimento ou automação via scripts PowerShell (conforme indica o caminho da pasta). O sufixo \"x\" reforça a ideia de ser uma versão de teste ou uma compilação específica dentro de um projeto de automação interna.",
+    "risco": "Baixo"
+  },
+  "PontoReminder329.exe|C:\\Users\\fabio.sene\\OneDrive - Instituto Nacional de Telecomunicações\\BSS\\PowerShell\\PontoReminder2\\PontoReminder329.exe": {
+    "observacao": "Trata-se de uma versão específica (possivelmente a build 329) do utilitário de lembrete de ponto. O fato de estar organizado em uma estrutura de pastas que menciona BSS e PowerShell indica que este executável faz parte de um fluxo de trabalho automatizado ou de um sistema de suporte interno em desenvolvimento.",
+    "risco": "Baixo"
+  },
+  "PontoReminderx1.exe|C:\\Users\\fabio.sene\\OneDrive - Instituto Nacional de Telecomunicações\\BSS\\PowerShell\\PontoReminder2\\PontoReminderx1.exe": {
+    "observacao": "Trata-se de mais uma variante do utilitário de lembrete de ponto. O sufixo \"x1\" sugere uma iteração específica, possivelmente uma cópia de teste, uma correção rápida (hotfix) ou uma nova compilação gerada durante o desenvolvimento do projeto de automação interna.",
+    "risco": "Baixo"
+  },
+  "Suspicious modules: ahci,dca,drm,fb_sys_fops,hid,hid_generic,i2c_i801,ixgbe,libahci,mdio,nvidia,syscopyarea,sysfillrect,sysimgblt,usbhid,xfrm_algo|Suspicious modules: ahci,dca,drm,fb_sys_fops,hid,hid_generic,i2c_i801,ixgbe,libahci,mdio,nvidia,syscopyarea,sysfillrect,sysimgblt,usbhid,xfrm_algo": {
+    "observacao": "Esta lista contém módulos do Kernel (provavelmente de um sistema Linux) responsáveis por funções essenciais de hardware, vídeo e rede. A presença de termos como syscopyarea e fb_sys_fops indica que o sistema possui uma interface gráfica ativa ou console frame-buffer.",
+    "risco": "Baixo"
+  },
+  "Suspicious modules: ahci,ast,cryptd,crypto_simd,dca,drm,drm_kms_helper,drm_vram_helper,fb_sys_fops,glue_helper,hid,hid_generic,i2c_algo_bit,i2c_i801,ixgbe,libahci,mdio,nvidia,syscopyarea,sysfillrect,sysimgblt,ttm,usbhid,xfrm_algo|Suspicious modules: ahci,ast,cryptd,crypto_simd,dca,drm,drm_kms_helper,drm_vram_helper,fb_sys_fops,glue_helper,hid,hid_generic,i2c_algo_bit,i2c_i801,ixgbe,libahci,mdio,nvidia,syscopyarea,sysfillrect,sysimgblt,ttm,usbhid,xfrm_algo": {
+    "observacao": "Esta lista estendida detalha módulos do Kernel (Linux) que gerenciam desde a aceleração criptográfica até a virtualização de memória de vídeo. A presença do módulo ast indica o uso de drivers para chips gráficos ASPEED, comuns em gerenciamento remoto de servidores (BMC/IPMI).",
+    "risco": "Baixo"
+  },
+  "Suspicious modules: nvidia,stp,xfrm_algo|Suspicious modules: nvidia,stp,xfrm_algo": {
+    "observacao": "Esta lista detalha módulos do Kernel (Linux) que gerenciam funções de processamento gráfico, protocolos de rede e segurança de dados.",
+    "risco": "Baixo"
+  },
+  "frpc.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\3337e172-9a94-45e1-8a22-7325519b4387_QuickSite_CLI_V0.3.0_DEV.zip.387\\bin\\frpc.exe": {
+    "observacao": "O frpc.exe é o binário cliente do projeto FRP. Ele está localizado dentro de uma pasta temporária, tendo sido extraído de um arquivo compactado relacionado ao QuickSite CLI (versão de desenvolvimento). Sua função é criar túneis de rede para redirecionar o tráfego de portas locais para um servidor remoto.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\rodrigo.nogueira\\OneDrive - Instituto Nacional de Telecomunicações\\Ericsson_Sem_Backup\\xsiljon_bkp\\RICC\\RICC Programs\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Instalador do FileZilla localizado em uma pasta de backup (xsiljon_bkp) dentro do OneDrive institucional. Esta versão específica é distribuída com instaladores adicionais (ofertas patrocinadas) embutidos no assistente de instalação original.",
+    "risco": "Moderado"
+  },
+  "$R79I9CL.exe|C:\\$Recycle.Bin\\S-1-5-21-277030055-1287021518-1237804090-58501\\$R79I9CL.exe": {
+    "observacao": "Trata-se de um arquivo deletado pelo usuário associado ao SID final 58501. Como o Windows renomeia arquivos ao movê-los para a Lixeira, não é possível determinar a função exata apenas pelo nome atual, mas a extensão .exe confirma que era um programa ou instalador.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|\\\\tsclient\\T\\CTIC-SSI\\Temporario\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Trata-se do instalador do popular cliente de FTP/SFTP. O caminho indica que o arquivo está sendo acessado de uma máquina remota (seu computador local ou um servidor de arquivos) para a sessão de terminal atual. O sufixo _bundled confirma que este instalador contém ofertas de softwares de terceiros (adwares/PUPs) embutidas.",
+    "risco": "Moderado"
+  },
+  "frpc.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\0d69cd2a-e774-4db0-8720-e77129685f69_QuickSite_CLI_V0.3.0_DEV.zip.f69\\bin\\frpc.exe": {
+    "observacao": "O frpc.exe é a ferramenta responsável por realizar o túnel reverso, permitindo que serviços rodando em uma rede interna (como um servidor web local) sejam acessados externamente. Ele está em um diretório de binários (\\bin\\) de uma versão de desenvolvimento (DEV), indicando que faz parte do ecossistema de ferramentas do projeto QuickSite.",
+    "risco": "Moderado"
+  },
+  "frpc.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\98824a6a-b25f-4aaa-a06c-a7150c277831_QuickSite_CLI_V0.3.0_DEV.zip.831\\bin\\frpc.exe": {
+    "observacao": "O frpc.exe é a ferramenta responsável por realizar o túnel reverso, permitindo que serviços rodando em uma rede interna sejam acessados externamente. Ele está em um diretório de binários (\\bin\\) de uma versão de desenvolvimento (DEV), indicando que faz parte do ecossistema de ferramentas do projeto QuickSite.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|\\\\ctic-srv\\Aplicacoes\\CTIC-SSI\\Temporario\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Trata-se do instalador do cliente de FTP/SFTP. O termo _bundled indica que este pacote foi baixado com instaladores de terceiros (ofertas patrocinadas) inclusos no assistente. A presença dele em um servidor de rede sugere que ele é utilizado como um instalador comum para a equipe técnica.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|\\\\localhost\\D$\\Ericsson RIC\\INSTALADORES\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Trata-se do cliente de FTP/SFTP em sua versão 3.29.0. O sufixo _bundled no nome do arquivo confirma que este instalador contém ofertas de softwares de terceiros (como adwares ou buscadores) que tentam ser instalados junto com o programa principal. O caminho sugere que o arquivo está organizado em um diretório de instaladores para projetos específicos (Ericsson RIC).",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\rinaldo\\OneDrive - Instituto Nacional de Telecomunicações\\RICFTP_SRV\\Equipe Integração – RIC\\Software_novos_Integradores\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Trata-se da versão 3.29.0 do cliente de FTP/SFTP. O termo _bundled no nome do arquivo indica que este instalador contém ofertas de softwares de terceiros (como adwares ou extensões de navegador) integradas ao assistente de instalação oficial. Ele está organizado em uma estrutura de diretórios para novos integradores do projeto RIC.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\RICARD~1.SER\\AppData\\Local\\Temp\\784cae7c-6ff5-4645-87fd-e3d2ced8d8fd_FileZilla_3.29.0_win64-setup_bundled.zip.8fd\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Trata-se da versão 3.29.0 do cliente de FTP/SFTP. O termo _bundled confirma que este instalador contém ofertas de softwares de terceiros (adwares ou programas indesejados) embutidas no assistente de instalação. O fato de estar em uma pasta temporária com um identificador longo (GUID) indica que o arquivo foi aberto diretamente de dentro de um ZIP sem uma extração formal e permanente.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\RICARD~1.SER\\AppData\\Local\\Temp\\04924e64-dfda-410b-a223-753d11474c87_FileZilla_3.29.0_win64-setup_bundled.zip.c87\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Trata-se da versão 3.29.0 do cliente de FTP/SFTP. O sufixo _bundled confirma que este instalador inclui ofertas de softwares de terceiros (adwares ou programas potencialmente indesejados) junto ao programa principal. A localização em uma pasta temporária com identificador GUID sugere que o arquivo foi executado diretamente de um anexo ou arquivo ZIP.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\ricardo.geara.SERVIDORES\\Downloads\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Trata-se da versão 3.29.0 do cliente de FTP/SFTP. O termo _bundled no nome do arquivo indica que este instalador contém ofertas de softwares de terceiros (como adwares ou buscadores) que tentam ser instalados junto com o programa principal.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\RICARD~1.SER\\AppData\\Local\\Temp\\c799dd32-092e-4fd8-aed7-cf72ebfb3db2_FileZilla_3.29.0_win64-setup_bundled.zip.db2\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Trata-se da versão 3.29.0 do cliente de FTP/SFTP. O sufixo _bundled confirma que este instalador inclui ofertas de softwares de terceiros (como adwares ou programas potencialmente indesejados) junto ao programa principal. A localização em uma pasta temporária com identificador GUID sugere que o arquivo foi aberto diretamente de um arquivo ZIP.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\rinaldo\\OneDrive - Instituto Nacional de Telecomunicações\\RICFTP_SRV\\Equipe Integração – RIC\\Equipe Integração – RIC\\Software_novos_Integradores\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Trata-se da versão 3.29.0 do cliente de FTP/SFTP. O termo _bundled no nome do arquivo confirma que este instalador contém ofertas de softwares de terceiros (como adwares ou barras de ferramentas) integradas ao assistente de instalação. O caminho indica que ele é mantido como um recurso de software para novos integradores da equipe.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\rinaldo\\OneDrive - Instituto Nacional de Telecomunicações\\RICFTP_SRV\\Equipe Tunning\\Tunning Geral\\02_INSTALADORES\\01_FILEZILLA\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Trata-se da versão 3.29.0 do cliente de FTP/SFTP. O sufixo _bundled indica que o instalador contém ofertas de softwares de terceiros (adwares ou programas potencialmente indesejados) embutidas no assistente de instalação. Ele está organizado em uma estrutura de diretórios específica para padronização de ferramentas da equipe.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\RICARD~1.SER\\AppData\\Local\\Temp\\a744e36d-0876-4abe-9c72-54bd6cb2934d_FileZilla_3.29.0_win64-setup_bundled.zip.34d\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Trata-se da versão 3.29.0 do cliente de FTP/SFTP. O sufixo _bundled indica que o instalador contém ofertas de softwares de terceiros (adwares ou programas potencialmente indesejados) embutidas no assistente de instalação. Ele está organizado em uma estrutura de diretórios específica para padronização de ferramentas da equipe.",
+    "risco": "Moderado"
+  },
+  "frpc.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\15beadc2-2c20-4865-a68c-39fb9ac7a828_QuickSite_CLI_V0.3.0_DEV.zip.828\\bin\\frpc.exe": {
+    "observacao": "O frpc.exe é a ferramenta responsável por criar túneis reversos, permitindo que serviços internos (atrás de um firewall ou NAT) sejam expostos para o mundo externo. Ele faz parte dos binários (\\bin\\) de uma versão de desenvolvimento (DEV) do projeto QuickSite.",
+    "risco": "Moderado"
+  },
+  "AnyDesk.exe|C:\\Program Files (x86)\\AnyDesk\\AnyDesk.exe": {
+    "observacao": "Software legítimo e amplamente utilizado para acesso e suporte remoto. Diferente das versões portáteis que rodam da pasta de Downloads, esta localização indica que o software foi formalmente instalado no sistema, possivelmente configurando um serviço que permite o acesso mesmo sem um usuário logado (Unattended Access).",
+    "risco": "Moderado"
+  },
+  "wibu-13004-4220-1770119940220523000.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-13004-4220-1770119940220523000.exe": {
+    "observacao": "O diretório wibu-temp sugere que este arquivo é um instalador ou utilitário temporário criado pelo serviço CodeMeter, utilizado para gerenciamento de licenças de software e proteção contra pirataria (comumente usado em softwares de engenharia e automação industrial). O nome numérico longo é típico de arquivos gerados automaticamente durante processos de atualização ou verificação de licença.",
+    "risco": "Baixo"
+  },
+  "wibu-14656-13588-1770120034933381700.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-14656-13588-1770120034933381700.exe": {
+    "observacao": "Assim como o arquivo anterior, este binário é um utilitário temporário gerado pelo CodeMeter Runtime, um software de gerenciamento de licenças e proteção de cópia digital (Dongles/Soft-eLicensing). Nomes numéricos longos e aleatórios são característicos de tarefas automatizadas, como a aplicação de uma nova licença ou a atualização do driver de segurança.",
+    "risco": "Baixo"
+  },
+  "wibu-1416-13244-1770120000809273600.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-1416-13244-1770120000809273600.exe": {
+    "observacao": "Trata-se de um utilitário temporário gerado pelo CodeMeter Runtime, um software de gerenciamento de chaves de hardware (dongles) e licenciamento digital. O nome numérico longo e a localização indicam que o arquivo foi criado para uma tarefa específica e automatizada, como a validação de uma licença de software de engenharia ou industrial.",
+    "risco": "Baixo"
+  },
+  "wibu-1720-9356-1770119970017351200.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-1720-9356-1770119970017351200.exe": {
+    "observacao": "Assim como os anteriores, este binário é um utilitário temporário gerado pelo CodeMeter Runtime, um software utilizado para o gerenciamento de licenças e proteção de cópia digital (muito comum em softwares de engenharia, CAD e automação). O nome numérico longo indica uma tarefa automatizada do serviço de licenciamento.",
+    "risco": "Baixo"
+  },
+  "wibu-11116-9700-1770120054132228300.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-11116-9700-1770120054132228300.exe": {
+    "observacao": "Trata-se de um utilitário temporário gerado pelo CodeMeter Runtime, um software de gerenciamento de licenças e proteção contra cópia (Dongles/Soft-eLicensing). O nome numérico longo é gerado automaticamente pelo serviço durante processos de atualização de licenças ou validação de direitos de uso de softwares de terceiros (comuns em áreas de engenharia e automação).",
+    "risco": "Baixo"
+  },
+  "wibu-9752-13912-1770120080964032800.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-9752-13912-1770120080964032800.exe": {
+    "observacao": "Trata-se de um utilitário temporário gerado pelo CodeMeter Runtime, um software de gerenciamento de licenças e proteção contra cópia. O nome numérico longo é gerado automaticamente pelo serviço durante processos de validação ou atualização de licenças de softwares (comuns em ferramentas de engenharia e automação industrial).",
+    "risco": "Baixo"
+  },
+  "wibu-12064-3040-1770119961902221400.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-12064-3040-1770119961902221400.exe": {
+    "observacao": "Assim como os anteriores, este binário é um utilitário temporário gerado pelo CodeMeter Runtime, um software de gerenciamento de licenças e proteção contra cópia. O nome numérico longo é gerado automaticamente pelo serviço durante processos de validação, atualização ou instalação de licenças de softwares protegidos (comuns em ambientes de engenharia).",
+    "risco": "Baixo"
+  },
+  "wibu-4188-14976-1770120400833328000.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-4188-14976-1770120400833328000.exe": {
+    "observacao": "Trata-se de um utilitário temporário gerado pelo CodeMeter Runtime, um software de gerenciamento de licenças e proteção contra cópia. O nome numérico longo é gerado automaticamente pelo serviço durante processos de validação ou atualização de licenças de softwares protegidos.",
+    "risco": "Baixo"
+  },
+  "wibu-12572-3764-1770120359550670200.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-12572-3764-1770120359550670200.exe": {
+    "observacao": "Assim como os anteriores, este binário é um utilitário temporário gerado pelo CodeMeter Runtime. Ele é utilizado para o gerenciamento de licenças e proteção de software (comum em ferramentas de engenharia e automação). O nome numérico longo indica uma tarefa automatizada e pontual do serviço de licenciamento.",
+    "risco": "Baixo"
+  },
+  "wibu-15136-12384-1770120045403165400.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-15136-12384-1770120045403165400.exe": {
+    "observacao": "Trata-se de um utilitário temporário gerado pelo CodeMeter Runtime, um software de gerenciamento de licenças e proteção contra cópia. O nome numérico longo é gerado automaticamente pelo serviço durante processos de validação ou atualização de licenças de softwares protegidos.",
+    "risco": "Baixo"
+  },
+  "wibu-5780-5260-1770119928278072700.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-5780-5260-1770119928278072700.exe": {
+    "observacao": "Assim como os registros anteriores, este binário é um utilitário temporário gerado pelo CodeMeter Runtime. Ele é responsável por tarefas automatizadas de gerenciamento de licenças, como a ativação de chaves de proteção ou a verificação de direitos de uso de softwares de engenharia e automação. O nome numérico longo é um identificador único para essa operação específica.",
+    "risco": "Baixo"
+  },
+  "wibu-13076-8940-1770119989622204500.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-13076-8940-1770119989622204500.exe": {
+    "observacao": "Assim como os anteriores, este binário é um utilitário temporário gerado pelo CodeMeter Runtime. Ele é utilizado para tarefas automatizadas de gerenciamento de licenças e proteção de software (muito comum em ferramentas de CAD, engenharia e automação industrial). O nome numérico longo é um identificador único para uma operação específica de validação ou atualização.",
+    "risco": "Baixo"
+  },
+  "wibu-11152-10036-1770119934283127300.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-11152-10036-1770119934283127300.exe": {
+    "observacao": "Assim como os registros anteriores, este binário é um utilitário temporário gerado pelo CodeMeter Runtime. Ele é responsável por tarefas automatizadas de gerenciamento de licenças, como a ativação de chaves de proteção ou a verificação de direitos de uso de softwares de engenharia e automação. O nome numérico longo é um identificador único para essa operação específica.",
+    "risco": "Baixo"
+  },
+  "wibu-7548-2060-1770119980227512000.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-7548-2060-1770119980227512000.exe": {
+    "observacao": "Assim como os anteriores, este binário é um utilitário temporário gerado pelo CodeMeter Runtime. Ele é utilizado para o gerenciamento de licenças e proteção de software (comum em ferramentas de engenharia, CAD e automação). O nome numérico longo indica uma tarefa automatizada e pontual do serviço de licenciamento, como a validação de um dongle ou licença digital.",
+    "risco": "Baixo"
+  },
+  "wibu-10812-12328-1770120013501254500.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-10812-12328-1770120013501254500.exe": {
+    "observacao": "Assim como os anteriores, este binário é um utilitário temporário gerado pelo CodeMeter Runtime. Ele é utilizado para o gerenciamento de licenças e proteção de software (comum em ferramentas de engenharia, CAD e automação). O nome numérico longo indica uma tarefa automatizada e pontual do serviço de licenciamento, como a validação de um dongle ou licença digital.",
+    "risco": "Baixo"
+  },
+  "wibu-5280-3528-1770119953977819500.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-5280-3528-1770119953977819500.exe": {
+    "observacao": "Assim como os registros anteriores, este binário é um utilitário temporário gerado pelo CodeMeter Runtime. Ele é utilizado para gerenciar licenças e proteções de software (comum em ferramentas de engenharia, CAD e automação). O nome numérico longo é um identificador único para uma operação automatizada de validação ou atualização.",
+    "risco": "Baixo"
+  },
+  "wibu-8248-14748-1770120066417449800.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-8248-14748-1770120066417449800.exe": {
+    "observacao": "Assim como os registros anteriores, este binário é um utilitário temporário gerado pelo CodeMeter Runtime. Ele é responsável por tarefas automatizadas de gerenciamento de licenças, como a ativação de chaves de proteção ou a verificação de direitos de uso de softwares de engenharia e automação. O nome numérico longo é um identificador único para essa operação específica.",
+    "risco": "Baixo"
+  },
+  "wibu-5800-13008-1770119946523605100.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-5800-13008-1770119946523605100.exe": {
+    "observacao": "Assim como os registros anteriores, este binário é um utilitário temporário gerado pelo CodeMeter Runtime. Ele é responsável por tarefas automatizadas de gerenciamento de licenças, como a ativação de chaves de proteção ou a verificação de direitos de uso de softwares de engenharia e automação. O nome numérico longo é um identificador único para essa operação específica.",
+    "risco": "Baixo"
+  },
+  "wibu-6116-14976-1770119922796453300.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-6116-14976-1770119922796453300.exe": {
+    "observacao": "Assim como os registros anteriores, este binário é um utilitário temporário gerado pelo CodeMeter Runtime. Ele é responsável por tarefas automatizadas de gerenciamento de licenças, como a ativação de chaves de proteção ou a verificação de direitos de uso de softwares de engenharia e automação. O nome numérico longo é um identificador único para essa operação específica.",
+    "risco": "Baixo"
+  },
+  "powershell.exe|C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe": {
+    "observacao": "Trata-se do console de automação e gerenciamento de configuração da Microsoft. A localização dentro de SysWOW64 indica que esta é a versão de 32 bits do PowerShell, necessária para executar scripts ou módulos que possuem dependências de bibliotecas (DLLs) de 32 bits.",
+    "risco": "Alto"
+  },
+  "wibu-13836-3316-1770120344125693300.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-13836-3316-1770120344125693300.exe": {
+    "observacao": "Assim como os registros anteriores, este binário é um utilitário temporário gerado pelo CodeMeter Runtime. Ele é responsável por tarefas automatizadas de gerenciamento de licenças, como a ativação de chaves de proteção ou a verificação de direitos de uso de softwares de engenharia e automação. O nome numérico longo é um identificador único para essa operação específica.",
+    "risco": "Baixo"
+  },
+  "Suspicious modules: aesni_intel,ahci,ast,crc32_pclmul,crct10dif_pclmul,cryptd,crypto_simd,dca,drm,drm_kms_helper,drm_vram_helper,fb_sys_fops,ghash_clmulni_intel,glue_helper,hid,hid_generic,hid_logitech_dj,hid_logitech_hidpp,i2c_algo_bit,i2c_i801,ixgbe,libahci,linear,mdio,multipath,nvidia,raid0,syscopyarea,sysfillrect,sysimgblt,ttm,usbhid,xfrm_algo|Suspicious modules: aesni_intel,ahci,ast,crc32_pclmul,crct10dif_pclmul,cryptd,crypto_simd,dca,drm,drm_kms_helper,drm_vram_helper,fb_sys_fops,ghash_clmulni_intel,glue_helper,hid,hid_generic,hid_logitech_dj,hid_logitech_hidpp,i2c_algo_bit,i2c_i801,ixgbe,libahci,linear,mdio,multipath,nvidia,raid0,syscopyarea,sysfillrect,sysimgblt,ttm,usbhid,xfrm_algo": {
+    "observacao": "Esta lista contém módulos do kernel (drivers) que, embora listados como \"suspeitos\" em um relatório de auditoria, são em sua grande maioria componentes legítimos de hardware e criptografia de um servidor.",
+    "risco": "Baixo"
+  },
+  "QuickSite_CLI_V0.3.0_DEV.zip|C:\\Users\\ricardo.geara.SERVIDORES\\Downloads\\2024\\QuickSite_CIL_V0.3.0_DEV\\QuickSite_CLI_V0.3.0_DEV.zip": {
+    "observacao": "Trata-se de um arquivo .zip contendo a versão de desenvolvimento (V0.3.0_DEV) da interface de linha de comando (CLI) do projeto QuickSite. Pelo caminho, nota-se que este é o arquivo de origem que provavelmente gerou a extração temporária analisada anteriormente (que continha o binário frpc.exe). O sufixo _DEV reforça que é uma versão de trabalho em progresso ou interna.",
+    "risco": "Baixo"
+  },
+  "f_01821a|/media/arilsonxavier/7E64D38764D34117/Users/arilson.costa/AppData/Local/Google/Chrome/User Data/Default/Cache/Cache_Data/f_01821a": {
+    "observacao": "Este arquivo é um item de cache do navegador Google Chrome, localizado em uma partição montada no Linux (/media/arilsonxavier/), mas referente a um perfil de usuário Windows (arilson.costa).\n\nDescrição: O arquivo f_01821a é um dado fragmentado (pode ser uma imagem, script, trecho de HTML ou ícone) que o Chrome armazenou localmente para acelerar o carregamento de um site visitado anteriormente. O nome é gerado automaticamente pelo motor de armazenamento do navegador. Por estar no diretório Default/Cache, ele pertence ao perfil principal de navegação do usuário.",
+    "risco": "Baixo"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.zip|C:\\Users\\ricardo.geara.SERVIDORES\\Downloads\\2023\\FileZilla_3.29.0_win64-setup_bundled.zip": {
+    "observacao": "Trata-se da versão 3.29.0 do cliente de FTP/SFTP, em formato .zip. Assim como os executáveis analisados anteriormente, o termo _bundled indica que o instalador contido neste arquivo possui ofertas de softwares de terceiros (adwares) integradas. O fato de estar em uma pasta datada de \"2023\" sugere que é um instalador antigo mantido para fins de backup ou instalação de ferramentas básicas em novos servidores.",
+    "risco": "Moderado"
+  },
+  "gsudo.exe|C:\\ProgramData\\chocolatey\\lib\\gsudo\\bin\\gsudo.exe": {
+    "observacao": "O gsudo.exe funciona como o comando sudo do Linux, mas para o ecossistema Windows. Ele permite que um usuário execute comandos ou abra novos consoles (PowerShell, CMD) com privilégios de administrador sem precisar abrir uma nova janela manualmente. Ele é amplamente utilizado por desenvolvedores e administradores de sistemas para agilizar tarefas de automação via linha de comando.",
+    "risco": "Moderado"
+  },
+  "frpc.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\d437b02d-5a4f-4f3d-86ec-5ff6d572010c_QuickSite_CLI_V0.3.0_DEV.zip.10c\\bin\\frpc.exe": {
+    "observacao": "O frpc.exe é o cliente do Fast Reverse Proxy (FRP). Esta é uma ferramenta de tunelamento de alto desempenho utilizada para expor servidores locais que estão atrás de um NAT ou firewall para a internet. No contexto do projeto \"QuickSite\", ele provavelmente é usado para permitir que desenvolvedores externos acessem o ambiente local para testes de interface ou APIs.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.69.5_win64_sponsored2-setup.exe|C:\\Users\\garcialac\\Downloads\\apps\\FileZilla_3.69.5_win64_sponsored2-setup.exe": {
+    "observacao": "Trata-se da versão 3.69.5 do popular cliente de transferência de arquivos FTP/SFTP. O sufixo _sponsored2 indica que este instalador específico faz parte do programa de monetização do projeto, o que significa que ele contém ofertas de softwares de terceiros (como antivírus, navegadores ou barras de ferramentas) que podem ser instaladas junto com o FileZilla se o usuário não desmarcar as opções manualmente.",
+    "risco": "Moderado"
+  },
+  "sudo.exe|C:\\ProgramData\\chocolatey\\lib\\gsudo\\bin\\sudo.exe": {
+    "observacao": "O arquivo sudo.exe neste caminho é, na verdade, um alias (um apelido ou link simbólico) para o gsudo.exe. Ele é criado pelo instalador para que usuários acostumados com sistemas Unix/Linux possam digitar apenas sudo no terminal do Windows para elevar privilégios, em vez de digitar o nome completo da ferramenta.",
+    "risco": "Baixo"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\RICARD~1.SER\\AppData\\Local\\Temp\\22e39284-0d82-4ce8-9fcd-b2409e68d16f_FileZilla_3.29.0_win64-setup_bundled.zip.16f\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Trata-se do instalador extraído do FileZilla versão 3.29.0. O termo _bundled confirma que este é o instalador que inclui ofertas de softwares de terceiros (adwares/PUPs). O caminho com caracteres como RICARD~1.SER e a estrutura de subpasta com GUID (22e39284...) indicam que o arquivo foi executado ou aberto diretamente de dentro de um gerenciador de arquivos compactados (como o WinRAR ou o próprio Explorer), que cria essas pastas temporárias para possibilitar a execução.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.69.5_win64_sponsored2-setup.exe|/media/arilsonxavier/7E64D38764D34117/Users/arilson.costa/Downloads/FileZilla_3.69.5_win64_sponsored2-setup.exe": {
+    "observacao": "Trata-se da versão 3.69.5 (64 bits) do cliente de FTP/SFTP. Assim como em análises anteriores, o sufixo _sponsored2 indica que este instalador contém ofertas de softwares de terceiros (adwares ou ferramentas adicionais) integradas ao processo de instalação. A localização em /media/arilsonxavier/ sugere que o disco rígido de uma máquina Windows está sendo acessado ou periciado externamente através de um sistema Linux.",
+    "risco": "Moderado"
+  },
+  "AnyDesk.exe|C:\\Users\\cristiano.moreira\\OneDrive - Instituto Nacional de Telecomunicações\\Desktop\\AnyDesk.exe": {
+    "observacao": "O AnyDesk é uma ferramenta de acesso remoto e suporte técnico muito popular. Ele permite que um usuário controle o computador à distância ou compartilhe a tela com terceiros. A localização no OneDrive indica que o executável está disponível em todos os dispositivos onde este usuário estiver logado, facilitando o acesso rápido de qualquer lugar.",
+    "risco": "Alto"
+  },
+  "TeamViewer_Setup_x64.exe|C:\\Users\\gabriel.lopes\\Downloads\\TeamViewer_Setup_x64.exe": {
+    "observacao": "O TeamViewer é uma plataforma de acesso remoto, suporte online e reuniões em tempo real. Assim como o AnyDesk, ele permite o controle completo do computador à distância através de uma ID e senha. Esta é a versão de 64 bits (x64), padrão para sistemas operacionais modernos.",
+    "risco": "Baixo"
+  },
+  "VSCodeSetup-x64.exe|C:\\Users\\Administrador\\AppData\\Local\\Temp\\InstalacaoSoftwares\\VSCodeSetup-x64.exe": {
+    "observacao": "Trata-se do instalador da arquitetura de 64 bits do VS Code, um editor de código-fonte extremamente popular desenvolvido pela Microsoft. O caminho ...\\Temp\\InstalacaoSoftwares\\ sugere que este arquivo foi colocado ali manualmente ou por algum script de automação para realizar a configuração inicial de ferramentas de desenvolvimento no servidor ou estação de trabalho.",
+    "risco": "Baixo"
+  },
+  "VSCodeSetup-x64.exe|C:\\Users\\aluno\\AppData\\Local\\Temp\\InstalacaoSoftwares\\VSCodeSetup-x64.exe": {
+    "observacao": "Trata-se do instalador oficial da Microsoft para o VS Code (arquitetura 64 bits). O caminho indica que o instalador foi baixado ou copiado para uma pasta personalizada (InstalacaoSoftwares) dentro do diretório temporário. É comum encontrar essa estrutura em laboratórios acadêmicos onde alunos precisam instalar ferramentas de codificação para aulas práticas.",
+    "risco": "Baixo"
+  },
+  "VirtualBox-7.2.6.exe|C:\\Users\\pedro.alkmin\\AppData\\Local\\Temp\\Instalacao_VirtualBox\\VirtualBox-7.2.6.exe": {
+    "observacao": "O VirtualBox é uma ferramenta de virtualização de código aberto que permite criar e executar diferentes sistemas operacionais (máquinas virtuais) dentro do Windows. A versão 7.2.6 indica uma das versões mais recentes do software. O caminho sugere que o instalador foi organizado manualmente em uma subpasta específica dentro do diretório temporário para ser executado.",
+    "risco": "Baixo"
+  },
+  "VirtualBox-7.2.6.exe|C:\\Users\\pedro.alkmin\\AppData\\Local\\Temp\\InstalacaoSoftwares\\VirtualBox-7.2.6.exe": {
+    "observacao": "Assim como o registro anterior, trata-se do instalador oficial da versão 7.2.6 do VirtualBox, um software de virtualização. A diferença aqui é que ele está organizado na pasta InstalacaoSoftwares, o que sugere um padrão de organização do usuário ou o uso de um script/repositório local para centralizar instaladores de diversas ferramentas.",
+    "risco": "Moderado"
+  },
+  "USB.exe|D:\\USB.exe": {
+    "observacao": "Este executável está localizado na raiz de uma unidade de armazenamento removível (unidade D:), o que é um comportamento típico de dispositivos USB ou HDs externos.",
+    "risco": "Alto"
+  },
+  "Ativador.exe|D:\\arq\\Softwares\\KIT ALUNOS\\1 - Ativador Windows 10\\Ativador Win 10\\Ativador.exe": {
+    "observacao": "O arquivo Ativador.exe é uma ferramenta de terceiros (como KMSpico, Microsoft Toolkit ou similares) projetada para burlar o sistema de licenciamento da Microsoft e ativar o Windows 10 de forma ilegal.",
+    "risco": "Alto"
+  },
+  "Paiub.exe|D:\\SSA\\Usuario\\Clayton\\Projeto\\Paiub2\\Paiub.exe": {
+    "observacao": "O arquivo Paiub.exe parece ser o executável principal de um sistema ou projeto denominado \"Paiub2\". Pela estrutura de pastas (SSA\\Usuario\\Clayton\\Projeto), trata-se de um software customizado, possivelmente desenvolvido por ou para o usuário Clayton. No contexto do Inatel, pode ser uma ferramenta de automação, um software de engenharia ou um sistema de gestão interna acadêmica/operacional.",
+    "risco": "Baixo"
+  },
+  "setup.exe|D:\\arq\\Softwares\\KIT ALUNOS\\4 - Office\\Office 2019\\Office 2019 - [LIMA TUTORS]\\Office 2019 - [LIMA TUTORS]\\setup.exe": {
+    "observacao": "O arquivo setup.exe é o motor de instalação padrão da Microsoft para o pacote Office. No entanto, o caminho indica que ele faz parte de um pacote distribuído por terceiros (\"LIMA TUTORS\"). Isso sugere que não se trata de uma imagem ISO oficial e pura da Microsoft, mas sim de uma versão pré-configurada ou acompanhada de instruções de instalação customizadas.",
+    "risco": "Alto"
+  },
+  "MATLAB.exe|C:\\Program Files\\MATLAB\\R2024a\\bin\\win64\\MATLAB.exe": {
+    "observacao": "O MATLAB (Matrix Laboratory) é uma plataforma de computação numérica e programação desenvolvida pela MathWorks. A versão R2024a indica um lançamento recente (primeiro semestre de 2024). É uma ferramenta padrão e essencial em instituições de engenharia e tecnologia como o Inatel, utilizada para análise de dados, processamento de sinais, álgebra linear e simulações complexas.",
+    "risco": "Baixo"
+  },
+  "matlab.exe|C:\\Program Files\\MATLAB\\R2024a\\bin\\matlab.exe": {
+    "observacao": "Enquanto o MATLAB.exe (na pasta win64) é o binário principal da arquitetura, este arquivo matlab.exe na pasta bin atua geralmente como um launcher (lançador). Ele é responsável por identificar o ambiente do sistema, verificar as licenças e chamar o executável principal da arquitetura correta. É este o comando que costuma ser adicionado ao \"PATH\" do Windows, permitindo que você digite apenas matlab no Prompt de Comando ou PowerShell para iniciar o programa.",
+    "risco": "Baixo"
+  },
+  "Docker Desktop Installer.exe|C:\\Users\\henry\\Downloads\\Docker Desktop Installer.exe": {
+    "observacao": "O Docker Desktop é uma aplicação que permite criar, gerenciar e rodar \"containers\" (ambientes isolados) no Windows. Ele é uma ferramenta fundamental para desenvolvedores, pois facilita a criação de ambientes de desenvolvimento consistentes. Para rodar, ele utiliza tecnologias de virtualização como o WSL 2 (Windows Subsystem for Linux) ou o Hyper-V.",
+    "risco": "Baixo"
+  },
+  "CamStudioSetup_v2.7.2.exe|C:\\Users\\aluno\\Downloads\\camst\\CamStudioSetup_v2.7.2.exe": {
+    "observacao": "O CamStudio é uma ferramenta de código aberto usada para gravar a tela do computador e criar vídeos em formato AVI ou SWF. É um software muito comum em ambientes acadêmicos para a criação de tutoriais ou gravação de aulas práticas. A versão 2.7.2 é uma versão estável e conhecida do projeto.",
+    "risco": "Baixo"
+  },
+  "Setup Office 2019.rar|D:\\PenDrive_Diogo\\Office\\Setup Office 2019.rar": {
+    "observacao": "O arquivo .rar contém os arquivos necessários para a instalação da suíte Office. Diferente de um instalador .exe direto, este formato exige que o conteúdo seja extraído antes da execução. O nome do arquivo (\"Setup Office 2019\") é genérico, indicando que pode ser uma cópia manual de arquivos de instalação ou um pacote baixado de fontes diversas.",
+    "risco": "Moderado"
+  },
+  "a.exe|C:\\Users\\lucas.marques\\Desktop\\a.exe": {
+    "observacao": "O nome de arquivo a.exe é frequentemente utilizado como um nome padrão por compiladores (como o GCC que gera o a.out ou a.exe) durante testes rápidos de código. No entanto, por ser extremamente simplista, também é uma tática comum de usuários para ocultar ferramentas ou, em casos piores, de cibercriminosos para mascarar malwares que não querem chamar a atenção nos logs de processos.",
+    "risco": "Moderado"
+  },
+  "EpicGamesLauncher.exe|C:\\Program Files (x86)\\Epic Games\\Launcher\\Portal\\Binaries\\Win32\\EpicGamesLauncher.exe": {
+    "observacao": "O EpicGamesLauncher.exe é a interface de gerenciamento da Epic Games Store. Ele é responsável por autenticar o usuário, gerenciar a biblioteca de jogos, realizar downloads e atualizações, além de rodar o motor gráfico Unreal Engine (muito utilizado em cursos de desenvolvimento de jogos e simulações). Embora o Windows seja 64 bits, o launcher ainda utiliza componentes em Win32 para compatibilidade.",
+    "risco": "Baixo"
+  },
+  "wibu-14324-11748-1771936226372998000.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-14324-11748-1771936226372998000.exe": {
+    "observacao": "Este arquivo faz parte do ecossistema do Wibu-Systems CodeMeter, uma solução de proteção de software e gerenciamento de licenciamento (DRM) muito utilizada por softwares de engenharia, como o MATLAB (que vimos anteriormente) ou o AutoCAD. O nome longo e numérico indica que se trata de um executável temporário criado durante uma verificação de licença, atualização de firmware de um \"dongle\" USB ou instalação de certificado.",
+    "risco": "Baixo"
+  },
+  "wibu-13864-11296-1771936235213226700.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-13864-11296-1771936235213226700.exe": {
+    "observacao": "Trata-se de mais um arquivo temporário gerado pelo Wibu-Systems CodeMeter, uma tecnologia de proteção contra cópia e gerenciamento de licenças. O nome composto por uma sequência de números aleatórios é característico de processos de \"handshake\" de licença, onde o sistema cria um binário temporário para validar uma chave de hardware (pendrive de licença) ou uma licença de software em rede. É muito comum encontrar esses arquivos em máquinas que rodam softwares de engenharia pesada, como os utilizados no Inatel.",
+    "risco": "Baixo"
+  },
+  "wibu-13840-8640-1771936217516865500.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-13840-8640-1771936217516865500.exe": {
+    "observacao": "Assim como os arquivos anteriores que analisamos nesta pasta, este é um binário gerado dinamicamente para validar licenças de softwares protegidos (como MATLAB, COMSOL ou ferramentas de automação industrial). O CodeMeter cria esses arquivos numerados para executar tarefas específicas de comunicação entre o software e o servidor de licenças (ou chave de hardware USB) e, geralmente, eles deveriam ser removidos automaticamente após a validação.",
+    "risco": "Baixo"
+  },
+  "wibu-15508-5484-1771936243926900400.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-15508-5484-1771936243926900400.exe": {
+    "observacao": "Assim como os anteriores, este arquivo é um binário gerado dinamicamente para realizar a validação de licenças de softwares de engenharia (como o MATLAB). Imagine que o software principal precisa de uma \"chave\" para abrir. Em vez de levar a chave original para todos os lados, ele cria uma \"cópia temporária de papel\" (este arquivo .exe) para testar na fechadura. Assim que a porta se abre (o software valida a licença), esse papel deveria ser descartado, mas às vezes ele acaba ficando acumulado na lixeira (pasta Temp).",
+    "risco": "Baixo"
+  },
+  "wibu-1300-10180-1771936211199816100.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-1300-10180-1771936211199816100.exe": {
+    "observacao": "Assim como os registros anteriores, este arquivo .exe com nome numérico longo é gerado dinamicamente pelo driver do CodeMeter. Ele atua como um intermediário para validar se o usuário possui uma licença válida para executar softwares de alta complexidade (como o MATLAB ou o AutoCAD). No contexto do Inatel, é comum que esses arquivos apareçam quando o computador se comunica com um servidor de licenças na rede interna para \"pedir permissão\" para rodar um programa acadêmico.",
+    "risco": "Baixo"
+  },
+  "wibu-3364-11900-1771936272055680700.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-3364-11900-1771936272055680700.exe": {
+    "observacao": "Assim como os anteriores, este arquivo .exe é um binário gerado dinamicamente para realizar o \"check-in\" de uma licença de software (como o MATLAB ou AutoCAD). No ambiente do Inatel, isso ocorre quando o software precisa confirmar com o servidor ou com um token USB que você tem permissão para usar uma funcionalidade específica.",
+    "risco": "Baixo"
+  },
+  "wibu-11724-9996-1771936252152833500.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-11724-9996-1771936252152833500.exe": {
+    "observacao": "Assim como os registros anteriores que analisamos, este arquivo é um binário gerado dinamicamente para validar a licença de uso de softwares técnicos e de engenharia (como o MATLAB). Ele funciona como um \"validador de curto prazo\" que o sistema cria para garantir que o software está rodando legalmente naquele momento.",
+    "risco": "Baixo"
+  },
+  "wibu-13248-7372-1771936200389546700.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-13248-7372-1771936200389546700.exe": {
+    "observacao": "Assim como os anteriores, este arquivo .exe é um binário gerado dinamicamente para realizar a validação de licenças de softwares técnicos (como o MATLAB). No ambiente do Inatel, isso ocorre quando o software confirma com o servidor de licenças que você tem permissão para usar o programa.",
+    "risco": "Baixo"
+  },
+  "wibu-12972-9960-1771936262716782000.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-12972-9960-1771936262716782000.exe": {
+    "observacao": "Assim como todos os anteriores desta série, este arquivo é um binário gerado dinamicamente para realizar a validação de licenças de softwares de engenharia (como o MATLAB). Ele atua como um \"aperto de mão\" digital entre o software e o serviço de licenciamento para garantir que a execução está autorizada.",
+    "risco": "Baixo"
+  },
+  "wibu-11400-9724-1771936205153266200.exe|C:\\Windows\\Temp\\wibu-temp\\wibu-11400-9724-1771936205153266200.exe": {
+    "observacao": "Assim como toda a sequência anterior, este arquivo é um binário gerado dinamicamente para validar a licença de softwares técnicos (como o MATLAB). Ele serve para garantir que o software possui autorização legal para rodar naquele exato momento, comunicando-se com uma chave USB física ou um servidor de licenças na rede do Inatel.",
+    "risco": "Baixo"
+  },
+  "Defense_NGINX.exe|D:\\Defense IA\\Defense IA Server\\nginx\\Defense_NGINX.exe": {
+    "observacao": "O NGINX é um servidor web de alta performance, balanceador de carga e proxy reverso. Neste contexto, ele parece ser a \"porta de entrada\" para o sistema Defense IA Server, sendo responsável por receber as requisições dos usuários ou sensores e distribuí-las para o processamento de Inteligência Artificial. O fato de estar renomeado como Defense_NGINX.exe indica uma integração específica para o software de segurança/monitoramento.",
+    "risco": "Baixo"
+  },
+  ".config.nodes.json.backup|/usr/local/bin/node +s /data/.config.nodes.json.backup": {
+    "observacao": "O /usr/local/bin/node é o caminho padrão para o executável do Node.js em sistemas baseados em Linux/Unix. O comando tenta rodar um processo baseado em JavaScript. O uso de um arquivo .json.backup sugere que o sistema está tentando restaurar ou utilizar uma configuração de reserva de nós (nodes), possivelmente relacionada a uma aplicação de rede, automação ou até mesmo um serviço de monitoramento.",
+    "risco": "Moderado"
+  },
+  "ProfiTrace2.exe|C:\\Program Files (x86)\\ProfiTrace_V2_9_7\\App\\ProfiTrace2.exe": {
+    "observacao": "O Gemini disse\nEste caminho de diretório refere-se ao executável principal do ProfiTrace 2, uma ferramenta industrial avançada utilizada para análise, monitoramento e solução de problemas em redes PROFIBUS e PROFINET.",
+    "risco": "Baixo"
+  },
+  "ice_software.exe|C:\\Users\\pedro.guerrato\\ICE\\software\\build\\windows\\x64\\runner\\Release\\ice_software.exe": {
+    "observacao": "Este caminho refere-se ao executável principal de uma aplicação chamada ice_software, compilada especificamente para a arquitetura Windows x64 em modo Release (versão final otimizada).\n\nPela estrutura de pastas (build\\windows\\x64\\runner\\Release), este é o padrão de saída de projetos desenvolvidos com o framework Flutter para desktop.",
+    "risco": "Baixo"
+  },
+  "tera-term-5.4-installer_dpbwc-1.exe|C:\\Users\\ricardo.geara.SERVIDORES\\Downloads\\tera-term-5.4-installer_dpbwc-1.exe": {
+    "observacao": "Este caminho refere-se ao instalador do Tera Term, uma ferramenta de código aberto extremamente popular para emulação de terminal. Ela é usada para conectar-se a dispositivos via Serial (COM), SSH ou Telnet.",
+    "risco": "Baixo"
+  },
+  "vpn.vbs|C:\\Users\\lgustavo\\Downloads\\vpn.vbs": {
+    "observacao": "Este caminho refere-se a um arquivo de script escrito em VBScript (.vbs), localizado na pasta de downloads do usuário lgustavo. Arquivos VBS são scripts executáveis do Windows que podem realizar tarefas de automação, mas também são frequentemente usados em vetores de ataque por sua capacidade de interagir diretamente com o sistema operacional.",
+    "risco": "Moderado"
+  },
+  "bkp.exe|C:\\Users\\pedro.guerrato\\ICE\\software\\build\\windows\\x64\\runner\\Release\\bkp.exe": {
+    "observacao": "Este caminho refere-se a um executável chamado bkp.exe, localizado dentro da estrutura de compilação de um projeto Flutter (indicado pelas pastas build\\windows\\x64\\runner\\Release).",
+    "risco": "Moderado"
+  },
+  "unins001.exe|C:\\Program Files (x86)\\IZArc\\unins001.exe": {
+    "observacao": "Este caminho refere-se ao assistente de desinstalação do IZArc, um utilitário de compressão de arquivos (semelhante ao WinZip ou WinRAR) bastante popular por suportar uma vasta gama de formatos.",
+    "risco": "Baixo"
+  },
+  "RiotClientServices.exe|C:\\Riot Games\\Riot Client\\RiotClientServices.exe": {
+    "observacao": "Este caminho refere-se ao executável principal do Riot Client, a plataforma de gerenciamento e inicialização de jogos da Riot Games (como League of Legends, VALORANT e Teamfight Tactics).",
+    "risco": "Baixo"
+  },
+  "CS.exe|C:\\Program Files (x86)\\Benner\\Benner Installer\\23.0.0\\CS.exe": {
+    "observacao": "Este caminho refere-se ao executável do Benner Installer, uma ferramenta utilizada para a instalação, atualização e gestão de pacotes do ecossistema Benner (um dos maiores sistemas de ERP e soluções de software corporativo do Brasil, muito presente em setores de Saúde, Logística e Jurídico).",
+    "risco": "Baixo"
+  },
+  "MultiMonitorTool.exe|C:\\tools\\multimonitortool-x64\\MultiMonitorTool.exe": {
+    "observacao": "Desenvolvido pela NirSoft, o MultiMonitorTool é uma ferramenta leve e legítima que permite gerenciar múltiplos monitores. Com ele, é possível habilitar/desabilitar monitores, ajustar resoluções, mover janelas entre telas e salvar configurações de layout via interface gráfica ou linha de comando. É muito comum em estações de trabalho de engenharia ou monitoramento (como as do Inatel) para organizar painéis de controle e dashboards.",
+    "risco": "Baixo"
+  },
+  "Docker Desktop Installer.exe|C:\\Users\\caroliny.teixeira\\AppData\\Local\\Temp\\DockerDesktopInstallers\\1773259319408078700\\Docker Desktop Installer.exe": {
+    "observacao": "Trata-se do binário de instalação do Docker, uma plataforma que permite rodar aplicações dentro de containers. Diferente daquele que vimos na pasta de \"Downloads\", este está dentro de uma subpasta numérica em AppData\\Local\\Temp. Isso geralmente acontece quando o instalador é iniciado e ele descompacta os arquivos necessários para a instalação ou atualização do sistema antes de executá-los.",
+    "risco": "Baixo"
+  },
+  "Docker Desktop Installer.exe|C:\\Users\\caroliny.teixeira\\Downloads\\Docker Desktop Installer.exe": {
+    "observacao": "O Docker Desktop é uma aplicação que permite criar, gerenciar e rodar containers (ambientes isolados) no Windows. Ele é uma ferramenta essencial para desenvolvedores, facilitando a criação de ambientes consistentes. Para funcionar, ele utiliza tecnologias de virtualização como o WSL 2 (Windows Subsystem for Linux) ou o Hyper-V.",
+    "risco": "Baixo"
+  },
+  "SamFlash.exe|C:\\Users\\luiz.elm\\Downloads\\Catiane\\SamFlash_uticell\\SamFlash_uticell\\SamFlash.exe": {
+    "observacao": "O SamFlash é uma ferramenta de terceiros utilizada para realizar o \"flash\" (reinstalação ou atualização de firmware) em dispositivos Samsung. Ele permite carregar arquivos de sistema, mudar regiões de software ou recuperar aparelhos que estão travados na tela de inicialização. É um utilitário alternativo ao software oficial (Odin) e muito comum em bancadas de assistência técnica de smartphones.",
+    "risco": "Moderado"
+  },
+  "update.exe|C:\\Slamtec\\RoboStudio\\update.exe": {
+    "observacao": "O RoboStudio é uma ferramenta de gerenciamento e desenvolvimento para robôs e sensores LIDAR (comuns em robótica e mapeamento 3D) fabricados pela Slamtec. O arquivo update.exe é o utilitário responsável por verificar, baixar e instalar novas versões do software ou atualizações de firmware para os dispositivos conectados.",
+    "risco": "Baixo"
+  },
+  "WerFault.exe|C:\\Windows\\System32\\WerFault.exe": {
+    "observacao": "O WerFault.exe é acionado automaticamente sempre que um aplicativo trava, para de responder ou sofre um erro crítico. Sua função é coletar dados sobre o erro, gerar um log e, se configurado, enviar essas informações para a Microsoft em busca de uma solução. Ele também é responsável por mostrar aquela janela clássica perguntando se você deseja \"Verificar se há uma solução online\" após um programa fechar inesperadamente.",
+    "risco": "Baixo"
+  },
+  "SearchProtocolHost.exe|C:\\Windows\\System32\\SearchProtocolHost.exe": {
+    "observacao": "O SearchProtocolHost.exe faz parte do serviço de indexação do Windows. Sua função específica é atuar como um \"trabalhador\" que extrai dados de diferentes tipos de arquivos e protocolos (como e-mails do Outlook, arquivos de rede ou pastas locais) para que, quando você digitar algo na barra de busca, o resultado apareça instantaneamente. Ele roda com privilégios limitados para garantir a segurança dos seus dados durante a leitura.",
+    "risco": "Baixo"
+  },
+  "TiWorker.exe|C:\\Windows\\WinSxS\\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.26100.7839_none_a4f84013776fc963\\TiWorker.exe": {
+    "observacao": "O TiWorker.exe é o braço direito do serviço de atualizações do Windows. Ele é responsável por analisar o sistema para verificar quais atualizações são necessárias, baixar novos pacotes e, o mais importante, realizar a instalação e remoção de componentes do Windows. O diretório WinSxS (Windows Side-by-Side) é onde o sistema guarda diferentes versões de arquivos para garantir a estabilidade e permitir a recuperação de atualizações mal-sucedidas.",
+    "risco": "Baixo"
+  },
+  "PontoAudioHelper.exe|C:\\Users\\fabio.sene\\AppData\\Local\\PontoReminder\\PontoAudioHelper.exe": {
+    "observacao": "O PontoAudioHelper.exe é um utilitário projetado para gerenciar as notificações sonoras do software PontoReminder. Este software é comumente utilizado em ambientes corporativos para alertar funcionários sobre os horários de registro de ponto (entrada, almoço e saída). O \"Audio Helper\" garante que o som do lembrete seja reproduzido corretamente, mesmo que as configurações de áudio do Windows estejam em estados específicos (como foco ou mudo parcial).",
+    "risco": "Moderado"
+  },
+  "tera-term-5.4-installer_dpbwc-1.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\ad785bf5-c492-48be-a5f9-58ebba2f934f_tera-term-5.4-installer_dpbwc-1 (2).zip.34f\\tera-term-5.4-installer_dpbwc-1.exe": {
+    "observacao": "O Tera Term é um emulador de terminal de código aberto, muito utilizado por engenheiros e administradores de rede para conexões via SSH, Telnet e Porta Serial (RS-232). O fato de ele estar dentro de uma pasta com um nome alfanumérico longo (ad785bf5-...) em AppData\\Local\\Temp indica que o usuário baixou um arquivo .zip, abriu o conteúdo diretamente pelo Windows e executou o instalador sem extraí-lo formalmente primeiro.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\46221b60-0889-47b8-bf37-8c09bedd2a97_FileZilla_3.29.0_win64-setup_bundled.zip.a97\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "O FileZilla é um dos clientes de FTP, SFTP e FTPS mais populares do mundo, utilizado para transferir arquivos entre computadores locais e servidores remotos. Assim como o caso do Tera Term anterior, o caminho longo e alfanumérico indica que o usuário abriu o instalador diretamente de dentro de um arquivo .zip sem extraí-lo para uma pasta definitiva.",
+    "risco": "Moderado"
+  },
+  "Setup.exe|C:\\Users\\juliano.inacio\\Downloads\\Setup.exe": {
+    "observacao": "O nome Setup.exe é o padrão mais comum para assistentes de instalação de praticamente qualquer software para Windows. Como ele está diretamente na pasta de \"Downloads\", indica que o usuário baixou um programa e pretende instalá-lo. O grande desafio aqui é que, sem metadados adicionais (como o ícone ou a assinatura digital), o nome não revela o que está sendo instalado — pode ser desde um driver de impressora até um software de engenharia ou um jogo.",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\RICARD~1.SER\\AppData\\Local\\Temp\\b056339a-fc5f-4dfb-b355-e08601924e0f_FileZilla_3.29.0_win64-setup_bundled.zip.e0f\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Assim como o registro anterior, este é o cliente de FTP/SFTP FileZilla. O caminho indica que ele foi executado diretamente de dentro de um arquivo .zip temporário. A repetição desse arquivo em diferentes subpastas da Temp sugere que o usuário tentou abrir ou instalar o programa múltiplas vezes, ou que o Windows criou cópias redundantes durante a tentativa de extração.",
+    "risco": "Moderado"
+  },
+  "PontoAudioHelper.exe|C:\\Users\\fabio.sene\\AppData\\Roaming\\PontoReminder\\PontoAudioHelper.exe": {
+    "observacao": "Assim como o que vimos na pasta Local, o PontoAudioHelper.exe é o módulo responsável por disparar os alertas sonoros do sistema de lembrete de ponto. A diferença aqui é que ele está em AppData\\Roaming, o que significa que as configurações e este executável específico foram desenhados para \"seguir\" o usuário caso ele faça login em diferentes computadores da mesma rede corporativa (perfil móvel).",
+    "risco": "Baixo"
+  },
+  "PontoAudioHelper.exe|C:\\Users\\fabio.sene\\OneDrive - Instituto Nacional de Telecomunicações\\BSS\\PowerShell\\PontoReminder2\\PontoAudioHelper.exe": {
+    "observacao": "Notamos uma mudança importante aqui. Diferente das versões anteriores que estavam em pastas de sistema (AppData), esta versão do PontoAudioHelper.exe está em um caminho de projeto: OneDrive > BSS > PowerShell > PontoReminder2. Isso indica que o usuário Fábio Sene provavelmente é o desenvolvedor ou está dando manutenção nesta ferramenta, que parece ser um script ou aplicação em PowerShell convertida para executável para automatizar lembretes de ponto no setor de BSS (Business Support Systems).",
+    "risco": "Moderado"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\RICARD~1.SER\\AppData\\Local\\Temp\\46221b60-0889-47b8-bf37-8c09bedd2a97_FileZilla_3.29.0_win64-setup_bundled.zip.a97\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "O uso do caminho abreviado RICARD~1.SER indica que o sistema ou alguma ferramenta de script está acessando o perfil do usuário ricardo.geara.SERVIDORES usando o formato de nome curto (MS-DOS). A presença de múltiplas pastas com IDs diferentes para o mesmo instalador na pasta Temp confirma que o usuário clicou várias vezes no arquivo dentro do ZIP, ou que o navegador/gerenciador de arquivos criou cópias redundantes durante tentativas de execução falhas.",
+    "risco": "Moderado"
+  },
+  "tera-term-5.4-installer_dpbwc-1.exe|C:\\Users\\RICARD~1.SER\\AppData\\Local\\Temp\\77f14732-32f8-411c-94bf-2c3164bfdfd6_tera-term-5.4-installer_dpbwc-1 (2).zip.fd6\\tera-term-5.4-installer_dpbwc-1.exe": {
+    "observacao": "",
+    "risco": "Baixo"
+  },
+  "FileZilla_3.29.0_win64-setup_bundled.exe|C:\\Users\\RICARD~1.SER\\AppData\\Local\\Temp\\9883c6ba-2cff-4cb5-b011-cbacdb917b43_FileZilla_3.29.0_win64-setup_bundled.zip.b43\\FileZilla_3.29.0_win64-setup_bundled.exe": {
+    "observacao": "Este é o mesmo utilitário de emulação de terminal que analisamos anteriormente. O código alfanumérico longo (77f14732...) indica que o Windows criou uma nova \"área de isolamento\" temporária para este arquivo. A presença de um (2) no nome do arquivo original sugere que o usuário baixou o mesmo instalador pelo menos três vezes, acumulando cópias redundantes na pasta de downloads e, consequentemente, na pasta Temp.",
+    "risco": "Baixo"
+  },
+  "tera-term-5.4-installer_dpbwc-1.exe|C:\\Users\\RICARD~1.SER\\AppData\\Local\\Temp\\2c8514e7-567f-4b4c-be06-67c109702999_tera-term-5.4-installer_dpbwc-1 (2).zip.999\\tera-term-5.4-installer_dpbwc-1.exe": {
+    "observacao": "É exatamente o mesmo utilitário de emulação de terminal (SSH/Serial) que vimos anteriormente. O código único da pasta (2c8514e7...) e o sufixo (2) no nome do arquivo confirmam que o usuário baixou o instalador repetidas vezes e tentou executá-lo de dentro do arquivo comprimido em momentos diferentes.",
+    "risco": "Baixo"
+  },
+  "tera-term-5.4-installer_dpbwc-1.exe|C:\\Users\\RICARD~1.SER\\AppData\\Local\\Temp\\ad785bf5-c492-48be-a5f9-58ebba2f934f_tera-term-5.4-installer_dpbwc-1 (2).zip.34f\\tera-term-5.4-installer_dpbwc-1.exe": {
+    "observacao": "É exatamente o mesmo utilitário de emulação de terminal que analisamos anteriormente. O código único da pasta (ad785bf5...) e o sufixo (2) no nome do arquivo confirmam que o usuário baixou o instalador repetidas vezes e tentou executá-lo de dentro do arquivo comprimido em momentos diferentes.",
+    "risco": "Baixo"
+  },
+  "tera-term-5.4-installer_dpbwc-1.exe|C:\\Users\\RICARD~1.SER\\AppData\\Local\\Temp\\c6087322-0559-4e02-834b-b199d8c6cdf2_tera-term-5.4-installer_dpbwc-1 (2).zip.df2\\tera-term-5.4-installer_dpbwc-1.exe": {
+    "observacao": "Trata-se do emulador de terminal (SSH/Serial) que já identificamos em registros anteriores. O código único da pasta (c6087322...) e o sufixo (2) confirmam que o sistema continua gerando novas áreas de extração temporária para o mesmo arquivo baixado repetidamente.",
+    "risco": "Baixo"
+  },
+  "Docker Desktop Installer.exe|C:\\Users\\leonardo.pires\\AppData\\Local\\Temp\\DockerDesktopInstallers\\1775164286771199500\\Docker Desktop Installer.exe": {
+    "observacao": "Assim como vimos no perfil de outros usuários, este é o binário de instalação da plataforma Docker. O caminho dentro de uma subpasta numérica (177516...) em AppData\\Local\\Temp confirma que o instalador foi iniciado e descompactou seus arquivos necessários para essa área de transição antes de prosseguir com a configuração do sistema ou atualização.",
+    "risco": "Baixo"
+  },
+  "TeamViewer_Setup_x64.exe|C:\\Users\\mariana.rodrigues\\Downloads\\TeamViewer_Setup_x64.exe": {
+    "observacao": "O TeamViewer é uma ferramenta amplamente utilizada para acesso remoto, suporte técnico e reuniões online. Ele permite que um usuário externo visualize ou controle o computador pela internet. O arquivo TeamViewer_Setup_x64.exe é o assistente que instala o software ou permite que ele seja executado apenas uma vez (modo \"Run only\").",
+    "risco": "Moderado"
+  },
+  "Docker Desktop Installer.exe|C:\\Users\\andre.alves\\Desktop\\Docker Desktop Installer.exe": {
+    "observacao": "O Docker Desktop é uma plataforma de containerização que permite aos desenvolvedores criar, testar e implantar aplicações em ambientes isolados. Ter o instalador no Desktop indica que o usuário o moveu para um local de fácil acesso para iniciar a instalação ou que o download foi direcionado diretamente para a área de trabalho.",
+    "risco": "Baixo"
+  },
+  "icslite_tomcat.exe|C:\\Users\\nicole\\Downloads\\ICSLite_carrier-en-25.2503.3-64\\ICSLite_carrier-en-25.2503.3\\jre\\bin\\icslite_tomcat.exe": {
+    "observacao": "O icslite_tomcat.exe faz parte do pacote ICS Lite (Interactive Catalog System Lite) da Huawei. Trata-se de uma ferramenta offline usada principalmente por engenheiros e técnicos de telecomunicações para visualizar documentações técnicas, catálogos de produtos e gerenciar atualizações de hardware/software de rede (como roteadores e switches de operadoras). O Tomcat, neste caso, serve como o motor local que \"roda\" a interface web do catálogo no navegador da usuária.",
+    "risco": "Moderado"
+  },
+  "httpd.exe|C:\\Program Files (x86)\\intelbras\\Incontrol Servidor\\Apache24\\bin\\httpd.exe": {
+    "observacao": "O httpd.exe é o motor principal do servidor Apache. Neste contexto, ele é utilizado pelo sistema Incontrol, que é uma solução da Intelbras para gerenciamento de controle de acesso (portas, biometria, tags e câmeras). O Apache serve como a interface web que permite aos administradores configurar usuários, horários e emitir relatórios através de um navegador, sem precisar instalar o software cliente em todas as máquinas.",
+    "risco": "Alto"
+  },
+  "MigracaoAzureStorage.exe|D:\\temp\\storage\\MigracaoAzureStorage.exe": {
+    "observacao": "O MigracaoAzureStorage.exe é, muito provavelmente, uma ferramenta customizada ou um utilitário de linha de comando (como uma versão do AzCopy ou um script .NET compilado) desenvolvido para transferir volumes de arquivos de servidores locais para o Azure Blob Storage. Ele é peça-chave em projetos de infraestrutura que visam mover backups, logs ou repositórios de arquivos para o ambiente de nuvem da Microsoft.",
+    "risco": "Alto"
+  },
+  "MigracaoAzureStorage.exe|D:\\temp\\storage\\storage\\MigracaoAzureStorage.exe": {
+    "observacao": "O MigracaoAzureStorage.exe é, muito provavelmente, uma ferramenta customizada ou um utilitário de linha de comando (como uma versão do AzCopy ou um script .NET compilado) desenvolvido para transferir volumes de arquivos de servidores locais para o Azure Blob Storage. Ele é peça-chave em projetos de infraestrutura que visam mover backups, logs ou repositórios de arquivos para o ambiente de nuvem da Microsoft.",
+    "risco": "Alto"
+  },
+  "Suspicious modules: acpi_pad,acpi_power_meter,aesni_intel,ahci,ast,async_memcpy,async_pq,async_raid6_recov,async_tx,async_xor,autofs4,binfmt_misc,btrfs,cdc_ether,coretemp,crc32_pclmul,crct10dif_pclmul,cryptd,crypto_simd,dca,drm,drm_kms_helper,drm_vram_helper,efi_pstore,fb_sys_fops,ghash_clmulni_intel,glue_helper,hid,hid_generic,hid_logitech_dj,hid_logitech_hidpp,i2c_algo_bit,i2c_i801,input_leds,intel_th,intel_th_gth,intel_th_pci,ioatdma,ip_tables,ipmi_devintf,ipmi_msghandler,ipmi_si,isst_if_common,isst_if_mbox_pci,isst_if_mmio,ixgbe,joydev,kvm,libahci,linear,lp,mac_hid,mdio,mei,mei_me,mii,msr,multipath,nvidia,parport,parport_pc,ppdev,raid0,raid1,raid10,raid456,ramoops,rndis_host,sch_fq_codel,syscopyarea,sysfillrect,sysimgblt,ttm,usbhid,usbnet,x_tables,xfrm_algo,xor|Suspicious modules: acpi_pad,acpi_power_meter,aesni_intel,ahci,ast,async_memcpy,async_pq,async_raid6_recov,async_tx,async_xor,autofs4,binfmt_misc,btrfs,cdc_ether,coretemp,crc32_pclmul,crct10dif_pclmul,cryptd,crypto_simd,dca,drm,drm_kms_helper,drm_vram_helper,efi_pstore,fb_sys_fops,ghash_clmulni_intel,glue_helper,hid,hid_generic,hid_logitech_dj,hid_logitech_hidpp,i2c_algo_bit,i2c_i801,input_leds,intel_th,intel_th_gth,intel_th_pci,ioatdma,ip_tables,ipmi_devintf,ipmi_msghandler,ipmi_si,isst_if_common,isst_if_mbox_pci,isst_if_mmio,ixgbe,joydev,kvm,libahci,linear,lp,mac_hid,mdio,mei,mei_me,mii,msr,multipath,nvidia,parport,parport_pc,ppdev,raid0,raid1,raid10,raid456,ramoops,rndis_host,sch_fq_codel,syscopyarea,sysfillrect,sysimgblt,ttm,usbhid,usbnet,x_tables,xfrm_algo,xor": {
+    "observacao": "A lista parece ser de um servidor robusto (devido aos módulos de RAID e placas de rede 10G) ou de uma estação de trabalho de engenharia. Nenhum desses nomes é inerentemente um vírus.",
+    "risco": "Baixo"
+  },
+  "mini-KMS_Activator_v1.31_Office2010_VL_ENG.exe|G:\\programas diversos\\OFFICE 2010\\OFFICE 2010\\Office 2010 SP1\\AutoPlay\\Docs\\Office 2010 SP1\\Office 2010 SP1 x64\\@CRACK\\mini-KMS_Activator_v1.31_Office2010_VL_ENG-FreeSoft-WZT\\mini-KMS_Activator_v1.31_Office2010_VL_ENG.exe": {
+    "observacao": "O mini-KMS_Activator_v1.31 é uma ferramenta de terceiros projetada para burlar o sistema de licenciamento da Microsoft (KMS - Key Management Service). Ele emula um servidor de ativação local para \"enganar\" o Office, fazendo-o acreditar que possui uma licença de volume (VL) legítima. O sufixo -FreeSoft-WZT indica que o arquivo veio de grupos de pirataria conhecidos.",
+    "risco": "Alto"
+  },
+  "tera-term-5.4-installer_dpbwc-1.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\48e43ec5-cff3-419a-8604-c34d55e56701_tera-term-5.4-installer_dpbwc-1 (2).zip.701\\tera-term-5.4-installer_dpbwc-1.exe": {
+    "observacao": "O tera-term-5.4-installer.exe é o assistente de instalação de um emulador de terminal de código aberto, essencial para conexões via SSH, Telnet e Porta Serial. O caminho indica que o usuário Ricardo acessou o arquivo diretamente de dentro de um pacote comprimido (.zip), o que fez o Windows gerar uma pasta temporária com um ID exclusivo (48e43ec5...) para a execução. O sufixo (2) confirma que esta é a terceira cópia baixada do mesmo instalador.",
+    "risco": "Baixo"
+  },
+  "mini-KMS_Activator_v1.31_Office2010_VL_ENG.exe|G:\\programas diversos\\OFFICE 2010\\OFFICE 2010\\Office 2010 SP1\\AutoPlay\\Docs\\Office 2010 SP1\\Office 2010 SP1 x86\\@CRACK\\mini-KMS_Activator_v1.31_Office2010_VL_ENG-FreeSoft-WZT\\mini-KMS_Activator_v1.31_Office2010_VL_ENG.exe": {
+    "observacao": "O mini-KMS_Activator_v1.31 é um utilitário de pirataria que emula um servidor de licenciamento KMS para validar cópias do Office 2010 sem uma chave legítima. O caminho indica que ele faz parte de um pacote maior de instalação que inclui o Service Pack 1 (SP1). Assim como a versão x64 vista anteriormente, este executável foi distribuído pelo grupo \"WZT\", conhecido por disponibilizar softwares crackeados.",
+    "risco": "Alto"
+  },
+  "tera-term-5.4-installer_dpbwc-1.exe|C:\\Users\\ricardo.geara.SERVIDORES\\AppData\\Local\\Temp\\3adf976c-294f-41d2-8517-d169ff3a4d99_tera-term-5.4-installer_dpbwc-1 (2).zip.d99\\tera-term-5.4-installer_dpbwc-1.exe": {
+    "observacao": "O tera-term-5.4-installer.exe é o assistente de instalação de um emulador de terminal (SSH/Serial) legítimo. O caminho indica que o usuário Ricardo continua a abrir o instalador diretamente de dentro do arquivo comprimido (.zip), gerando um novo identificador único de pasta temporária (3adf976c...). O sufixo (2) reforça que este é o mesmo arquivo baixado repetidamente e executado sem extração prévia.",
+    "risco": "Baixo"
+  },
+  "AnyDesk.exe|C:\\Users\\nielsen.castelo\\Downloads\\AnyDesk.exe": {
+    "observacao": "O AnyDesk.exe é uma ferramenta de suporte e acesso remoto de alta performance. Diferente de outros softwares, ele é um executável \"portátil\": pode ser rodado imediatamente para permitir que outra pessoa controle o computador ou ser instalado de forma definitiva. Ele utiliza uma ID única para estabelecer conexões através de firewalls e NAT.",
+    "risco": "Baixo"
+  },
+  "TeamViewer_Setup_x64.exe|C:\\Users\\eder.eg\\Downloads\\TeamViewer_Setup_x64.exe": {
+    "observacao": "O TeamViewer_Setup_x64.exe é o assistente de instalação de uma das ferramentas de acesso remoto e suporte técnico mais utilizadas no mundo. Ele permite o compartilhamento de desktop, controle remoto, reuniões online e transferência de arquivos entre computadores através de uma ID e senha exclusivas. O arquivo na pasta \"Downloads\" indica uma intenção recente de uso ou instalação por parte do usuário.",
+    "risco": "Baixo"
+  },
+  "Suspicious modules: acpi_pad,acpi_power_meter,aesni_intel,ahci,ast,async_memcpy,async_pq,async_raid6_recov,async_tx,async_xor,aufs,autofs4,binfmt_misc,bpfilter,bridge,btrfs,cdc_ether,coretemp,crc32_pclmul,crct10dif_pclmul,cryptd,crypto_simd,dca,dm_multipath,drm,drm_kms_helper,drm_vram_helper,efi_pstore,fb_sys_fops,ghash_clmulni_intel,glue_helper,hid,hid_generic,hid_logitech_dj,hid_logitech_hidpp,i2c_algo_bit,i2c_i801,input_leds,intel_powerclamp,intel_rapl_common,intel_rapl_msr,intel_th,intel_th_gth,intel_th_pci,ioatdma,ip6_tables,ip6table_filter,ip6table_mangle,ip6table_nat,ip_set,ip_tables,ipmi_devintf,ipmi_msghandler,ipmi_si,ipmi_ssif,ipt_REJECT,iptable_filter,iptable_mangle,iptable_nat,iptable_raw,isst_if_common,isst_if_mbox_pci,isst_if_mmio,ixgbe,joydev,kvm,kvm_intel,libahci,linear,llc,lp,mac_hid,mdio,mei,mei_me,mii,msr,multipath,nf_conntrack,nf_conntrack_ftp,nf_conntrack_netlink,nf_defrag_ipv4,nf_defrag_ipv6,nf_nat,nf_reject_ipv4,nf_tables,nfit,nfnetlink,nfnetlink_queue,nls_iso8859_1,nvidia,overlay,parport,parport_pc,ppdev,raid0,raid1,raid10,raid456,ramoops,rndis_host,sch_fq_codel,scsi_dh_alua,scsi_dh_emc,scsi_dh_rdac,skx_edac_common,stp,syscopyarea,sysfillrect,sysimgblt,tap,ttm,usbhid,usbnet,vhost,vhost_net,x86_pkg_temp_thermal,x_tables,xfrm_algo,xfrm_user,xor,xt_CHECKSUM,xt_CT,xt_MASQUERADE,xt_NFQUEUE,xt_REDIRECT,xt_addrtype,xt_conntrack,xt_helper,xt_mark,xt_nat,xt_owner,xt_set,xt_tcpudp|Suspicious modules: acpi_pad,acpi_power_meter,aesni_intel,ahci,ast,async_memcpy,async_pq,async_raid6_recov,async_tx,async_xor,aufs,autofs4,binfmt_misc,bpfilter,bridge,btrfs,cdc_ether,coretemp,crc32_pclmul,crct10dif_pclmul,cryptd,crypto_simd,dca,dm_multipath,drm,drm_kms_helper,drm_vram_helper,efi_pstore,fb_sys_fops,ghash_clmulni_intel,glue_helper,hid,hid_generic,hid_logitech_dj,hid_logitech_hidpp,i2c_algo_bit,i2c_i801,input_leds,intel_powerclamp,intel_rapl_common,intel_rapl_msr,intel_th,intel_th_gth,intel_th_pci,ioatdma,ip6_tables,ip6table_filter,ip6table_mangle,ip6table_nat,ip_set,ip_tables,ipmi_devintf,ipmi_msghandler,ipmi_si,ipmi_ssif,ipt_REJECT,iptable_filter,iptable_mangle,iptable_nat,iptable_raw,isst_if_common,isst_if_mbox_pci,isst_if_mmio,ixgbe,joydev,kvm,kvm_intel,libahci,linear,llc,lp,mac_hid,mdio,mei,mei_me,mii,msr,multipath,nf_conntrack,nf_conntrack_ftp,nf_conntrack_netlink,nf_defrag_ipv4,nf_defrag_ipv6,nf_nat,nf_reject_ipv4,nf_tables,nfit,nfnetlink,nfnetlink_queue,nls_iso8859_1,nvidia,overlay,parport,parport_pc,ppdev,raid0,raid1,raid10,raid456,ramoops,rndis_host,sch_fq_codel,scsi_dh_alua,scsi_dh_emc,scsi_dh_rdac,skx_edac_common,stp,syscopyarea,sysfillrect,sysimgblt,tap,ttm,usbhid,usbnet,vhost,vhost_net,x86_pkg_temp_thermal,x_tables,xfrm_algo,xfrm_user,xor,xt_CHECKSUM,xt_CT,xt_MASQUERADE,xt_NFQUEUE,xt_REDIRECT,xt_addrtype,xt_conntrack,xt_helper,xt_mark,xt_nat,xt_owner,xt_set,xt_tcpudp": {
+    "observacao": "Estes são drivers e bibliotecas carregados diretamente no núcleo do sistema operacional (Kernel). Nesta lista atualizada, notamos uma presença massiva de módulos de Firewall (Netfilter/IPTables), Virtualização (KVM/Vhost) e Containers (Overlay/Aufs). Isso indica que a máquina não é apenas um desktop comum, mas um servidor que gerencia tráfego de rede complexo e isolamento de processos.",
+    "risco": "Baixo"
+  },
+  "Docker Desktop Installer.exe|C:\\Users\\marina.balsini\\Downloads\\Docker Desktop Installer.exe": {
+    "observacao": "O Docker Desktop Installer.exe é o pacote de instalação da plataforma Docker, que permite criar e gerenciar containers. Ele instala o Docker Engine, o cliente CLI e a interface gráfica (Dashboard). Trata-se de um software essencial para desenvolvedores modernos, permitindo que aplicações rodem em ambientes isolados e idênticos ao de produção.",
+    "risco": "Moderado"
+  },
+  "Docker Desktop Installer.exe|C:\\Users\\gabrielstahlberg\\Downloads\\Docker Desktop Installer.exe": {
+    "observacao": "O Docker Desktop Installer.exe é o pacote de instalação da plataforma Docker, que permite criar e gerenciar containers. Ele instala o Docker Engine, o cliente CLI e a interface gráfica (Dashboard). Trata-se de um software essencial para desenvolvedores modernos, permitindo que aplicações rodem em ambientes isolados e idênticos ao de produção.",
+    "risco": "Moderado"
+  },
+  "node.exe|C:\\Program Files\\nodejs\\node.exe": {
+    "observacao": "O node.exe é o executável do Node.js, um ambiente de execução JavaScript baseado no motor V8 do Google Chrome. Ele permite que desenvolvedores criem servidores web, ferramentas de linha de comando e aplicações de rede escaláveis. É uma ferramenta padrão na indústria, geralmente instalada em C:\\Program Files\\nodejs\\ ou gerenciada por ferramentas como o NVM (Node Version Manager).",
+    "risco": "Moderado"
+  },
+  "fila.exe|C:\\Users\\aluno\\Documents\\Projects\\fila.exe": {
+    "observacao": "O fila.exe parece ser um executável compilado (provavelmente em C, C++ ou C#) dentro de um diretório de projetos. O nome \"fila\" sugere um sistema de processamento de dados por ordem de chegada (First-In, First-Out), comum em sistemas de logística, gerenciamento de impressões, atendimento ou bancos de dados temporários. Por estar na pasta Documents\\Projects, é altamente provável que seja um binário gerado por um estudante ou desenvolvedor durante testes.",
+    "risco": "Baixo"
+  },
+  "ASIO4ALL_2_13_Portuguese.exe|C:\\Users\\carlos.silva\\OneDrive\\Documentos\\1 - AUDIO\\Avid.Pro.Tools.HD.v12.3.1.88512.WIN.x64\\ASIO4ALL_2_13_Portuguese.exe": {
+    "observacao": "é um instalador de driver de áudio usado para reduzir latência em softwares musicais.",
+    "risco": "Moderado"
+  },
+  "ASIO4ALL_2_13_Portuguese.exe|C:\\Users\\carlos.silva\\OneDrive\\Área de Trabalho\\1 - AUDIO\\Avid.Pro.Tools.HD.v12.3.1.88512.WIN.x64\\ASIO4ALL_2_13_Portuguese.exe": {
+    "observacao": "é um instalador de driver de áudio usado para reduzir latência em softwares musicais.",
+    "risco": "Moderado"
+  },
+  "xtensa-esp32s2-elf-c++filt.exe|C:\\Users\\aluno\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2601\\bin\\xtensa-esp32s2-elf-c++filt.exe": {
+    "observacao": "é uma ferramenta de desenvolvimento usada para interpretar códigos C++ compilados em projetos ESP32.",
+    "risco": "Baixo"
+  },
+  "Patch.exe|D:\\Vectric_Aspire_Pro_10.512_x64_Multilingual_Downloadly.ir\\Vectric Aspire Pro 10.512 x64 Multilingual\\Crack\\Patch.exe": {
+    "observacao": "O Patch.exe é um crack usado para burlar a licença de um software.",
+    "risco": "Alto"
+  },
+  "Microsoft-Activation-Scripts-master.zip|D:\\Yosla\\Nueva carpeta\\Microsoft-Activation-Scripts-master.zip": {
+    "observacao": "Pacote de scripts usado para ativação não oficial de Windows ou Office.",
+    "risco": "Alto"
+  },
+  "python.exe|C:\\Users\\henry\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe": {
+    "observacao": "Trata-se, pelo nome e caminho, de um interpretador Python para Windows. O Python é uma linguagem de programação amplamente usada para automação, desenvolvimento, scripts administrativos, análise de dados, DevOps, testes, segurança ofensiva/defensiva e ferramentas corporativas.",
+    "risco": "Moderado"
+  },
+  "Dropbox.exe|C:\\Program Files\\WindowsApps\\DropboxInc.Dropbox_250.4.3245.0_x64__xbfy0k16fey96\\Dropbox.exe": {
+    "observacao": "O arquivo Dropbox.exe nesse caminho aparenta ser uma instalação legítima do Dropbox pela Microsoft Store, localizada no diretório esperado C:\\Program Files\\WindowsApps.",
+    "risco": "Moderado"
+  },
+  "<System>|<System>": {
+    "observacao": "Vago",
+    "risco": "Baixo"
+  },
+  "Docker Desktop Installer.exe|C:\\Users\\guilherme.arita\\Downloads\\Docker Desktop Installer.exe": {
+    "observacao": "Trata-se aparentemente do instalador do Docker Desktop, plataforma amplamente usada para containers, DevOps, desenvolvimento e ambientes de virtualização leve.",
+    "risco": "Moderado"
+  },
+  "Docker Desktop Installer.exe|C:\\Users\\guilherme.arita\\AppData\\Local\\Temp\\DockerDesktopInstallers\\1778613894176846200\\Docker Desktop Installer.exe": {
+    "observacao": "Aparenta ser uma cópia temporária do instalador do Docker Desktop, extraída ou criada durante o processo de instalação.",
+    "risco": "Moderado"
+  },
+  "core.exe|C:\\Program Files\\Topaz OFD\\Warsaw\\core.exe": {
+    "observacao": "O arquivo aparenta ser o executável principal do Warsaw Framework, componente desenvolvido pela Topaz OFD amplamente utilizado por bancos brasileiros para segurança antifraude, validação de dispositivo e proteção de transações online.",
+    "risco": "Baixo"
+  },
+  "rustup-init.exe|C:\\Environments\\Programs\\msys64\\tmp\\tmp.OUW9D3WdXI\\rustup-init.exe": {
+    "observacao": "O arquivo aparenta ser o instalador legítimo do Rustup, usado para instalar Rust no Windows.",
+    "risco": "Moderado"
+  },
+  "rustup-init.exe|C:\\Environments\\Programs\\msys64\\tmp\\tmp.vAou6XQKvb\\rustup-init.exe": {
+    "observacao": "O arquivo aparenta ser um instalador legítimo do Rustup executado dentro do MSYS2. O risco é médio, principalmente por estar em diretório temporário e por instalar um toolchain completo de desenvolvimento.",
+    "risco": "Moderado"
+  },
+  "as200.exe|C:\\program files (x86)\\SMC\\autosim-200v4a\\as200.exe": {
+    "observacao": "Executável aparentemente associado ao SMC AutoSIM-200, software usado para simulação pneumática/eletropneumática e treinamento em automação industrial.",
+    "risco": "Moderado"
+  },
+  "rustup-init.exe|C:\\Environments\\Programs\\msys64\\home\\yam.sol\\rustup-init.exe": {
+    "observacao": "O arquivo parece ser o instalador legítimo do Rustup em um ambiente MSYS2 de usuário. O risco é médio por envolver instalação de ferramentas de desenvolvimento e dependências externas.",
+    "risco": "Moderado"
+  },
+  "vidreszr.dll|/home/michelribeiro/.steam/debian-installation/steamapps/common/Proton - Experimental/files/lib/wine/i386-windows/vidreszr.dll": {
+    "observacao": "O arquivo vidreszr.dll aparenta ser uma DLL legítima do ambiente Proton Experimental/Wine usado pela Steam no Linux.",
+    "risco": "Baixo"
+  },
+  "rustup-init.exe|C:\\Environments\\Programs\\msys64\\tmp\\tmp.ffNQAoWSyW\\rustup-init.exe": {
+    "observacao": "O arquivo parece ser o instalador legítimo do Rustup em um ambiente MSYS2 de usuário. O risco é médio por envolver instalação de ferramentas de desenvolvimento e dependências externas.",
+    "risco": "Moderado"
+  },
+  "rustup-init.exe|C:\\Environments\\Programs\\msys64\\tmp\\tmp.89qugQEsac\\rustup-init.exe": {
+    "observacao": "O arquivo parece ser o instalador legítimo do Rustup em um ambiente MSYS2 de usuário. O risco é médio por envolver instalação de ferramentas de desenvolvimento e dependências externas.",
+    "risco": "Moderado"
+  },
+  "TeamViewer_Setup_x64.exe|C:\\Users\\cleomarcio\\Downloads\\TeamViewer_Setup_x64.exe": {
+    "observacao": "O arquivo aparenta ser o instalador legítimo do TeamViewer. O principal risco é o uso indevido como ferramenta de acesso remoto não autorizado.",
+    "risco": "Moderado"
+  },
+  "wps_wid.cid-1514258482.1780012390.exe|C:\\Users\\aluno\\Downloads\\wps_wid.cid-1514258482.1780012390.exe": {
+    "observacao": "Aparenta ser um instalador online do WPS Office. A própria página de instalação da WPS menciona o instalador wps_wid.exe, e nomes com wps_wid.cid-...exe aparecem associados a instaladores do WPS Office.",
+    "risco": "Moderado"
+  },
+  "HashMyFiles.exe|D:\\EXECUTAVEIS\\WinSetupFromUSB-1-10\\files\\tools\\RMPrepUSB\\HashMyFiles\\HashMyFiles.exe": {
+    "observacao": "O arquivo aparenta ser o HashMyFiles, ferramenta da NirSoft usada para calcular hashes de arquivos, como MD5, SHA1 e SHA256.",
+    "risco": "Moderado"
+  },
+  "HashMyFiles.exe|C:\\Users\\cassiano\\Desktop\\Windows XP Professional SP3 x86 - Integral Edition 2025.8.19\\Windows XP Extra Goodies x86 - Integral Edition 2025.8.19\\1. Programs and Tools\\WinSetupFromUSB v1.10\\files\\tools\\RMPrepUSB\\HashMyFiles\\HashMyFiles.exe": {
+    "observacao": "HashMyFiles.exe aparenta ser a ferramenta HashMyFiles, da NirSoft, usada para calcular hashes como MD5, SHA1 e SHA256.",
+    "risco": "Moderado"
+  },
+  "dwagent.exe|C:\\Users\\eduardo.faria\\Downloads\\dwagent.exe": {
+    "observacao": "O arquivo aparenta ser o DWAgent, agente do DWService, ferramenta de acesso remoto que permite controlar computadores via navegador web. O serviço permite acesso remoto, administração, suporte, gerenciamento de arquivos e outros recursos por meio de agente instalado no computador.",
+    "risco": "Moderado"
+  },
+  "_unins.tmp|C:\\Users\\ana.csilva\\AppData\\Local\\Temp\\iu-14D2N.tmp\\_unins.tmp": {
+    "observacao": "Arquivo temporário localizado em AppData\\Local\\Temp, com nome _unins.tmp, geralmente associado a processos de instalação/desinstalação de softwares.",
+    "risco": "Moderado"
+  },
+  "SearchIndexer.exe|C:\\Windows\\System32\\SearchIndexer.exe": {
+    "observacao": "O SearchIndexer.exe é um componente nativo do Microsoft Windows Search, responsável por indexar arquivos, e-mails e conteúdo do sistema para acelerar pesquisas realizadas no Windows.",
+    "risco": "Baixo"
+  },
+  "DismHost.exe|C:\\$WINDOWS.~BT\\Work\\F827D0C2-9ED8-4951-BE63-F9BDE44D814C\\DismHost.exe": {
+    "observacao": "O DismHost.exe é um componente legítimo da Microsoft relacionado ao DISM — Deployment Image Servicing and Management. Ele é usado durante manutenção, atualização, instalação ou reparo de imagens do Windows.",
+    "risco": "Moderado"
+  },
+  "wscript.exe|C:\\Windows\\System32\\wscript.exe": {
+    "observacao": "É um componente legítimo da Microsoft usado para executar scripts no Windows.",
+    "risco": "Moderado"
+  },
+  "AutoUpdater.exe|C:\\Users\\brunoaugusto\\AppData\\Local\\Temp\\fb.RoG0ftsAoX2H3x1LFMGvFtPmULmcaj.tmp\\AutoUpdater.exe": {
+    "observacao": "executável de atualização automática, geralmente usado por softwares para baixar, validar e instalar novas versões.",
+    "risco": "Alto"
+  },
+  "Uninstaller.exe|C:\\Users\\brunoaugusto\\AppData\\Local\\Temp\\fb.RoG0ftsAoX2H3x1LFMGvFtPmULmcaj.tmp\\Uninstaller.exe": {
+    "observacao": "Executável de desinstalação criado temporariamente por algum software, instalador ou atualizador.",
+    "risco": "Alto"
+  },
+  "0061709_098320934.vbs|C:\\Users\\adalberto.souza\\AppData\\Local\\Temp\\dc231837-a207-44c0-9d43-bdbfc783021f_DOCUMENTOS_5387355359101864070061709_098320934.zip.21f\\0061709_098320934.vbs": {
+    "observacao": "O arquivo analisado é um script VBScript (.vbs) localizado dentro de uma estrutura temporária extraída de um arquivo ZIP.",
+    "risco": "Alto"
+  },
+  "PCAppStoreSRV.exe|C:\\Users\\brunoaugusto\\AppData\\Local\\Temp\\fb.RoG0ftsAoX2H3x1LFMGvFtPmULmcaj.tmp\\PCAppStoreSRV.exe": {
+    "observacao": "O arquivo aparenta estar associado a um componente de serviço da aplicação PC App Store. A PC App Store é frequentemente classificada por guias de remoção e fornecedores de segurança como adware ou aplicativo potencialmente indesejado.",
+    "risco": "Alto"
+  },
+  "PCAppStore.exe|C:\\Users\\brunoaugusto\\AppData\\Local\\Temp\\fb.RoG0ftsAoX2H3x1LFMGvFtPmULmcaj.tmp\\PCAppStore.exe": {
+    "observacao": "O arquivo aparenta ser o executável principal da PC App Store, localizado em uma pasta temporária do usuário.",
+    "risco": "Alto"
+  },
+  "Docker Desktop Installer.exe|C:\\Users\\guilherme.ribeiro\\Downloads\\Docker Desktop Installer.exe": {
+    "observacao": "O arquivo aparenta ser o instalador do Docker Desktop.",
+    "risco": "Moderado"
+  },
+  "dwagent.exe|C:\\Program Files\\DWAgent\\runtime\\dwagent.exe": {
+    "observacao": "Executável do DWAgent, agente do DWService, usado para acesso remoto, suporte técnico e administração remota via navegador.",
+    "risco": "Alto"
+  },
+  "UnlockTool-2026-05-29-0.exe|C:\\Users\\brunoaugusto\\AppData\\Local\\Temp\\34df2135-393a-4e31-99d8-46c00a81a345_UnlockTool-2026-05-29-0.zip.345\\UnlockTool-2026-05-29-0.exe": {
+    "observacao": "Ferramenta de manutenção/desbloqueio de dispositivos móveis e está localizado em uma pasta temporária extraída de ZIP.",
+    "risco": "Alto"
+  }
+}
